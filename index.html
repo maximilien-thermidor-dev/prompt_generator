@@ -71,14 +71,81 @@
       border: 1px solid var(--border-color);
       border-radius: 6px;
       font-size: 0.85rem;
-      width: 280px;
+      width: 240px;
+    }
+
+    /* 絵柄スタイル選択エリア */
+    .style-section {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+    }
+
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .style-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 0.75rem;
+    }
+
+    .style-card {
+      position: relative;
+      border: 2px solid var(--border-color);
+      border-radius: 8px;
+      padding: 0.85rem 1rem;
+      cursor: pointer;
+      background: #fafafa;
+      transition: all 0.15s ease-in-out;
+      user-select: none;
+    }
+
+    .style-card:hover {
+      background: #f1f5f9;
+      border-color: #cbd5e1;
+    }
+
+    .style-card.active {
+      background: var(--highlight-mid-bg);
+      border-color: var(--primary);
+      box-shadow: 0 2px 8px rgba(2, 132, 199, 0.15);
+    }
+
+    .style-card-title {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--text-main);
+      margin-bottom: 0.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .style-card.active .style-card-title {
+      color: var(--primary);
+    }
+
+    .style-card-desc {
+      font-size: 0.78rem;
+      color: var(--text-sub);
+      line-height: 1.4;
     }
 
     /* アコーディオン・階層構造 */
     .accordion-group {
       display: flex;
       flex-direction: column;
-      gap: 0.75rem;
+      gap: 0.65rem;
       margin-bottom: 2rem;
     }
 
@@ -105,8 +172,6 @@
       background-color: #f1f5f9;
     }
 
-    /* 選択項目がある場合のハイライトスタイル */
-    /* 大分類（祖父） */
     details.top-category.has-selected {
       border: 2px solid var(--highlight-border);
       box-shadow: 0 4px 6px -1px rgba(56, 189, 248, 0.15);
@@ -117,7 +182,6 @@
       font-weight: 700;
     }
 
-    /* 中分類（親） */
     details.mid-category {
       margin: 0.5rem 1rem 0.75rem 1rem;
       border: 1px solid var(--border-color);
@@ -131,7 +195,6 @@
       font-weight: 700;
     }
 
-    /* 選択件数バッジ */
     .badge-count {
       display: inline-flex;
       align-items: center;
@@ -147,7 +210,6 @@
       margin-left: 0.5rem;
     }
 
-    /* 小分類＆ピル要素 */
     .low-category-block {
       padding: 0.5rem 1rem 1rem 1rem;
     }
@@ -206,7 +268,7 @@
     .actions {
       display: flex;
       gap: 0.75rem;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.25rem;
       flex-wrap: wrap;
     }
 
@@ -241,7 +303,6 @@
       background-color: #e2e8f0;
     }
 
-    /* コピーボタン付きテキストエリア */
     .textarea-group {
       margin-top: 1.25rem;
     }
@@ -280,7 +341,7 @@
 
     textarea {
       width: 100%;
-      height: 120px;
+      height: 130px;
       padding: 0.75rem;
       border: 1px solid var(--border-color);
       border-radius: 6px;
@@ -291,7 +352,6 @@
       color: var(--text-main);
     }
 
-    /* メッセージ通知 */
     #status-msg {
       font-size: 0.85rem;
       padding: 0.5rem;
@@ -320,17 +380,25 @@
 
     <div id="status-msg"></div>
 
-    <!-- 項目選択エリア -->
+    <!-- 1. 絵柄スタイル選択エリア（パターン3除外） -->
+    <section class="style-section">
+      <div class="section-title">🖌️ ステップ1：絵柄スタイルを選択（ハイブリッド配置）</div>
+      <div id="style-grid" class="style-grid">
+        <!-- JSで動的生成 -->
+      </div>
+    </section>
+
+    <!-- 2. 項目選択エリア（生成の流れに沿った順序） -->
     <section>
-      <h2 style="font-size: 1.1rem; margin-bottom: 0.75rem;">🔍 項目を選択</h2>
+      <div class="section-title">🔍 ステップ2：シチュエーションを選択（上から推奨生成順）</div>
       <div id="accordion-root" class="accordion-group">
         <!-- JSで動的生成 -->
       </div>
     </section>
 
-    <!-- 生成結果エリア -->
+    <!-- 3. 生成結果エリア -->
     <section class="output-section">
-      <div class="output-header">📄 生成結果</div>
+      <div class="output-header">📄 ステップ3：生成結果</div>
       
       <div class="actions">
         <button class="btn-primary" onclick="generatePrompts()">🚀 プロンプトを作成する</button>
@@ -338,10 +406,10 @@
         <button class="btn-secondary" onclick="clearOutput()">🗑️ 表示をクリア</button>
       </div>
 
-      <!-- DomoAI用出力 -->
+      <!-- 標準（タグ系モデル / DomoAI等）出力 -->
       <div class="textarea-group">
         <div class="textarea-header-row">
-          <span class="textarea-label">DomoAI Prompt Output</span>
+          <span class="textarea-label">Tag Prompt Output（DomoAI / SDXL / Illustrious等）</span>
           <button id="btn-copy-domo" class="btn-copy" onclick="copyPrompt('output-domo', 'btn-copy-domo')">📋 コピー</button>
         </div>
         <textarea id="output-domo" readonly placeholder="ボタンを押すとここにプロンプトが生成されます"></textarea>
@@ -350,7 +418,7 @@
       <!-- Gemini用出力 -->
       <div class="textarea-group">
         <div class="textarea-header-row">
-          <span class="textarea-label">Gemini Prompt Output</span>
+          <span class="textarea-label">Gemini Prompt Output（自然言語スタイル補強付き）</span>
           <button id="btn-copy-gem" class="btn-copy" onclick="copyPrompt('output-gem', 'btn-copy-gem')">📋 コピー</button>
         </div>
         <textarea id="output-gem" readonly placeholder="ボタンを押すとここにプロンプトが生成されます"></textarea>
@@ -360,14 +428,72 @@
 
   <script>
     let jsonData = {};
+    let currentStyleId = "semi_realistic";
 
-    // 定義：末尾に必ず付与するデフォルト文言
-    const SUFFIX_TEXT = "Fine, delicate linework, gentle color scheme, artistic and elegant touch, masterpiece, best quality, 8k";
+    // 絵柄プリセット定義（パターン3＝レトロアニメ除外、ハイブリッド配置対応）
+    const STYLE_PRESETS = [
+      {
+        id: "semi_realistic",
+        name: "繊細セミリアル（標準）",
+        desc: "繊細な線画・パステルカラー・マットな肌質・柔らかな光。",
+        prefix: "masterpiece, best quality, highres, 8k, semi-realistic anime",
+        suffix: "Fine, delicate linework, detailed shading, matte skin, no gloss, cinematic lighting, soft light, gentle color scheme, pastel palette, soft pastel colors, artistic and elegant touch",
+        geminiPrefix: "Art style features delicate fine-line pen work, soft brush stroke realism, matte skin texture, soft pastel color palette, cinematic soft lighting, high fidelity semi-realistic anime style, "
+      },
+      {
+        id: "modern_anime",
+        name: "王道・現代アニメ塗り",
+        desc: "パキッとした輪郭線と鮮やかな発色。顔や衣装が最も安定。",
+        prefix: "masterpiece, best quality, highres, anime style, anime coloring, vibrant colors",
+        suffix: "clean lineart, cel shading, sharp focus, bright lighting, glossy eyes",
+        geminiPrefix: "Art style features clean modern Japanese anime illustration, crisp lineart, vibrant cel shading, bright lighting, glossy expressive eyes, "
+      },
+      {
+        id: "painterly",
+        name: "厚塗り・デジタルペイント",
+        desc: "光と影のグラデーションで立体感を出す重厚なイラスト調。",
+        prefix: "masterpiece, best quality, highres, digital painting, painterly, impasto, rich colors",
+        suffix: "soft edges, dramatic lighting, volumetric lighting, detailed skin texture, depth of field",
+        geminiPrefix: "Art style features rich digital painting, painterly brush strokes, dramatic volumetric lighting, soft edges, detailed skin texture and depth of field, "
+      },
+      {
+        id: "realistic_25d",
+        name: "リアル・実写寄り2.5D",
+        desc: "アニメの可愛さを残しつつ、肌質や光を写真に近づけた表現。",
+        prefix: "masterpiece, best quality, highres, 2.5d, realistic, photorealistic, raw photo",
+        suffix: "skin pores, natural lighting, studio lighting, shallow depth of field, bokeh, sharp focus",
+        geminiPrefix: "Art style features photorealistic 2.5D style, natural studio lighting, realistic skin texture, shallow depth of field with soft bokeh, sharp focus, "
+      }
+    ];
 
-    // 定義：Gemini用にセットするアートスタイルプレフィックス
-    const GEMINI_PREFIX = "Art style features delicate fine-line pen work, soft brush stroke realism, highly detailed and intricately drawn. Smooth cel-shading with soft gradients, ambient lighting with delicate highlights. Textures include visible ribbed fabric knit, soft skin texture. Warm, desaturated, harmonious color palette, high fidelity anime style, ";
+    // 1. スタイル選択UIの描画
+    function renderStyleSelector() {
+      const grid = document.getElementById('style-grid');
+      grid.innerHTML = '';
 
-    // 1. JSON読み込みと初期化（キャッシュ無効化クエリ付き）
+      STYLE_PRESETS.forEach(style => {
+        const card = document.createElement('div');
+        card.className = `style-card ${style.id === currentStyleId ? 'active' : ''}`;
+        card.innerHTML = `
+          <div class="style-card-title">
+            <span>${style.name}</span>
+            <span>${style.id === currentStyleId ? '✓' : ''}</span>
+          </div>
+          <div class="style-card-desc">${style.desc}</div>
+        `;
+        card.addEventListener('click', () => {
+          currentStyleId = style.id;
+          renderStyleSelector();
+          // 既に出力されている場合は即座に再生成して反映
+          if (document.getElementById('output-domo').value) {
+            generatePrompts();
+          }
+        });
+        grid.appendChild(card);
+      });
+    }
+
+    // 2. JSON読み込みと初期化
     async function fetchAndRenderJSON() {
       const urlInput = document.getElementById('json-url').value.trim();
       const statusMsg = document.getElementById('status-msg');
@@ -391,7 +517,7 @@
       }
     }
 
-    // 2. UIの動的構築
+    // 3. アコーディオンUIの動的構築
     function renderUI(data) {
       const root = document.getElementById('accordion-root');
       root.innerHTML = '';
@@ -431,6 +557,9 @@
               pill.className = 'pill';
               pill.textContent = item.name;
               pill.dataset.value = item.value;
+              if (item.desc) {
+                pill.title = item.desc;
+              }
 
               pill.addEventListener('click', () => {
                 pill.classList.toggle('selected');
@@ -451,7 +580,7 @@
       }
     }
 
-    // 3. 親・祖父階層のハイライトと件数バッジの更新
+    // 4. 親・祖父階層のハイライトと件数バッジの更新
     function updateCategoryHighlights() {
       document.querySelectorAll('.top-category').forEach(topEl => {
         const topSelectedCount = topEl.querySelectorAll('.pill.selected').length;
@@ -494,57 +623,80 @@
     function removeBadge(summaryEl) {
       if (!summaryEl) return;
       const badge = summaryEl.querySelector('.badge-count');
-      if (badge) {
-        badge.remove();
-      }
+      if (badge) badge.remove();
     }
 
-    // 4. プロンプト生成（先頭・末尾の自動結合）
+    // 5. プロンプト生成（ハイブリッド配置＋自動クリーニング＆重複除去）
     function generatePrompts() {
+      const style = STYLE_PRESETS.find(s => s.id === currentStyleId) || STYLE_PRESETS[0];
       const selectedPills = document.querySelectorAll('.pill.selected');
-      const values = Array.from(selectedPills).map(p => p.dataset.value);
-      const combined = values.join('');
 
-      // DomoAI用出力: [選択項目] + [末尾デフォルト文言]
-      const domoOutput = combined ? `${combined}${SUFFIX_TEXT}` : SUFFIX_TEXT;
+      // 選択された値を結合（末尾スペースのみの色タグは直後のタグと結合される）
+      let rawMiddle = '';
+      selectedPills.forEach(p => {
+        const val = p.dataset.value;
+        if (!val) return;
+        // 色タグ（カンマを含まず末尾スペース）ならそのまま結合、それ以外はカンマを保証
+        if (!val.includes(',') && val.endsWith(' ')) {
+          rawMiddle += val;
+        } else {
+          const trimmed = val.trim();
+          rawMiddle += trimmed.endsWith(',') ? `${trimmed} ` : `${trimmed}, `;
+        }
+      });
 
-      // Gemini用出力: [アートスタイル指定プレフィックス] + [選択項目] + [末尾デフォルト文言]
-      const gemOutput = `${GEMINI_PREFIX}${domoOutput}`;
+      // [先頭コア] + [中盤シチュエーション] + [末尾仕上げ] を結合してクリーニング
+      const fullRaw = [style.prefix, rawMiddle, style.suffix].filter(Boolean).join(', ');
+      const tags = fullRaw
+        .split(',')
+        .map(t => t.trim())
+        .filter(t => t.length > 0);
+
+      // 重複タグを順序を保ったまま除去（大文字小文字を区別せずチェック）
+      const uniqueTags = [];
+      const seenLower = new Set();
+      for (const tag of tags) {
+        const lower = tag.toLowerCase();
+        if (!seenLower.has(lower)) {
+          seenLower.add(lower);
+          uniqueTags.push(tag);
+        }
+      }
+
+      const domoOutput = uniqueTags.join(', ');
+      const gemOutput = `${style.geminiPrefix}${domoOutput}`;
 
       document.getElementById('output-domo').value = domoOutput;
       document.getElementById('output-gem').value = gemOutput;
     }
 
-    // 5. クリップボードへのコピー機能
+    // 6. クリップボードへのコピー機能
     async function copyPrompt(textareaId, buttonId) {
       const textarea = document.getElementById(textareaId);
       const button = document.getElementById(buttonId);
-
       if (!textarea.value) return;
 
       try {
         await navigator.clipboard.writeText(textarea.value);
-        const originalText = button.textContent;
-        button.textContent = "✅ コピー完了!";
-        button.classList.add('copied');
-
-        setTimeout(() => {
-          button.textContent = originalText;
-          button.classList.remove('copied');
-        }, 1500);
+        showCopiedFeedback(button);
       } catch (err) {
         textarea.select();
         document.execCommand('copy');
-        button.textContent = "✅ コピー完了!";
-        button.classList.add('copied');
-        setTimeout(() => {
-          button.textContent = "📋 コピー";
-          button.classList.remove('copied');
-        }, 1500);
+        showCopiedFeedback(button);
       }
     }
 
-    // 6. リセットとクリア
+    function showCopiedFeedback(button) {
+      const originalText = button.textContent;
+      button.textContent = "✅ コピー完了!";
+      button.classList.add('copied');
+      setTimeout(() => {
+        button.textContent = originalText;
+        button.classList.remove('copied');
+      }, 1500);
+    }
+
+    // 7. リセットとクリア
     function resetAll() {
       document.querySelectorAll('.pill.selected').forEach(p => p.classList.remove('selected'));
       updateCategoryHighlights();
@@ -556,8 +708,11 @@
       document.getElementById('output-gem').value = '';
     }
 
-    // ページロード時に自動読み込み
-    window.addEventListener('DOMContentLoaded', fetchAndRenderJSON);
+    // 初期化
+    window.addEventListener('DOMContentLoaded', () => {
+      renderStyleSelector();
+      fetchAndRenderJSON();
+    });
   </script>
 </body>
 </html>
