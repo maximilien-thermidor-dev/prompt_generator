@@ -2026,27 +2026,9 @@
       ]
     },
     "チンポ": {
-      "アイテム": [
+      "サイズ・形状・ディテール": [
         {
-          "name": "ゴム着用",
-          "value": "condom on penis, "
-        },
-        {
-          "name": "チンポの影",
-          "value": "penis shadow, "
-        },
-        {
-          "name": "透明チンポ",
-          "value": "x-ray, transparent penis, "
-        },
-        {
-          "name": "自分でシコる",
-          "value": "male masturbation, "
-        }
-      ],
-      "サイズ": [
-        {
-          "name": "巨大（ヒュージ）",
+          "name": "巨大（ヒュージ・巨根）",
           "value": "huge penis, massive penis, "
         },
         {
@@ -2060,20 +2042,26 @@
         {
           "name": "小ぶり・控えめ",
           "value": "small penis, "
-        }
-      ],
-      "形状": [
+        },
         {
-          "name": "血管浮き",
+          "name": "血管浮き・脈打ち",
           "value": "veiny penis, pulsating, "
         },
         {
-          "name": "反り（上向き）",
+          "name": "反り（上向きカーブ）",
           "value": "curved penis, upward curve, "
         },
         {
-          "name": "包茎",
+          "name": "亀頭強調・カリ高",
+          "value": "large glans, flared head, detailed penis, "
+        },
+        {
+          "name": "包茎（皮かぶり）",
           "value": "uncircumcised, foreskin, "
+        },
+        {
+          "name": "玉袋・睾丸強調",
+          "value": "large testicles, heavy balls, "
         },
         {
           "name": "勃起（カチカチ）",
@@ -2086,12 +2074,66 @@
         {
           "name": "萎え（平常時）",
           "value": "flaccid penis, "
+        },
+        {
+          "name": "男性の陰毛（濃いめ）",
+          "value": "male pubic hair, dense pubic hair, "
         }
       ],
-      "分泌物": [
+      "見え方・アングル・状態": [
+        {
+          "name": "ズボン・下着越しのもっこり",
+          "value": "bulge, erection under clothes, tented pants, "
+        },
+        {
+          "name": "チャック・パンツからチラ見え",
+          "value": "penis peek, unzipped pants, partially exposed penis, "
+        },
+        {
+          "name": "顔のすぐ横に迫る（圧迫感）",
+          "value": "penis near face, penis on cheek, size comparison, "
+        },
+        {
+          "name": "チンポの影（シルエット演出）",
+          "value": "penis shadow, shadow on face, "
+        },
+        {
+          "name": "透明チンポ（透け表現）",
+          "value": "transparent penis, x-ray, "
+        },
+        {
+          "name": "モザイク・白抜き修正（日本風）",
+          "value": "mosaic censoring, bar censor, censored, "
+        }
+      ],
+      "分泌物・濡れ・アイテム": [
         {
           "name": "先走り汁（カウパー）",
           "value": "precum, precum leaking, "
+        },
+        {
+          "name": "糸引くカウパー・垂れ",
+          "value": "precum string, dripping precum, "
+        },
+        {
+          "name": "愛液で濡れ光沢",
+          "value": "wet penis, glistening penis, pussy juice on penis, "
+        },
+        {
+          "name": "精液まみれ（射精直後）",
+          "value": "cum on penis, messy penis, "
+        },
+        {
+          "name": "ゴム着用（コンドーム）",
+          "value": "condom on penis, "
+        },
+        {
+          "name": "ゴムに溜まった精液",
+          "value": "used condom, cum in condom, "
+        },
+        {
+          "name": "自分でシコる",
+          "value": "male masturbation, "
         }
       ]
     },
@@ -2188,6 +2230,91 @@
         {
           "name": "精液まみれ（肉便器）",
           "value": "cumdump, "
+        }
+      ]
+    },
+    "断面図・透視・内部描写": {
+      "断面図・透視の基本スタイル": [
+        {
+          "name": "断面図（基本・内部描写）",
+          "value": "cross-section, internal view, ",
+          "desc": "結合部の内部構造を断面で描く基本指定。"
+        },
+        {
+          "name": "漫画風の枠内断面図（ワイプ表示）",
+          "value": "cross-section, cutaway inset, internal view, ",
+          "desc": "画面の隅に小窓（枠）で断面図を差し込むエロ漫画表現。"
+        },
+        {
+          "name": "透視・レントゲン風（X-ray）",
+          "value": "x-ray, internal view, translucent body, ",
+          "desc": "お腹の表面が透けて内部が見える透視表現。"
+        },
+        {
+          "name": "子宮・膣内クローズアップ",
+          "value": "uterus, womb, vaginal interior, cross-section, ",
+          "desc": "膣壁のヒダや子宮口を詳細に描く内部アップ。"
+        }
+      ],
+      "挿入・奥突き・腹ボコ描写": [
+        {
+          "name": "奥まで完全挿入の断面",
+          "value": "cross-section, deep penetration, vaginal interior, ",
+          "desc": "根元までしっかり収まっている断面図。"
+        },
+        {
+          "name": "子宮口突き・ノック（最奥）",
+          "value": "cross-section, cervix, hitting cervix, deep penetration, ",
+          "desc": "先端が子宮口をぐいぐい押し上げている断面。"
+        },
+        {
+          "name": "子宮内挿入（貫通・奥入り）",
+          "value": "cross-section, womb penetration, cervix penetration, ",
+          "desc": "子宮口の奥まで入り込んだ過激な漫画的断面。"
+        },
+        {
+          "name": "ピストン・激しい出し入れ断面",
+          "value": "cross-section, thrusting, vaginal folds, motion lines, ",
+          "desc": "ヒダを擦りながら激しく動く内部描写。"
+        },
+        {
+          "name": "腹ボコ・お腹の膨らみ（外見）",
+          "value": "stomach bulge, deep penetration, ",
+          "desc": "奥まで入った先端の形がお腹の表面にぽっこり浮き出る表現。"
+        },
+        {
+          "name": "アナル挿入の断面図",
+          "value": "anal, cross-section, internal view, colon, ",
+          "desc": "アナルセックス時の内部断面描写。"
+        }
+      ],
+      "中出し・射精断面・溢れ": [
+        {
+          "name": "膣内射精・中出し断面（勢い）",
+          "value": "internal cumshot, creampie, cross-section, cum in pussy, ",
+          "desc": "膣内に勢いよく射精している瞬間の断面。"
+        },
+        {
+          "name": "子宮内へ直接射精（子宮中出し）",
+          "value": "internal cumshot, cum in womb, cervix, cross-section, ",
+          "desc": "子宮の奥へ直接精液が注ぎ込まれる断面図。"
+        },
+        {
+          "name": "精液で満たされ溢れ出す断面",
+          "value": "overflowing cum, cum in uterus, filled womb, cross-section, ",
+          "desc": "子宮と膣内が精液でいっぱいになり溢れ出ている状態。"
+        },
+        {
+          "name": "大量中出しでお腹膨らみ（ボテ腹）",
+          "value": "cum inflation, stomach bulge, internal cumshot, ",
+          "desc": "大量の精液でお腹が膨らんだ漫画的誇張表現。"
+        }
+      ],
+      "トイ・異物挿入の断面": [
+        {
+          "name": "バイブ・ディルド挿入断面",
+          "value": "vibrator, dildo, cross-section, internal view, ",
+          "desc": "おもちゃが膣内で振動・圧迫している断面図。"
         }
       ]
     }
@@ -2951,50 +3078,94 @@
       ]
     },
     "まんこ": {
-      "形状・質感": [
+      "形状・色味・質感": [
         {
-          "name": "縦スジ",
-          "value": "cleft of venus, "
+          "name": "縦スジ（閉じた割れ目）",
+          "value": "cleft of venus, closed pussy, "
         },
         {
-          "name": "すじ（服越し）",
-          "value": "cameltoe, "
-        },
-        {
-          "name": "ふっくら",
+          "name": "ふっくら（盛り上がり）",
           "value": "puffy vulva, "
         },
         {
-          "name": "ぷにまん",
-          "value": "fat mons, "
+          "name": "ぷにまん（柔らかな丘）",
+          "value": "fat mons, soft vulva, "
         },
         {
-          "name": "控えめな花弁",
-          "value": "hidden labia, "
+          "name": "肉厚・むっちり",
+          "value": "fleshy pussy, "
         },
         {
-          "name": "露出した花弁",
-          "value": "protruding labia, "
+          "name": "控えめな花弁（小陰唇隠し）",
+          "value": "hidden labia, neat pussy, "
         },
         {
-          "name": "マン汁",
+          "name": "露出した花弁（ビラビラ）",
+          "value": "protruding labia, detailed labia, "
+        },
+        {
+          "name": "綺麗なピンク・淡色",
+          "value": "pink pussy, pale pink vulva, "
+        },
+        {
+          "name": "きつく締まった膣口",
+          "value": "tight pussy, "
+        },
+        {
+          "name": "ぽっかり拡がり（事後・使用後）",
+          "value": "gaping, spread pussy, after sex, "
+        }
+      ],
+      "見え方・チラ見え・アングル": [
+        {
+          "name": "パンティの隙間・ずらしチラ見え",
+          "value": "pussy peek, panties aside, partially visible pussy, "
+        },
+        {
+          "name": "太ももの隙間から覗く",
+          "value": "visible pussy between thighs, thigh gap, "
+        },
+        {
+          "name": "後ろから見える秘部（バック視線）",
+          "value": "pussy from behind, ass and pussy, "
+        },
+        {
+          "name": "お尻・アナルとセットで丸見え",
+          "value": "pussy and anus, spread legs, full view, "
+        },
+        {
+          "name": "服・下着越しのスジ（キャメルトゥ）",
+          "value": "cameltoe, tight clothes, "
+        },
+        {
+          "name": "モザイク・白抜き・修正線",
+          "value": "mosaic censoring, bar censor, censored, "
+        }
+      ],
+      "濡れ・愛液・分泌物": [
+        {
+          "name": "マン汁（基本）",
           "value": "pussy juice, "
         },
         {
-          "name": "マン汁溜まり",
-          "value": "juice puddle, "
+          "name": "しっとり濡れ光沢（ツヤ）",
+          "value": "wet pussy, glistening pussy, glossy vulva, "
         },
         {
-          "name": "垂れたマン汁",
-          "value": "pussy juice trail, "
+          "name": "愛液の糸引き（ねっとり）",
+          "value": "pussy juice string, sticky juice, "
         },
         {
-          "name": "マン汁のシミ",
-          "value": "pussy juice stain, "
+          "name": "垂れたマン汁（太もも伝い）",
+          "value": "pussy juice trail, dripping juice, "
         },
         {
-          "name": "肉厚",
-          "value": "fleshy pussy, "
+          "name": "マン汁溜まり（床・シーツ）",
+          "value": "juice puddle, wet sheets, "
+        },
+        {
+          "name": "マン汁のシミ（下着・服）",
+          "value": "pussy juice stain, damp panties, "
         }
       ],
       "クリトリス": [
@@ -3007,30 +3178,38 @@
           "value": "visible clitoris, "
         },
         {
-          "name": "勃起",
-          "value": "swollen clitoris, "
+          "name": "勃起・充血",
+          "value": "swollen clitoris, erect clitoris, "
         }
       ],
       "陰毛": [
         {
-          "name": "パイパン",
-          "value": "hairless pussy, "
+          "name": "パイパン（無毛）",
+          "value": "hairless pussy, shaved pussy, "
         },
         {
-          "name": "生えかけ",
-          "value": "black sparse pubic hair, "
+          "name": "生えかけ・薄め",
+          "value": "black sparse pubic hair, light pubic hair, "
         },
         {
-          "name": "通常",
+          "name": "整えられた陰毛（逆三角）",
+          "value": "trimmed pubic hair, neat pubic hair, "
+        },
+        {
+          "name": "通常（ナチュラル）",
           "value": "black pubic hair, "
         },
         {
-          "name": "剛毛",
-          "value": "black excessive pubic hair, "
+          "name": "剛毛・濃いめ",
+          "value": "black excessive pubic hair, hairy pussy, "
         },
         {
-          "name": "はみ毛",
+          "name": "下着からはみ毛",
           "value": "black pubic hair peeking, "
+        },
+        {
+          "name": "愛液・汗で濡れて張り付く陰毛",
+          "value": "wet pubic hair, glistening pubic hair, "
         }
       ]
     },
