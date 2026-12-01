@@ -61,44 +61,18 @@
           "value": "1girl, standing in crowd, spectators, "
         }
       ],
-      "レズのお相手": [
-        {
-          "name": "顔が見えない",
-          "value": "faceless girl, "
-        },
-        {
-          "name": "頭が見切れる",
-          "value": "girl head out of frame, "
-        },
-        {
-          "name": "POV",
-          "value": "girl pov, "
-        },
-        {
-          "name": "視聴者の手",
-          "value": "girl pov hands, "
-        }
-      ],
-      "男の設定": [
-        {
-          "name": "顔が見えない",
-          "value": "faceless male, "
-        },
-        {
-          "name": "頭が見切れる",
-          "value": "male head out of frame, "
-        },
-        {
-          "name": "POV",
-          "value": "male pov, "
-        },
-        {
-          "name": "視聴者の手",
-          "value": "pov hands, "
-        },
+      "相手の体型・属性": [
         {
           "name": "太った男",
           "value": "fat male, "
+        },
+        {
+          "name": "背の高い男（体格差）",
+          "value": "tall male, size difference, "
+        },
+        {
+          "name": "筋肉質な男",
+          "value": "muscular male, "
         }
       ]
     },
@@ -355,10 +329,6 @@
     },
     "クローズアップ": {
       "場所": [
-        {
-          "name": "かなりアップ",
-          "value": "extreme close up, "
-        },
         {
           "name": "瞳のクローズアップ",
           "value": "eyes focus, "
@@ -1611,143 +1581,447 @@
     }
   },
   "4. セックス・奉仕": {
-    "ちんぽ奉仕": {
-      "基本": [
+    "フェラ・口奉仕（オーラル）": {
+      "基本・体勢": [
         {
-          "name": "フェラチオ",
-          "value": "fellatio, "
+          "name": "フェラチオ（基本）",
+          "value": "fellatio, oral, "
         },
         {
-          "name": "イマラチオ",
-          "value": "irrumatio, "
+          "name": "上目遣いフェラ（カメラ目線）",
+          "value": "fellatio, looking up at viewer, upturned eyes, "
         },
         {
-          "name": "喉の奥まで",
-          "value": "deepthroat, "
+          "name": "膝立ちフェラ（ご奉仕姿勢）",
+          "value": "kneeling, fellatio, "
         },
         {
-          "name": "ちんこ舐め",
-          "value": "licking penis, "
+          "name": "しゃがみフェラ（見上げ）",
+          "value": "squatting, fellatio, looking up, "
         },
         {
-          "name": "玉舐め",
+          "name": "咥えたまま視線を送る",
+          "value": "penis in mouth, looking at viewer, blush, "
+        },
+        {
+          "name": "手添えフェラ（手コキ併用）",
+          "value": "fellatio, hand on penis, "
+        },
+        {
+          "name": "Wフェラ（2人で同時）",
+          "value": "double fellatio, 2girls, "
+        }
+      ],
+      "舐め・責め・ディテール": [
+        {
+          "name": "竿舐め・ペロペロ",
+          "value": "licking penis, tongue out, "
+        },
+        {
+          "name": "亀頭舐め・先端責め",
+          "value": "licking glans, tip in mouth, tongue on tip, "
+        },
+        {
+          "name": "玉舐め・睾丸舐め",
           "value": "licking testicles, "
         },
         {
-          "name": "手コキ",
-          "value": "hand job, "
+          "name": "じゅぽフェラ（頬がすぼむ・吸い付き）",
+          "value": "fellatio, sucking, hollow cheeks, saliva, "
         },
         {
-          "name": "手コキ",
-          "value": "one hand handjob, "
+          "name": "頬膨らみフェラ（口内突き上げ）",
+          "value": "fellatio, cheek bulge, "
         },
         {
-          "name": "足コキ",
-          "value": "foot job, "
+          "name": "イマラチオ（喉奥押し込み）",
+          "value": "irrumatio, deepthroat, head grab, tears, "
         },
         {
-          "name": "靴コキ",
-          "value": "shoe job, "
+          "name": "ディープスロート（根元まで）",
+          "value": "deepthroat, gagging, saliva trail, "
         },
         {
-          "name": "パイズリ",
-          "value": "paizuri, "
+          "name": "唾液糸引き・よだれフェラ",
+          "value": "fellatio, saliva trail, drooling, messy, "
         },
         {
-          "name": "衣服越しパイズリ",
-          "value": "paizuri under clothes, "
+          "name": "ごっくん（精液飲み込み）",
+          "value": "gokkun, cum in mouth, swallowing, "
         },
         {
-          "name": "馬乗りパイズリ",
-          "value": "straddling paizuri, "
-        },
-        {
-          "name": "授乳手コキ",
-          "value": "breast sucking handjob, "
-        },
-        {
-          "name": "ごっくん",
-          "value": "gokkun, "
-        },
-        {
-          "name": "亀頭責め",
-          "value": "glans job, "
-        },
-        {
-          "name": "射精後攻め",
-          "value": "post orgasm torture, "
-        },
-        {
-          "name": "股間踏みつけ",
-          "value": "crotch stomping, "
-        }
-      ],
-      "手コキ": [
-        {
-          "name": "抱きしめ",
-          "value": "cuddling hand job, "
-        },
-        {
-          "name": "両手",
-          "value": "double hand job, "
-        },
-        {
-          "name": "ズボンの上から",
-          "value": "hand job over clothes, "
-        },
-        {
-          "name": "背後から",
-          "value": "reach-around, hand job, "
-        },
-        {
-          "name": "疑似",
-          "value": "simulated hand job, "
-        },
-        {
-          "name": "素振り",
-          "value": "hand job gesture, "
-        }
-      ],
-      "足コキ": [
-        {
-          "name": "両足",
-          "value": "two-footed foot job, "
-        },
-        {
-          "name": "疑似足",
-          "value": "simulated foot job, "
-        },
-        {
-          "name": "素股",
-          "value": "thigh sex, "
+          "name": "お掃除フェラ（射精後舐め）",
+          "value": "after sex, licking penis, cum on penis, "
         }
       ]
     },
-    "まんこ奉仕": {
-      "基本": [
+    "パイズリ・胸奉仕": {
+      "パイズリ・バリエーション": [
         {
-          "name": "手マン",
-          "value": "fingering, "
+          "name": "パイズリ（基本・挟み込み）",
+          "value": "paizuri, breasts around penis, "
         },
         {
-          "name": "手マン",
-          "value": "fingering another, "
+          "name": "上目遣いパイズリ（カメラ目線）",
+          "value": "paizuri, looking up at viewer, blush, "
         },
         {
-          "name": "クンニ",
-          "value": "cunnilingus, "
+          "name": "パイズリ＋フェラ（先端舐め）",
+          "value": "paizuri, licking tip, tongue out, "
+        },
+        {
+          "name": "服越し・ブラ越しパイズリ",
+          "value": "paizuri under clothes, clothed paizuri, "
+        },
+        {
+          "name": "馬乗りパイズリ（上から圧迫）",
+          "value": "straddling paizuri, on top, "
+        },
+        {
+          "name": "ナイズリ（微乳・すりつけ）",
+          "value": "naizuri, flat chest, rubbing penis on chest, "
+        },
+        {
+          "name": "授乳手コキ（乳首吸わせ＋手コキ）",
+          "value": "breast sucking, handjob, motherly, "
+        },
+        {
+          "name": "パイズリ挟射（胸の間へ射精）",
+          "value": "paizuri, cum on breasts, cumshot, "
         }
-      ],
+      ]
+    },
+    "手コキ・足コキ・体奉仕": {
       "手コキ": [
         {
-          "name": "抱きしめ",
-          "value": "cuddling hand job, "
+          "name": "片手手コキ（基本）",
+          "value": "handjob, one-handed handjob, "
+        },
+        {
+          "name": "両手手コキ（しっかり握り）",
+          "value": "double handjob, two-handed handjob, "
+        },
+        {
+          "name": "抱きしめ手コキ（密着・耳元）",
+          "value": "cuddling handjob, hug, "
+        },
+        {
+          "name": "背後から手コキ（リーチアラウンド）",
+          "value": "reach-around, handjob from behind, "
+        },
+        {
+          "name": "ズボンの上から手コキ（服越し）",
+          "value": "handjob over clothes, groping crotch, "
+        },
+        {
+          "name": "亀頭責め（指先こねくり）",
+          "value": "glans job, teasing tip, "
+        },
+        {
+          "name": "射精後責め（男潮・追い手コキ）",
+          "value": "post orgasm torture, handjob, cum, "
+        },
+        {
+          "name": "手コキ素振り・疑似",
+          "value": "handjob gesture, simulated handjob, "
         }
       ],
-      "足コキ": [
+      "足コキ・靴コキ": [
         {
-          "name": "両足",
-          "value": "two-footed foot job, "
+          "name": "足コキ（片足・素足）",
+          "value": "footjob, barefoot, "
+        },
+        {
+          "name": "両足コキ（挟み込み）",
+          "value": "two-footed footjob, feet on penis, "
+        },
+        {
+          "name": "靴下・ニーソ足コキ",
+          "value": "footjob, socks, thighhighs, "
+        },
+        {
+          "name": "黒タイツ・パンスト足コキ",
+          "value": "footjob, black pantyhose, pantyhose footjob, "
+        },
+        {
+          "name": "靴コキ（ローファー・ヒール）",
+          "value": "shoejob, loafers, high heels, "
+        },
+        {
+          "name": "股間踏みつけ（Sっ気）",
+          "value": "crotch stomping, stepping on crotch, femdom, "
+        }
+      ],
+      "素股・尻コキ・全身奉仕": [
+        {
+          "name": "素股・太ももコキ（挟み込み）",
+          "value": "thigh sex, intercrural sex, squeezing thighs, "
+        },
+        {
+          "name": "尻コキ（お尻の割れ目に挟む）",
+          "value": "buttjob, penis between ass, from behind, "
+        },
+        {
+          "name": "脇コキ（脇に挟む）",
+          "value": "armpit sex, armpit job, "
+        },
+        {
+          "name": "髪コキ（ロングヘア巻きつけ）",
+          "value": "hairjob, long hair, "
+        },
+        {
+          "name": "マットプレイ・全身泡奉仕",
+          "value": "soapy body, body slide, sumata, wet skin, "
+        }
+      ]
+    },
+    "女性への奉仕（クンニ・手マン・全身愛撫）": {
+      "クンニ・秘部責め": [
+        {
+          "name": "クンニ（基本）",
+          "value": "cunnilingus, licking pussy, "
+        },
+        {
+          "name": "顔面騎乗クンニ",
+          "value": "facesitting, cunnilingus, sitting on face, "
+        },
+        {
+          "name": "シックスナイン（69・相互奉仕）",
+          "value": "69, mutual oral, fellatio, cunnilingus, "
+        },
+        {
+          "name": "クリトリス舐め・吸い",
+          "value": "licking clitoris, clitoris stimulation, "
+        },
+        {
+          "name": "手マン（前から指入れ）",
+          "value": "fingering, fingers inside pussy, "
+        },
+        {
+          "name": "後ろから手マン（バック手マン）",
+          "value": "fingering from behind, reach-around, "
+        },
+        {
+          "name": "アナル舐め（リミング）",
+          "value": "anilingus, licking anus, "
+        }
+      ],
+      "全身リップ・胸・部位愛撫": [
+        {
+          "name": "乳首吸い・舐め",
+          "value": "breast sucking, nipple licking, "
+        },
+        {
+          "name": "前から胸揉み",
+          "value": "breast grab from front, groping breasts, "
+        },
+        {
+          "name": "後ろから胸揉み",
+          "value": "breast grab from behind, "
+        },
+        {
+          "name": "横から胸揉み・乳首責め",
+          "value": "breast grab from side, nipple stimulation, "
+        },
+        {
+          "name": "首筋・うなじ舐め（キス）",
+          "value": "licking neck, kissing neck, "
+        },
+        {
+          "name": "耳舐め・耳噛み",
+          "value": "licking ear, ear biting, "
+        },
+        {
+          "name": "脇舐め",
+          "value": "licking armpit, arms up, "
+        },
+        {
+          "name": "足舐め・足指舐め",
+          "value": "licking foot, toe sucking, "
+        },
+        {
+          "name": "ディープキス（舌絡め）",
+          "value": "french kiss, tongue kiss, saliva trail, "
+        }
+      ]
+    },
+    "セックス": {
+      "体位": [
+        {
+          "name": "正常位（基本）",
+          "value": "sex, missionary, "
+        },
+        {
+          "name": "密着正常位（ハグ・恋人繋ぎ）",
+          "value": "sex, missionary, hugging, holding hands, "
+        },
+        {
+          "name": "抱え込み正常位（両足抱え）",
+          "value": "sex, missionary, knees to chest, holding own legs, "
+        },
+        {
+          "name": "片足上げ正常位",
+          "value": "sex, missionary, one leg up, "
+        },
+        {
+          "name": "種付けプレス（深く押し込み）",
+          "value": "sex, mating press, legs up, deep penetration, "
+        },
+        {
+          "name": "後背位（四つん這いバック）",
+          "value": "sex, doggystyle, on all fours, "
+        },
+        {
+          "name": "お尻突き出しバック",
+          "value": "sex, doggystyle, top-down bottom-up, arching back, "
+        },
+        {
+          "name": "寝バック（うつ伏せ密着）",
+          "value": "sex, prone bone, lying on stomach, "
+        },
+        {
+          "name": "立バック（基本）",
+          "value": "sex from behind, standing doggy, "
+        },
+        {
+          "name": "立バック（壁に手をつき振り返り）",
+          "value": "sex from behind, standing doggy, hands on wall, looking back, "
+        },
+        {
+          "name": "立バック（片足上げ）",
+          "value": "sex from behind, standing doggy, leg up, "
+        },
+        {
+          "name": "騎乗位（基本）",
+          "value": "sex, cowgirl position, "
+        },
+        {
+          "name": "対面騎乗位（前かがみ密着）",
+          "value": "sex, cowgirl position, leaning forward, hugging, "
+        },
+        {
+          "name": "M字開脚騎乗位",
+          "value": "sex, cowgirl position, m-shaped leg spread, "
+        },
+        {
+          "name": "背面騎乗位",
+          "value": "sex, reverse cowgirl position, looking back, "
+        },
+        {
+          "name": "ちんぐり騎乗位",
+          "value": "sex, amazon position, "
+        },
+        {
+          "name": "対面座位",
+          "value": "sex, upright straddle, sitting on lap, "
+        },
+        {
+          "name": "背面座位",
+          "value": "sex, reverse upright straddle, "
+        },
+        {
+          "name": "側位（スプーン）",
+          "value": "sex, spooning, lying on side, "
+        },
+        {
+          "name": "足上げ側位",
+          "value": "sex, spooning, leg up, "
+        },
+        {
+          "name": "立ちセックス（対面・駅弁）",
+          "value": "sex, standing sex, face to face, suspended congress, "
+        },
+        {
+          "name": "背面駅弁",
+          "value": "sex, reverse suspended congress, "
+        },
+        {
+          "name": "羽交い絞めセックス",
+          "value": "sex, full nelson, "
+        },
+        {
+          "name": "アナルセックス（後背位）",
+          "value": "sex, anal, doggystyle, "
+        },
+        {
+          "name": "アナルセックス（正常位）",
+          "value": "sex, anal, missionary, "
+        },
+        {
+          "name": "3P・二穴同時（サンドイッチ）",
+          "value": "threesome, double penetration, "
+        }
+      ],
+      "動作": [
+        {
+          "name": "手をつなぐ",
+          "value": "holding hands, "
+        },
+        {
+          "name": "片手を後ろに付く",
+          "value": "one hand behind back, "
+        },
+        {
+          "name": "手を男子の脚に",
+          "value": "hand on boy leg, "
+        },
+        {
+          "name": "しゃがみ騎乗位",
+          "value": "squatting, "
+        },
+        {
+          "name": "尻掴み",
+          "value": "ass grab, "
+        },
+        {
+          "name": "膝に座る",
+          "value": "sitting on lap, "
+        },
+        {
+          "name": "だいしゅきホールド",
+          "value": "leg lock, "
+        },
+        {
+          "name": "腕を首に回す",
+          "value": "arms around neck, "
+        },
+        {
+          "name": "激しい腰振り・ピストン",
+          "value": "hip thrust, thrusting, motion lines, "
+        },
+        {
+          "name": "シーツを握りしめる",
+          "value": "gripping sheets, clenched hands, "
+        },
+        {
+          "name": "背中を反らせて絶頂",
+          "value": "arching back, trembling, climax, "
+        },
+        {
+          "name": "足を腰に絡める（カニばさみ）",
+          "value": "leg lock, legs wrapped around waist, "
+        }
+      ],
+      "挿入深度・接合部": [
+        {
+          "name": "浅い挿入（先端だけ）",
+          "value": "shallow penetration, tip only, just the head, "
+        },
+        {
+          "name": "半分まで（中間）",
+          "value": "halfway inserted, partial penetration, "
+        },
+        {
+          "name": "外に出ている部分の強調",
+          "value": "visible penis, shaft visible, "
+        },
+        {
+          "name": "入り口の広がり・緊張",
+          "value": "stretched opening, skin tension, pussy stretching, "
+        },
+        {
+          "name": "結合部のアップ",
+          "value": "insertion close-up, genital focus, "
         }
       ]
     },
@@ -1763,7 +2037,7 @@
         },
         {
           "name": "透明チンポ",
-          "value": "penis shadow, "
+          "value": "x-ray, transparent penis, "
         },
         {
           "name": "自分でシコる",
@@ -1914,240 +2188,6 @@
         {
           "name": "精液まみれ（肉便器）",
           "value": "cumdump, "
-        }
-      ]
-    },
-    "セックス": {
-      "体位": [
-        {
-          "name": "正常位（基本）",
-          "value": "sex, missionary, "
-        },
-        {
-          "name": "密着正常位（ハグ・恋人繋ぎ）",
-          "value": "sex, missionary, hugging, holding hands, "
-        },
-        {
-          "name": "抱え込み正常位（両足抱え）",
-          "value": "sex, missionary, knees to chest, holding own legs, "
-        },
-        {
-          "name": "片足上げ正常位",
-          "value": "sex, missionary, one leg up, "
-        },
-        {
-          "name": "種付けプレス（深く押し込み）",
-          "value": "sex, mating press, legs up, deep penetration, "
-        },
-        {
-          "name": "後背位（四つん這いバック）",
-          "value": "sex, doggystyle, on all fours, "
-        },
-        {
-          "name": "お尻突き出しバック",
-          "value": "sex, doggystyle, top-down bottom-up, arching back, "
-        },
-        {
-          "name": "寝バック（うつ伏せ密着）",
-          "value": "sex, prone bone, lying on stomach, "
-        },
-        {
-          "name": "立バック（基本）",
-          "value": "sex from behind, standing doggy, "
-        },
-        {
-          "name": "立バック（壁に手をつき振り返り）",
-          "value": "sex from behind, standing doggy, hands on wall, looking back, "
-        },
-        {
-          "name": "立バック（片足上げ）",
-          "value": "sex from behind, standing doggy, leg up, "
-        },
-        {
-          "name": "騎乗位（基本）",
-          "value": "sex, cowgirl position, "
-        },
-        {
-          "name": "対面騎乗位（前かがみ密着）",
-          "value": "sex, cowgirl position, leaning forward, hugging, "
-        },
-        {
-          "name": "M字開脚騎乗位",
-          "value": "sex, cowgirl position, m-shaped leg spread, "
-        },
-        {
-          "name": "背面騎乗位",
-          "value": "sex, reverse cowgirl position, looking back, "
-        },
-        {
-          "name": "ちんぐり騎乗位",
-          "value": "sex, amazon position, "
-        },
-        {
-          "name": "対面座位",
-          "value": "sex, upright straddle, sitting on lap, "
-        },
-        {
-          "name": "背面座位",
-          "value": "sex, reverse upright straddle, "
-        },
-        {
-          "name": "側位（スプーン）",
-          "value": "sex, spooning, lying on side, "
-        },
-        {
-          "name": "足上げ側位",
-          "value": "sex, spooning, leg up, "
-        },
-        {
-          "name": "立ちセックス（対面・駅弁）",
-          "value": "sex, standing sex, face to face, suspended congress, "
-        },
-        {
-          "name": "背面駅弁",
-          "value": "sex, reverse suspended congress, "
-        },
-        {
-          "name": "羽交い絞めセックス",
-          "value": "sex, full nelson, "
-        },
-        {
-          "name": "アナルセックス（後背位）",
-          "value": "sex, anal, doggystyle, "
-        },
-        {
-          "name": "アナルセックス（正常位）",
-          "value": "sex, anal, missionary, "
-        },
-        {
-          "name": "3P・二穴同時（サンドイッチ）",
-          "value": "threesome, double penetration, "
-        }
-      ],
-      "動作": [
-        {
-          "name": "手をつなぐ",
-          "value": "holding hands, "
-        },
-        {
-          "name": "片手を後ろに付く",
-          "value": "one hand behind back, "
-        },
-        {
-          "name": "両手を後ろに付く",
-          "value": "hands behind back, "
-        },
-        {
-          "name": "手を男子の脚に",
-          "value": "hand on boy leg, "
-        },
-        {
-          "name": "しゃがみ騎乗位",
-          "value": "squatting, "
-        },
-        {
-          "name": "尻掴み",
-          "value": "ass grab, "
-        },
-        {
-          "name": "膝に座る",
-          "value": "sitting on lap, "
-        },
-        {
-          "name": "だいしゅきホールド",
-          "value": "leg lock, "
-        },
-        {
-          "name": "腕を首に回す",
-          "value": "arms around neck, "
-        },
-        {
-          "name": "自分で両足を抱える（抱え込み）",
-          "value": "knees to chest, holding own legs, "
-        },
-        {
-          "name": "激しい腰振り・ピストン",
-          "value": "hip thrust, thrusting, motion lines, "
-        },
-        {
-          "name": "シーツを握りしめる",
-          "value": "gripping sheets, clenched hands, "
-        },
-        {
-          "name": "背中を反らせて絶頂",
-          "value": "arching back, trembling, climax, "
-        },
-        {
-          "name": "足を腰に絡める（カニばさみ）",
-          "value": "leg lock, legs wrapped around waist, "
-        }
-      ],
-      "挿入深度・接合部": [
-        {
-          "name": "浅い挿入（先端だけ）",
-          "value": "shallow penetration, tip only, just the head, "
-        },
-        {
-          "name": "半分まで（中間）",
-          "value": "halfway inserted, partial penetration, "
-        },
-        {
-          "name": "外に出ている部分の強調",
-          "value": "visible penis, shaft visible, "
-        },
-        {
-          "name": "入り口の広がり・緊張",
-          "value": "stretched opening, skin tension, pussy stretching, "
-        },
-        {
-          "name": "結合部のアップ",
-          "value": "insertion close-up, genital focus, "
-        }
-      ]
-    },
-    "舐める・揉む": {
-      "舐める": [
-        {
-          "name": "乳首吸う",
-          "value": "breast sucking, "
-        },
-        {
-          "name": "乳首吸う",
-          "value": "nipples licking, "
-        },
-        {
-          "name": "両手で顔隠し",
-          "value": "hiding face with both hands, shy, "
-        },
-        {
-          "name": "片手で顔隠し",
-          "value": "hiding face with one hand, embarassed, "
-        },
-        {
-          "name": "足舐め",
-          "value": "licking foot, "
-        },
-        {
-          "name": "足舐め",
-          "value": "licking armpit, "
-        }
-      ],
-      "揉む": [
-        {
-          "name": "後ろ乳揉み",
-          "value": "breast grab from behind, "
-        },
-        {
-          "name": "乳揉み",
-          "value": "breast grab from front, "
-        },
-        {
-          "name": "横から乳揉み",
-          "value": "breast grab from side, "
-        },
-        {
-          "name": "横から乳揉み",
-          "value": "nipple stimulation, "
         }
       ]
     }
@@ -2436,10 +2476,6 @@
     "愛撫・密着・痴漢プレイ": {
       "胸・乳首・上半身責め": [
         {
-          "name": "後ろから乳揉み（バックハグ揉み）",
-          "value": "breast grab from behind, reach-around, "
-        },
-        {
           "name": "ガラスにおっぱい押し付け",
           "value": "breasts on glass, hand on glass, "
         },
@@ -2474,10 +2510,6 @@
       ],
       "痴漢・悪戯・こっそりスリル": [
         {
-          "name": "痴漢（背後から密着・触られる）",
-          "value": "molestation, groping from behind, "
-        },
-        {
           "name": "満員電車で押し付けられる",
           "value": "crowded train, pressed against, groping through clothes, "
         },
@@ -2492,10 +2524,6 @@
         {
           "name": "机の下・死角でこっそり手マン",
           "value": "under desk, secret fingering, trying to stay quiet, "
-        },
-        {
-          "name": "後ろから抱きすくめられる",
-          "value": "being hugged from behind, intimate embrace, "
         }
       ]
     },
@@ -2796,26 +2824,31 @@
   },
   "6. 体の造形": {
     "おっぱい": {
-      "サイズ": [
+      "サイズ（カップ目安）": [
         {
-          "name": "無胸・微乳",
-          "value": "flat chest, "
+          "name": "Aカップ相当（微乳・華奢）",
+          "value": "flat chest, petite breasts, ",
+          "desc": "トップとアンダー差約10cm。華奢でスリムなライン。"
         },
         {
-          "name": "控えめ",
-          "value": "small breasts, "
+          "name": "Bカップ相当（控えめ・すっきり）",
+          "value": "small breasts, modest breasts, ",
+          "desc": "トップとアンダー差約12.5cm。すっきりしたバランス。"
         },
         {
-          "name": "標準",
-          "value": "medium breasts, "
+          "name": "C〜Dカップ相当（標準・最頻値）",
+          "value": "medium breasts, natural cleavage, ",
+          "desc": "日本人女性の過半数（53.2%）を占める最頻帯。自然な丸みと谷間。"
         },
         {
-          "name": "巨乳",
-          "value": "large breasts, "
+          "name": "E〜Fカップ相当（巨乳・豊満）",
+          "value": "large breasts, full breasts, deep cleavage, ",
+          "desc": "トップとアンダー差約20〜22.5cm。服の上からでも目立つボリューム。"
         },
         {
-          "name": "爆乳",
-          "value": "huge breasts, "
+          "name": "Gカップ以上（爆乳・圧倒的）",
+          "value": "huge breasts, gigantic breasts, ",
+          "desc": "上位1〜2%のグラマラスな超ボリューム。"
         }
       ],
       "形状": [
@@ -2896,10 +2929,6 @@
           "value": "nipple slip, "
         },
         {
-          "name": "乳揺れ",
-          "value": "bouncing breasts, "
-        },
-        {
           "name": "服の上から乳首浮き",
           "value": "covered erect nipples, "
         },
@@ -2918,33 +2947,6 @@
         {
           "name": "ガラス・机に押し潰れる",
           "value": "breasts pressed together, squished breasts, "
-        }
-      ],
-      "カップ感・ボリューム（日本人実測目安）": [
-        {
-          "name": "Aカップ相当（微乳・華奢）",
-          "value": "flat chest, petite breasts, ",
-          "desc": "トップとアンダー差約10cm。華奢でスリムなライン。"
-        },
-        {
-          "name": "Bカップ相当（控えめ・すっきり）",
-          "value": "small breasts, modest breasts, ",
-          "desc": "トップとアンダー差約12.5cm。すっきりしたバランス。"
-        },
-        {
-          "name": "C〜Dカップ相当（標準・最頻値）",
-          "value": "medium breasts, natural cleavage, ",
-          "desc": "日本人女性の過半数（53.2%）を占める最頻帯。自然な丸みと谷間。"
-        },
-        {
-          "name": "E〜Fカップ相当（巨乳・豊満）",
-          "value": "large breasts, full breasts, deep cleavage, ",
-          "desc": "トップとアンダー差約20〜22.5cm。服の上からでも目立つボリューム。"
-        },
-        {
-          "name": "Gカップ以上（爆乳・圧倒的）",
-          "value": "huge breasts, gigantic breasts, ",
-          "desc": "上位1〜2%のグラマラスな超ボリューム。"
         }
       ]
     },
@@ -3077,97 +3079,7 @@
       ]
     },
     "体系": {
-      "その他": [
-        {
-          "name": "細い腰",
-          "value": "thin waist, "
-        },
-        {
-          "name": "くびれ",
-          "value": "narrow waist, "
-        },
-        {
-          "name": "おへそ",
-          "value": "navel, "
-        },
-        {
-          "name": "お腹",
-          "value": "belly, "
-        },
-        {
-          "name": "太もも",
-          "value": "thighs, "
-        },
-        {
-          "name": "むっちりした太もも",
-          "value": "thick thighs, "
-        },
-        {
-          "name": "美脚",
-          "value": "sexy legs, "
-        },
-        {
-          "name": "長い脚",
-          "value": "long legs, "
-        },
-        {
-          "name": "ふくらはぎ",
-          "value": "calves, "
-        },
-        {
-          "name": "足首",
-          "value": "ankles, "
-        },
-        {
-          "name": "足の裏",
-          "value": "soles, "
-        },
-        {
-          "name": "細身",
-          "value": "slender, "
-        },
-        {
-          "name": "スリム",
-          "value": "slim, "
-        },
-        {
-          "name": "ガリガリ",
-          "value": "skinny, "
-        },
-        {
-          "name": "筋肉質",
-          "value": "muscular, "
-        },
-        {
-          "name": "アスレチック",
-          "value": "athletic, "
-        },
-        {
-          "name": "引き締まった体",
-          "value": "fit, "
-        },
-        {
-          "name": "ぽっちゃり",
-          "value": "plump, "
-        },
-        {
-          "name": "ふくよか",
-          "value": "chubby, "
-        },
-        {
-          "name": "太っている",
-          "value": "fat, "
-        },
-        {
-          "name": "わがままボディ/曲線美",
-          "value": "curvy, "
-        },
-        {
-          "name": "安産型",
-          "value": "wide hips, "
-        }
-      ],
-      "シルエット・骨格バランス（日本人体型）": [
+      "シルエット・骨格バランス": [
         {
           "name": "小柄・華奢（ペティート）",
           "value": "petite, small stature, delicate frame, ",
@@ -3197,6 +3109,52 @@
           "name": "グラマラス（ボンキュッボン）",
           "value": "curvy, hourglass figure, large breasts, wide hips, ",
           "desc": "くびれがありバストとヒップが豊かな曲線美。"
+        },
+        {
+          "name": "ガリガリ・極細",
+          "value": "skinny, "
+        },
+        {
+          "name": "筋肉質・引き締まった体",
+          "value": "muscular, athletic, fit, "
+        },
+        {
+          "name": "ぽっちゃり・ふくよか",
+          "value": "plump, chubby, "
+        },
+        {
+          "name": "太め",
+          "value": "fat, "
+        },
+        {
+          "name": "安産型（広い腰）",
+          "value": "wide hips, "
+        }
+      ],
+      "部位パーツ・ライン": [
+        {
+          "name": "細い腰・くびれ",
+          "value": "thin waist, narrow waist, "
+        },
+        {
+          "name": "おへそ・お腹",
+          "value": "navel, belly, "
+        },
+        {
+          "name": "むっちりした太もも",
+          "value": "thick thighs, "
+        },
+        {
+          "name": "美脚・長い脚",
+          "value": "sexy legs, long legs, "
+        },
+        {
+          "name": "ふくらはぎ・足首",
+          "value": "calves, ankles, "
+        },
+        {
+          "name": "足の裏",
+          "value": "soles, "
         }
       ]
     },
@@ -3265,6 +3223,110 @@
   },
   "7. 頭部（髪・瞳・表情）": {
     "髪型": {
+      "【セット】髪型プリセット（王道・清楚・トレンド）": [
+        {
+          "name": "【セット】王道黒髪ロングストレート（ぱっつん・清楚）",
+          "value": "black hair, long hair, straight hair, blunt bangs, sleek hair, ",
+          "desc": "最も王道な黒髪ストレートロング。清楚・JK・和装に万能。"
+        },
+        {
+          "name": "【セット】艶やかダークブラウン・ロングゆる巻き（お姉さん）",
+          "value": "dark brown hair, long hair, loose waves, swept bangs, face-framing side tendrils, ",
+          "desc": "柔らかく大人っぽいお姉さん系ロングウェーブ。"
+        },
+        {
+          "name": "【セット】透明感シースルー・内巻きワンカールボブ",
+          "value": "brown hair, bob cut, inward-curled bob, see-through bangs, ",
+          "desc": "可愛さと清楚さを両立する定番ワンカールボブ。"
+        },
+        {
+          "name": "【セット】軽やか外ハネ切りっぱなしボブ（今どき）",
+          "value": "dark brown hair, blunt bob, chin-length bob, flipped ends, see-through bangs, ",
+          "desc": "今どきのこなれ感が出る切りっぱなし外ハネボブ。"
+        },
+        {
+          "name": "【セット】韓国風くびれミディ（小顔・おくれ毛）",
+          "value": "brown hair, layered medium hair, flipped ends, korean style hair, see-through bangs, face-framing side tendrils, ",
+          "desc": "顔周りにレイヤーが入った小顔効果抜群の韓国ミディアム。"
+        },
+        {
+          "name": "【セット】女神巻きロング（ヨシンモリ・華やか）",
+          "value": "dark brown hair, long layered hair, voluminous waves, curtain bangs, ",
+          "desc": "大きなS字カールが華やかな韓国美人系ロング。"
+        },
+        {
+          "name": "【セット】清楚ハーフアップ（お嬢様・リボン映え）",
+          "value": "black hair, medium hair, half updo, straight hair, see-through bangs, ",
+          "desc": "お嬢様感・優等生感のある上品なハーフアップ。"
+        },
+        {
+          "name": "【セット】爽やかハイポニーテール（うなじ見せ）",
+          "value": "black hair, high ponytail, see-through bangs, stray hairs on neck, ",
+          "desc": "うなじが映える元気でスポーティな高めポニーテール。"
+        },
+        {
+          "name": "【セット】ゆるふわローポニー（大人可愛い・おくれ毛）",
+          "value": "brown hair, low ponytail, loose waves, face-framing side tendrils, swept bangs, ",
+          "desc": "落ち着いた優しさと色気のある低めポニーテール。"
+        },
+        {
+          "name": "【セット】元気ショートボブ（耳掛け・ボーイッシュ可愛い）",
+          "value": "dark brown hair, short hair, ear tucked hair, parted bangs, light airy hair, ",
+          "desc": "首筋がすっきり見える爽やかな耳掛けショート。"
+        }
+      ],
+      "【セット】髪型プリセット（ガーリー・地雷・無防備）": [
+        {
+          "name": "【セット】王道ツインテール（高め・アイドル/小悪魔）",
+          "value": "brown hair, high twin tails, wavy hair, see-through bangs, ",
+          "desc": "アイドルや小悪魔系にぴったりなボリュームツインテール。"
+        },
+        {
+          "name": "【セット】地雷系・姫カットツインテール（黒髪ぱっつん）",
+          "value": "black hair, twin tails, hime cut, blunt bangs, ",
+          "desc": "地雷系・サブカル・ゴス系に鉄板の姫カットツインテ。"
+        },
+        {
+          "name": "【セット】量産型ハーフツイン（ゆる巻き・ガーリー）",
+          "value": "dark brown hair, half-up twin tails, curly hair, see-through bangs, ",
+          "desc": "甘めガーリー・フレンチガーリーに合うハーフツイン。"
+        },
+        {
+          "name": "【セット】ゆるお団子ヘア（カチモリ・部屋着リラックス）",
+          "value": "brown hair, messy bun, spiky bun, stray hairs, see-through bangs, ",
+          "desc": "おくれ毛が色っぽいリラックス・部屋着向けお団子。"
+        },
+        {
+          "name": "【セット】お風呂上がり濡れ髪アップ（うなじ・色気）",
+          "value": "black hair, wet hair, messy hair up, stray wet strands on neck, ",
+          "desc": "湯上がりの湿った質感とうなじの色気が出るアップスタイル。"
+        },
+        {
+          "name": "【セット】寝起き・無防備ベッドヘア（乱れミディアム）",
+          "value": "dark brown hair, medium hair, bedhead, messy hair, parted bangs, ",
+          "desc": "朝起きたての無防備でゆるい寝癖ヘア。"
+        },
+        {
+          "name": "【セット】汗ばんだ張り付き乱れ髪（事後・運動後）",
+          "value": "black hair, sweaty hair, messy hair, hair strands stuck to cheeks, wet bangs, ",
+          "desc": "頬や額に髪が張り付いた艶っぽく生々しい乱れ髪。"
+        },
+        {
+          "name": "【セット】清楚おさげ三つ編み（ツインブレイド）",
+          "value": "black hair, twin braids, blunt bangs, neat hair, ",
+          "desc": "優等生・森ガール・田舎の美少女感のある三つ編み。"
+        },
+        {
+          "name": "【セット】ゆるサイド三つ編み（お姉さん・お母さん系）",
+          "value": "brown hair, side braid, loose braid, swept bangs, gentle look, ",
+          "desc": "包容力のあるお姉さん・人妻キャラ定番の片側三つ編み。"
+        },
+        {
+          "name": "【セット】Y2Kハイトーン巻き髪（ギャル・派手可愛い）",
+          "value": "blonde hair, long layered hair, loose waves, face-framing side tendrils, ",
+          "desc": "明るい金髪ベースに大きな巻き髪を合わせた令和ギャルスタイル。"
+        }
+      ],
       "髪の長さ": [
         {
           "name": "ベリーショート",
@@ -3363,7 +3425,7 @@
           "value": "ponytail, "
         },
         {
-          "name": "ポニーテール",
+          "name": "編み込みポニーテール",
           "value": "braided ponytail, "
         },
         {
@@ -3447,68 +3509,6 @@
           "value": "blunt ends, "
         }
       ],
-      "髪の状態・質感": [
-        {
-          "name": "濡れ髪",
-          "value": "wet hair, "
-        },
-        {
-          "name": "寝癖",
-          "value": "bedhead, "
-        },
-        {
-          "name": "乱れ髪",
-          "value": "messy hair, "
-        },
-        {
-          "name": "風になびく髪",
-          "value": "windblown hair, hair fluttering, "
-        }
-      ],
-      "髪色": [
-        {
-          "name": "黒",
-          "value": "black hair, "
-        },
-        {
-          "name": "栗",
-          "value": "brown hair, "
-        },
-        {
-          "name": "焦茶",
-          "value": "dark brown hair, "
-        },
-        {
-          "name": "金",
-          "value": "blonde hair, "
-        },
-        {
-          "name": "銀",
-          "value": "silver hair, "
-        },
-        {
-          "name": "薄",
-          "value": "pink hair, "
-        },
-        {
-          "name": "水",
-          "value": "blue hair, "
-        },
-        {
-          "name": "紫",
-          "value": "purple hair, "
-        },
-        {
-          "name": "赤",
-          "value": "red hair, "
-        }
-      ],
-      "アイテム": [
-        {
-          "name": "ヘアピン",
-          "value": "hairclip, "
-        }
-      ],
       "トレンドヘア・韓国風カット": [
         {
           "name": "くびれミディ（韓国風ひし形）",
@@ -3546,161 +3546,397 @@
           "name": "おくれ毛・触覚強調",
           "value": "face-framing side tendrils, sidelocks, "
         }
+      ],
+      "髪の状態・質感": [
+        {
+          "name": "濡れ髪",
+          "value": "wet hair, "
+        },
+        {
+          "name": "寝癖",
+          "value": "bedhead, "
+        },
+        {
+          "name": "乱れ髪",
+          "value": "messy hair, "
+        },
+        {
+          "name": "風になびく髪",
+          "value": "windblown hair, hair fluttering, "
+        }
+      ],
+      "髪色・デザインカラー": [
+        {
+          "name": "黒",
+          "value": "black hair, "
+        },
+        {
+          "name": "栗",
+          "value": "brown hair, "
+        },
+        {
+          "name": "焦茶",
+          "value": "dark brown hair, "
+        },
+        {
+          "name": "金",
+          "value": "blonde hair, "
+        },
+        {
+          "name": "銀",
+          "value": "silver hair, "
+        },
+        {
+          "name": "薄",
+          "value": "pink hair, "
+        },
+        {
+          "name": "水",
+          "value": "blue hair, "
+        },
+        {
+          "name": "紫",
+          "value": "purple hair, "
+        },
+        {
+          "name": "赤",
+          "value": "red hair, "
+        },
+        {
+          "name": "アッシュブラウン（透明感）",
+          "value": "ash brown hair, "
+        },
+        {
+          "name": "ミルクティーベージュ",
+          "value": "milk tea beige hair, light brown hair, "
+        },
+        {
+          "name": "ピンクブラウン（甘め）",
+          "value": "pinkish brown hair, rose brown hair, "
+        },
+        {
+          "name": "プラチナブロンド・白髪",
+          "value": "white hair, platinum blonde hair, "
+        },
+        {
+          "name": "インナーカラー（耳元差し色）",
+          "value": "inner color hair, two-tone hair, peekaboo highlights, "
+        },
+        {
+          "name": "毛先グラデーション染め",
+          "value": "gradient hair, ombre hair, colored tips, "
+        },
+        {
+          "name": "ハイライト・メッシュ入り",
+          "value": "streaked hair, hair highlights, "
+        }
       ]
     },
     "瞳": {
-      "瞳の色": [
+      "瞳の色・特殊カラー": [
         {
           "name": "黒",
           "value": "black eyes, "
         },
         {
-          "name": "茶",
+          "name": "茶（ブラウン）",
           "value": "brown eyes, "
         },
         {
-          "name": "青",
+          "name": "ライトブラウン・ヘーゼル",
+          "value": "light brown eyes, hazel eyes, "
+        },
+        {
+          "name": "琥珀・アンバー（金茶）",
+          "value": "amber eyes, golden eyes, "
+        },
+        {
+          "name": "青（ブルー）",
           "value": "blue eyes, "
         },
         {
-          "name": "緑",
+          "name": "エメラルド・ターコイズ",
+          "value": "aqua eyes, turquoise eyes, "
+        },
+        {
+          "name": "緑（グリーン）",
           "value": "green eyes, "
         },
         {
-          "name": "赤",
+          "name": "赤（レッド）",
           "value": "red eyes, "
         },
         {
-          "name": "桃",
+          "name": "桃（ピンク）",
           "value": "pink eyes, "
         },
         {
-          "name": "橙",
+          "name": "橙（オレンジ）",
           "value": "orange eyes, "
         },
         {
-          "name": "黄",
+          "name": "黄（イエロー）",
           "value": "yellow eyes, "
         },
         {
-          "name": "紫",
+          "name": "紫（パープル）",
           "value": "purple eyes, "
-        }
-      ],
-      "目の形状": [
-        {
-          "name": "タレ目",
-          "value": "tareme, "
         },
         {
-          "name": "ツリ目",
-          "value": "tsurime, "
+          "name": "グレー・銀瞳",
+          "value": "grey eyes, silver eyes, "
+        },
+        {
+          "name": "オッドアイ（左右色違い）",
+          "value": "heterochromia, odd eyes, "
+        },
+        {
+          "name": "宝石グラデーション瞳（透明感）",
+          "value": "gradient eyes, multicolored eyes, sparkling iris, "
         }
       ],
-      "視線": [
+      "目の形状・大きさ": [
+        {
+          "name": "タレ目（甘め・優しい）",
+          "value": "tareme, drooping eyes, "
+        },
+        {
+          "name": "ツリ目（クール・小悪魔）",
+          "value": "tsurime, sharp eyes, "
+        },
+        {
+          "name": "パッチリ丸目（可愛い系）",
+          "value": "large round eyes, wide eyes, "
+        },
+        {
+          "name": "アーモンドアイ（整った美人目）",
+          "value": "almond eyes, balanced eyes, "
+        },
+        {
+          "name": "切れ長クールアイ（大人美人）",
+          "value": "slender eyes, narrow elegant eyes, "
+        },
+        {
+          "name": "三白眼（ミステリアス・クール）",
+          "value": "sanpaku, "
+        },
+        {
+          "name": "奥二重・アジアンビューティー",
+          "value": "monolid eyes, delicate Asian eyes, "
+        }
+      ],
+      "視線・目線": [
+        {
+          "name": "カメラ目線（真っ直ぐ）",
+          "value": "looking at viewer, eye contact, "
+        },
+        {
+          "name": "上目遣い（下から見上げる）",
+          "value": "looking up at viewer, upturned eyes, "
+        },
         {
           "name": "上を向く",
           "value": "looking up, "
         },
         {
-          "name": "下を向く",
-          "value": "looking down, "
+          "name": "伏し目・下を向く",
+          "value": "looking down, downcast eyes, "
         },
         {
-          "name": "カメラ目線",
-          "value": "looking at viewer, "
+          "name": "視線を逸らす（照れ・拒絶）",
+          "value": "looking away, averted eyes, "
         },
         {
-          "name": "視線を逸らす",
-          "value": "looking away, "
+          "name": "流し目・横目（色気・警戒）",
+          "value": "sidelong glance, looking to the side, "
         },
         {
-          "name": "見返り",
-          "value": "looking back, "
+          "name": "見返り視線（肩越し）",
+          "value": "looking back, looking over shoulder, "
         }
       ],
-      "目の表情": [
+      "目の表情・潤み・光彩": [
         {
-          "name": "目を閉じる",
+          "name": "うるうる潤み瞳（切ない・色気）",
+          "value": "watery eyes, glossy eyes, glistening eyes, "
+        },
+        {
+          "name": "キラキラ輝く瞳（期待・喜び）",
+          "value": "sparkling eyes, bright eye highlights, "
+        },
+        {
+          "name": "片目閉じ（ウインク）",
+          "value": "one eye closed, wink, "
+        },
+        {
+          "name": "目を閉じる（穏やか・キス待ち）",
           "value": "closed eyes, "
         },
         {
-          "name": "ジト目",
-          "value": "jitome, "
-        },
-        {
-          "name": "半眼（うっとり）",
-          "value": "half-closed eyes, "
-        },
-        {
-          "name": "瞳孔が開く",
-          "value": "dilated pupils, "
-        },
-        {
-          "name": "ハート目",
-          "value": "heart-shaped pupils, "
-        },
-        {
-          "name": "ギュッと瞑る",
+          "name": "ギュッと瞑る（我慢・恥ずかしい）",
           "value": "tightly closed eyes, "
         },
         {
-          "name": "半目",
-          "value": "half-closed eyes, "
+          "name": "半眼（うっとり・色気）",
+          "value": "half-closed eyes, bedroom eyes, "
         },
         {
-          "name": "細められた目",
+          "name": "ジト目（呆れ・クール）",
+          "value": "jitome, half-lidded eyes, "
+        },
+        {
+          "name": "細められた目（警戒・企み）",
           "value": "narrowed eyes, "
         },
         {
-          "name": "凝視",
+          "name": "凝視（じっと見つめる）",
           "value": "staring, intense stare, "
         },
         {
-          "name": "白目を剥く",
+          "name": "涙が溢れそう（目尻に涙）",
+          "value": "tears welling up, teary eyes, "
+        },
+        {
+          "name": "泣き腫らした目・充血",
+          "value": "red-rimmed eyes, puffy eyes from crying, "
+        },
+        {
+          "name": "ハイライトなし（虚無・病み）",
+          "value": "empty eyes, no eye highlights, "
+        },
+        {
+          "name": "白目を剥く（絶頂・気絶）",
           "value": "rolling eyes, "
         }
       ],
-      "瞳孔": [
+      "瞳孔・ディテール": [
         {
-          "name": "ぐるぐる目",
-          "value": "spiral eyes, "
+          "name": "詳細な瞳（繊細アイリス）",
+          "value": "detailed eyes, detailed iris, sharp focus on eyes, defined eyes, "
         },
         {
-          "name": "詳細な瞳",
-          "value": "detailed eyes, detailed iris, sharp focus on eyes, defined eyes, "
+          "name": "瞳孔が開く（興奮・快楽）",
+          "value": "dilated pupils, "
+        },
+        {
+          "name": "小さく縮んだ瞳孔（衝撃・恐怖）",
+          "value": "constricted pupils, tiny pupils, "
+        },
+        {
+          "name": "ハート目（快楽・メロメロ）",
+          "value": "heart-shaped pupils, "
+        },
+        {
+          "name": "星型瞳孔・スターアイ（アイドル）",
+          "value": "star-shaped pupils, "
+        },
+        {
+          "name": "猫目・縦長瞳孔（小悪魔・獣）",
+          "value": "slit pupils, cat eyes, "
+        },
+        {
+          "name": "ぐるぐる目（催眠・混乱）",
+          "value": "spiral eyes, "
         }
       ]
     },
     "口元": {
-      "口の開き方": [
+      "口の形・表情（可愛い・色気）": [
         {
-          "name": "口を半開きにする",
-          "value": "parted lips, open mouth, "
+          "name": "口を半開きにする（色気・無防備）",
+          "value": "parted lips, slightly open mouth, "
         },
         {
-          "name": "唇を噛む",
+          "name": "ぷっくり艶リップ（閉じた口）",
+          "value": "plump lips, closed mouth, soft lips, "
+        },
+        {
+          "name": "口角を軽く上げる（上品な微笑み）",
+          "value": "slight smile, upturned mouth corners, "
+        },
+        {
+          "name": "アヒル口・きゅっと尖らせた唇（甘え）",
+          "value": "puckered lips, cute pout, duck lips, "
+        },
+        {
+          "name": "猫口（:3・いたずら可愛い）",
+          "value": "cat mouth, :3, "
+        },
+        {
+          "name": "八重歯チラ見え（可愛い・小悪魔）",
+          "value": "skin fang, small fang, slight smile, "
+        },
+        {
+          "name": "キス待ちの突き出し唇",
+          "value": "puckered lips, waiting for kiss, "
+        },
+        {
+          "name": "頬をぷくっと膨らませる（拗ね）",
+          "value": "puffed cheeks, pout, "
+        },
+        {
+          "name": "口を軽く開ける",
+          "value": "open mouth, "
+        }
+      ],
+      "舌・歯・唇の仕草（挑発・フェチ）": [
+        {
+          "name": "舌をチロッと出す（ペロ・あざとい）",
+          "value": "tongue out, small tongue peek, teasing, "
+        },
+        {
+          "name": "唇を舐める（誘惑・艶）",
+          "value": "licking lips, tongue on lip, seductive, "
+        },
+        {
+          "name": "下唇を軽く噛む（色気・我慢）",
+          "value": "biting lower lip, suggestive expression, "
+        },
+        {
+          "name": "唇を噛みしめる（緊張・恥ずかしい）",
           "value": "biting lip, "
         },
         {
-          "name": "大きく口を開ける",
-          "value": "wide open mouth, gasping, "
+          "name": "あっかんべー（挑発・メスガキ）",
+          "value": "akanbe, sticking tongue out, pulling lower eyelid, "
         },
         {
-          "name": "唾液",
+          "name": "大きく舌を突き出す（待機・アヘ）",
+          "value": "long tongue out, wide open mouth, "
+        },
+        {
+          "name": "口を開けて中を見せる（口腔・歯並び）",
+          "value": "open mouth, visible teeth, visible tongue, "
+        },
+        {
+          "name": "歯を食いしばる（我慢・力み）",
+          "value": "clenching teeth, gritted teeth, "
+        },
+        {
+          "name": "大きく口を開ける（喘ぎ・驚き）",
+          "value": "wide open mouth, gasping, "
+        }
+      ],
+      "唾液・よだれ・特殊ディテール": [
+        {
+          "name": "艶のある濡れた唇",
+          "value": "wet lips, glossy lips, moist lips, "
+        },
+        {
+          "name": "唾液（口元の濡れ）",
           "value": "saliva, "
         },
         {
-          "name": "唾液ブリッジ",
-          "value": "saliva trail, "
+          "name": "唾液ブリッジ（糸引き）",
+          "value": "saliva trail, saliva string, "
         },
         {
-          "name": "泣き顔",
-          "value": "crying, "
+          "name": "よだれが垂れる（無防備・快楽）",
+          "value": "drooling, saliva dripping from mouth, "
         },
         {
-          "name": "よだれ",
-          "value": "drooling, "
+          "name": "ほっぺが膨らむ（口内突き上げ・頬張り）",
+          "value": "cheek bulge, "
         },
         {
           "name": "鼻水",
@@ -3709,22 +3945,6 @@
         {
           "name": "えづき・嘔吐",
           "value": "vomiting, "
-        },
-        {
-          "name": "歯を食いしばる",
-          "value": "clenching teeth, "
-        },
-        {
-          "name": "下唇を噛む",
-          "value": "biting lip, suggestive expression, "
-        },
-        {
-          "name": "口を開ける",
-          "value": "open mouth, "
-        },
-        {
-          "name": "ほっぺが膨らむ",
-          "value": "cheek bulge, "
         }
       ]
     },
@@ -4053,14 +4273,6 @@
           "value": "vacant eyes, blank stare, hollow eyes, blurry eyes, "
         },
         {
-          "name": "玉の汗",
-          "value": "sweat, "
-        },
-        {
-          "name": "荒い息遣い",
-          "value": "panting, "
-        },
-        {
           "name": "震え・痙攣",
           "value": "trembling, shuddering, trembling body, "
         },
@@ -4087,14 +4299,6 @@
         {
           "name": "苦痛と快楽の混濁",
           "value": "pained but pleased, mixed feelings, distorted expression, "
-        },
-        {
-          "name": "指をくわえる",
-          "value": "finger in mouth, sucking finger, "
-        },
-        {
-          "name": "飴や物をくわえる",
-          "value": "holding lollipop in mouth, "
         }
       ],
       "甘え・デレ・恋心系": [
@@ -4254,9 +4458,46 @@
       ]
     },
     "輪郭・メイク・肌質感（トレンド）": {
-      "顔立ち・輪郭": [
+      "【セット】メイクプリセット（系統別一発完成）": [
         {
-          "name": "丸顔・童顔（下心顔・可愛い系）",
+          "name": "【セット】すっぴん風・スクールナチュラル（JK・清楚）",
+          "value": "natural makeup, subtle blush, natural pink lips, clear skin, ",
+          "desc": "盛りすぎない透明感重視のナチュラルメイク。"
+        },
+        {
+          "name": "【セット】韓国純欲メイク（うる艶ピンク×涙袋×白湯肌）",
+          "value": "korean makeup, aegyo sal, glossy pink lips, under-eye blush, dewy skin, soft pink eyeshadow, ",
+          "desc": "儚さと色気を両立する最新トレンドの純欲メイク。"
+        },
+        {
+          "name": "【セット】あざとガーリー・アイドルメイク（高めチーク×ちゅるん）",
+          "value": "idol makeup, aegyo sal, high peach blush, glossy plump pink lips, glitter eyeshadow, ",
+          "desc": "可愛さ全開のアイドル・スナ系ガーリーメイク。"
+        },
+        {
+          "name": "【セット】大人色気・きれいめオンニ（陰影×ツヤ肌×ローズ）",
+          "value": "elegant makeup, brown eyeshadow, rose lips, luminous skin, soft contour, ",
+          "desc": "落ち着いた大人の色気を引き出す上品メイク。"
+        },
+        {
+          "name": "【セット】地雷系メイク（赤み囲み×タレ目×マット白肌）",
+          "value": "jiraikei makeup, red eyeshadow, drooping eyes, aegyo sal, pale matte skin, gradient lips, ",
+          "desc": "病み可愛い・量産・地雷系に必須のタレ目赤みメイク。"
+        },
+        {
+          "name": "【セット】ワンホン中華美人（跳ね上げ×赤リップ×ハイライト）",
+          "value": "chinese makeup, winged eyeliner, red eyeshadow, red lips, nose highlight, dewy skin, ",
+          "desc": "華やかで立体的な中華美女風メイク。"
+        },
+        {
+          "name": "【セット】令和ギャルメイク（強めライン×グロス×立体感）",
+          "value": "gyaru makeup, bold eyeliner, glossy nude pink lips, warm blush, sculpted face, ",
+          "desc": "今どきの垢抜けた令和ギャルメイク。"
+        }
+      ],
+      "顔立ち・輪郭・ホクロ": [
+        {
+          "name": "丸顔・可愛い系（ソフト輪郭）",
           "value": "round face, soft cheeks, cute proportions, "
         },
         {
@@ -4264,8 +4505,12 @@
           "value": "oval face, balanced proportions, "
         },
         {
-          "name": "シャープな小顔（逆三角形）",
+          "name": "シャープな小顔（逆三角形・Vライン）",
           "value": "slender face, V-line chin, "
+        },
+        {
+          "name": "ふっくら柔らかい頬",
+          "value": "soft chubby cheeks, pinchable cheeks, "
         },
         {
           "name": "泣きぼくろ（目元の色気）",
@@ -4274,9 +4519,35 @@
         {
           "name": "口元のホクロ",
           "value": "mole near mouth, "
+        },
+        {
+          "name": "首筋・鎖骨のホクロ",
+          "value": "mole on neck, mole on collarbone, "
         }
       ],
-      "目元・まつ毛・涙袋メイク": [
+      "眉の形・印象": [
+        {
+          "name": "平行ストレート眉（韓国風・優しい）",
+          "value": "straight eyebrows, soft eyebrows, "
+        },
+        {
+          "name": "ふんわりアーチ眉（上品・フェミニン）",
+          "value": "arched eyebrows, delicate eyebrows, "
+        },
+        {
+          "name": "困り眉・下がり眉（庇護欲・切ない）",
+          "value": "furrowed eyebrows, sad eyebrows, downturned eyebrows, "
+        },
+        {
+          "name": "キリッと上がり眉（クール・Sっ気）",
+          "value": "sharp eyebrows, raised eyebrows, confident look, "
+        },
+        {
+          "name": "薄め・儚げ眉（透明感・淡色系）",
+          "value": "light thin eyebrows, soft pale brows, "
+        }
+      ],
+      "目元・アイシャドウ・涙袋（まつ毛強調なし）": [
         {
           "name": "ぷっくり涙袋（韓国・ガーリー）",
           "value": "aegyo sal, puffy under eyes, "
@@ -4287,16 +4558,32 @@
           "desc": "強調しすぎない繊細で自然なまつ毛。"
         },
         {
-          "name": "地雷メイク（赤み囲み・タレ目ライン）",
-          "value": "red eyeshadow, drooping eyes, jiraikei makeup, "
+          "name": "ピンク・ピーチ系アイシャドウ（甘め）",
+          "value": "pink eyeshadow, soft peach eyeshadow, "
         },
         {
-          "name": "ワンホンメイク（跳ね上げ・中華美人）",
-          "value": "winged eyeliner, red eyeshadow, chinese makeup, "
+          "name": "ブラウン・ベージュ系アイシャドウ（自然・大人）",
+          "value": "brown eyeshadow, neutral eyeshadow, "
         },
         {
-          "name": "大粒グリッター・ラメアイ",
-          "value": "glitter eyeshadow, sparkling eyes, "
+          "name": "赤み・ボルドー系アイシャドウ（色気・地雷）",
+          "value": "red eyeshadow, burgundy eyeshadow, "
+        },
+        {
+          "name": "パープル・ラベンダー系アイシャドウ（儚げ）",
+          "value": "lavender eyeshadow, soft purple eyeshadow, "
+        },
+        {
+          "name": "跳ね上げキャットライン（小悪魔・クール）",
+          "value": "winged eyeliner, cat eyeliner, "
+        },
+        {
+          "name": "タレ目アイライン（甘え・ソフト）",
+          "value": "drooping eyeliner, puppy eyeliner, "
+        },
+        {
+          "name": "大粒グリッター・ラメアイ（華やか）",
+          "value": "glitter eyeshadow, sparkling under eyes, "
         }
       ],
       "リップ・チーク・肌仕上げ": [
@@ -4305,16 +4592,36 @@
           "value": "glossy pink lips, plump lips, lip gloss, "
         },
         {
-          "name": "ブラーマットリップ（ふんわり）",
+          "name": "コーラル・ピーチグロス（ヘルシー可愛い）",
+          "value": "coral lip gloss, glossy peach lips, "
+        },
+        {
+          "name": "ローズ・くすみピンク（大人上品）",
+          "value": "dusty rose lips, soft mauve lipstick, "
+        },
+        {
+          "name": "真っ赤なリップ（ワンホン・モード・色気）",
+          "value": "red lips, defined red lipstick, "
+        },
+        {
+          "name": "ブラーマットリップ（ふんわりグラデ）",
           "value": "matte lips, soft gradient lips, "
         },
         {
-          "name": "真っ赤なリップ（ワンホン・モード）",
-          "value": "red lips, defined lips, "
+          "name": "素唇・ナチュラルピンク（すっぴん感）",
+          "value": "natural pink lips, bare lips, "
         },
         {
-          "name": "目の下高めチーク（ケミメイク・ピーチ）",
+          "name": "目の下高めチーク（ピーチ・甘め）",
           "value": "high blush, under-eye blush, peach blush, "
+        },
+        {
+          "name": "ほんのりピンクチーク（清楚・王道）",
+          "value": "soft pink blush, subtle blush, "
+        },
+        {
+          "name": "火照り・のぼせチーク（耳まで赤い・色気）",
+          "value": "heavy flushed cheeks, ear blush, warm blush, "
         },
         {
           "name": "そばかす風チーク（森ガール・海外風）",
@@ -4323,6 +4630,14 @@
         {
           "name": "水光ツヤ肌（グロウ仕上げ）",
           "value": "dewy skin, luminous skin, subtle highlights, "
+        },
+        {
+          "name": "マシュマロ白肌（セミマット・透明感）",
+          "value": "porcelain skin, soft matte skin, translucent skin, "
+        },
+        {
+          "name": "鼻先・頬のハイライト（立体ツヤ）",
+          "value": "nose highlight, subtle cheek highlight, "
         }
       ]
     }
@@ -4591,113 +4906,6 @@
         {
           "name": "ブルマ（レトロ）",
           "value": "buruma, gym bloomers, vintage gym shorts, "
-        }
-      ],
-      "靴下の種類": [
-        {
-          "name": "生足",
-          "value": "bare legs, "
-        },
-        {
-          "name": "紺ハイソ",
-          "value": "dark navy knee socks, "
-        },
-        {
-          "name": "白ハイソ",
-          "value": "white knee socks, "
-        },
-        {
-          "name": "紺アンクルソックス",
-          "value": "dark navy ankle socks, "
-        },
-        {
-          "name": "白アンクルソックス",
-          "value": "white ankle socks, "
-        },
-        {
-          "name": "ニーハイソックス",
-          "value": "over-knee socks, "
-        },
-        {
-          "name": "ルーズソックス",
-          "value": "white long slouchy socks, "
-        },
-        {
-          "name": "三つ折りソックス",
-          "value": "triple-fold socks, "
-        },
-        {
-          "name": "白フリル付き",
-          "value": "white frilled socks, "
-        }
-      ],
-      "タイツ・スパッツ": [
-        {
-          "name": "黒パンスト",
-          "value": "black pantyhose, "
-        },
-        {
-          "name": "黒タイツ（厚手）",
-          "value": "black opaque tights, 80 denier, "
-        },
-        {
-          "name": "シアータイツ（薄手）",
-          "value": "sheer black pantyhose, 20 denier, "
-        },
-        {
-          "name": "網タイツ",
-          "value": "fishnet tights, "
-        }
-      ],
-      "靴の種類": [
-        {
-          "name": "黒ローファー",
-          "value": "black leather loafers, "
-        },
-        {
-          "name": "茶ローファー",
-          "value": "brown leather loafers, ",
-          "desc": "柔らかい印象の茶色。"
-        },
-        {
-          "name": "白スニーカー",
-          "value": "white sneakers, ",
-          "desc": "カジュアルな日常。"
-        },
-        {
-          "name": "ハイカットスニーカー",
-          "value": "high-top sneakers, ",
-          "desc": "ストリートや活動的。"
-        },
-        {
-          "name": "厚底スニーカー",
-          "value": "platform sneakers, chunky sole, ",
-          "desc": "ギャル風のボリューム靴。"
-        },
-        {
-          "name": "上履き",
-          "value": "uwabaki, school indoor shoes, ",
-          "desc": "教室内や廊下の再現。"
-        },
-        {
-          "name": "レースアップサンダル",
-          "value": "lace-up sandals, "
-        },
-        {
-          "name": "バレーシューズ",
-          "value": "ballet shoes, "
-        },
-        {
-          "name": "サンダル",
-          "value": "sandals, "
-        },
-        {
-          "name": "ハイヒール",
-          "value": "high heels, "
-        },
-        {
-          "name": "ブーツ",
-          "value": "boots, "
         }
       ]
     },
@@ -5118,10 +5326,6 @@
           "value": "unbuttoned shorts, "
         },
         {
-          "name": "スカートをめくる",
-          "value": "skirt lift, "
-        },
-        {
           "name": "スカートを掴む",
           "value": "skirt tug, "
         },
@@ -5270,6 +5474,26 @@
         {
           "name": "黒レースオーバーニー（地雷・量産）",
           "value": "black lace thighhighs, "
+        },
+        {
+          "name": "紺ハイソックス（JK定番）",
+          "value": "dark navy knee socks, "
+        },
+        {
+          "name": "白ハイソックス（JK定番）",
+          "value": "white knee socks, "
+        },
+        {
+          "name": "紺アンクルソックス",
+          "value": "dark navy ankle socks, "
+        },
+        {
+          "name": "白アンクルソックス",
+          "value": "white ankle socks, "
+        },
+        {
+          "name": "三つ折りソックス",
+          "value": "triple-fold socks, "
         }
       ],
       "素足・状態": [
@@ -5473,6 +5697,14 @@
         {
           "name": "ムートンブーツ（UGG風）",
           "value": "fur-lined boots, ugg boots, "
+        },
+        {
+          "name": "黒ローファー（JK定番）",
+          "value": "black leather loafers, "
+        },
+        {
+          "name": "茶ローファー（JK定番）",
+          "value": "brown leather loafers, "
         }
       ],
       "サンダル・スリッパ・和装": [
@@ -5535,16 +5767,11 @@
           "value": "white thighhighs, garter straps, "
         }
       ],
-      "バニーガール・逆バニー": [
+      "バニーガール": [
         {
           "name": "【セット】王道バニーガール",
           "value": "bunny girl, playboy bunny, black leotard, fake rabbit ears, bunny tail, bowtie, wrist cuffs, fishnets, high heels, ",
           "desc": "光沢レオタード＋うさ耳＋網タイツの完全セット。"
-        },
-        {
-          "name": "【セット】逆バニーガール",
-          "value": "reverse bunnysuit, fake rabbit ears, bunny tail, wrist cuffs, pasties, fishnets, ",
-          "desc": "露出度の高い逆バニー一式。"
         },
         {
           "name": "【単品】うさ耳カチューシャ",
@@ -5849,7 +6076,7 @@
           "value": "witch hat, "
         }
       ],
-      "部屋着・裸系・その他": [
+      "部屋着・ルームウェア・その他": [
         {
           "name": "【セット】彼シャツ（オーバーサイズ白シャツ1枚）",
           "value": "oversized white shirt, boyfriend shirt, unbuttoned shirt, bare legs, ",
@@ -5864,16 +6091,6 @@
           "name": "【セット】キャミ＆ショーパン部屋着",
           "value": "camisole, dolphin shorts, relaxed homewear, bare legs, ",
           "desc": "夏の無防備なリラックス部屋着。"
-        },
-        {
-          "name": "【セット】裸エプロン",
-          "value": "naked apron, bare back, bare legs, ",
-          "desc": "素肌にエプロン1枚だけの王道フェチ衣装。"
-        },
-        {
-          "name": "【セット】裸タオル（お風呂上がり）",
-          "value": "naked towel, bath towel wrap, wet hair, ",
-          "desc": "バスタオル1枚を巻いたお風呂上がり姿。"
         },
         {
           "name": "【単品】パジャマ",
@@ -6352,54 +6569,8 @@
         }
       ]
     },
-    "衣装の動作": {
-      "衣装の操作": [
-        {
-          "name": "シャツを捲り上げる",
-          "value": "lifting shirt, "
-        },
-        {
-          "name": "ボタンを外す",
-          "value": "unbuttoning shirt, fingers on buttons, "
-        },
-        {
-          "name": "ブラを捲り上げる",
-          "value": "lifting bra, "
-        },
-        {
-          "name": "ブラを引き下げる",
-          "value": "pulling down bra, "
-        },
-        {
-          "name": "ブラのホックを外す",
-          "value": "unhooking bra, "
-        },
-        {
-          "name": "スカートを捲り上げる",
-          "value": "lifting skirt, showing panties, "
-        },
-        {
-          "name": "スカートを引き下げる",
-          "value": "pulling down skirt, skirt down, "
-        },
-        {
-          "name": "パンティを横にずらす",
-          "value": "pulling panties aside, "
-        },
-        {
-          "name": "パンティのゴムに指を掛ける",
-          "value": "fingers hooked on waistband, about to pull down, "
-        },
-        {
-          "name": "パンティの中に手を入れる",
-          "value": "hand inside panties, reaching inside, "
-        },
-        {
-          "name": "タイツを脱ぐ",
-          "value": "removing tights, pulling down stockings, "
-        }
-      ],
-      "衣装の乱れた状態": [
+    "着衣・下着の乱れ状態": {
+      "はだけ・ずり落ち・食い込み状態": [
         {
           "name": "シャツのボタンが外れている",
           "value": "unbuttoned shirt, open shirt, messy clothes, ",
@@ -6429,10 +6600,6 @@
         {
           "name": "お尻に食い込んでいる",
           "value": "ass wedgie, "
-        },
-        {
-          "name": "自分で食い込ませる",
-          "value": "ass wedgie, "
         }
       ]
     }
@@ -6449,7 +6616,7 @@
           "value": "cute bra, "
         },
         {
-          "name": "ストライプ",
+          "name": "ストライプ・縞々",
           "value": "striped bra, "
         },
         {
@@ -6463,10 +6630,6 @@
         {
           "name": "チェック",
           "value": "plaid bra, "
-        },
-        {
-          "name": "縞々（しまぱん）",
-          "value": "striped bra, "
         },
         {
           "name": "ヒョウ柄",
@@ -6555,7 +6718,7 @@
           "value": "cute panties, "
         },
         {
-          "name": "ストライプ",
+          "name": "ストライプ・縞々（しまぱん）",
           "value": "striped panties, "
         },
         {
@@ -6569,10 +6732,6 @@
         {
           "name": "チェック",
           "value": "plaid panties, "
-        },
-        {
-          "name": "縞々（しまぱん）",
-          "value": "striped panties, "
         },
         {
           "name": "ヒョウ柄",
@@ -7015,18 +7174,18 @@
       ]
     },
     "装飾品": {
-      "日常品": [
+      "メガネ・アイウェア": [
         {
           "name": "メガネ",
           "value": "glasses, "
         },
         {
-          "name": "カチューシャ",
-          "value": "headband, alice band, "
+          "name": "サングラス",
+          "value": "sunglasses, "
         },
         {
-          "name": "ヘアリボン",
-          "value": "hair ribbon, hair bow, "
+          "name": "細フレーム・アンダーリム眼鏡",
+          "value": "under-rim eyewear, thin-rimmed glasses, "
         }
       ],
       "マスク": [
@@ -7261,16 +7420,8 @@
           "value": "school corridor, "
         },
         {
-          "name": "保健室",
-          "value": "infirmary, "
-        },
-        {
           "name": "女子更衣室",
           "value": "changing room, "
-        },
-        {
-          "name": "体育館倉庫",
-          "value": "gym storage, "
         },
         {
           "name": "プールサイド",
@@ -7408,39 +7559,15 @@
         }
       ]
     },
-    "女子高生の部屋": {
-      "場面": [
-        {
-          "name": "勉強机のある子供部屋",
-          "value": "student bedroom, study desk, bookshelf, school bag, posters, stuffed animals, "
-        },
-        {
-          "name": "ベッドの上の趣味空間",
-          "value": "bedroom, messy bed, laptop on bed, smartphone, plushies, snacks, "
-        },
-        {
-          "name": "制服が掛かった壁際",
-          "value": "bedroom wall, school uniform hanging, mirror, calendar, polaroid photos, "
-        },
-        {
-          "name": "整えられていないベッド",
-          "value": "unmade bed, "
-        },
-        {
-          "name": "散らかった自室",
-          "value": "messy bedroom, clothes on floor, bed, PC desk, "
-        }
-      ]
-    },
-    "家の中": {
-      "場所": [
+    "家の中・自室": {
+      "部屋・家の中の場所": [
         {
           "name": "寝室",
           "value": "bedroom, "
         },
         {
-          "name": "ベッド",
-          "value": "bedroom, "
+          "name": "ベッドの上",
+          "value": "on bed, bedroom, "
         },
         {
           "name": "リビング",
@@ -7453,14 +7580,6 @@
         {
           "name": "食卓",
           "value": "dining room, "
-        },
-        {
-          "name": "シャワー",
-          "value": "shower room, shower head, "
-        },
-        {
-          "name": "湯船",
-          "value": "bathroom, white stool, white tile, "
         },
         {
           "name": "玄関口",
@@ -7503,7 +7622,29 @@
           "value": "kitchen counter, cooking area, morning light, "
         }
       ],
-      "小道具": [
+      "学生・女子の自室（シーン別）": [
+        {
+          "name": "勉強机のある子供部屋",
+          "value": "student bedroom, study desk, bookshelf, school bag, posters, stuffed animals, "
+        },
+        {
+          "name": "ベッドの上の趣味空間",
+          "value": "bedroom, messy bed, laptop on bed, smartphone, plushies, snacks, "
+        },
+        {
+          "name": "制服が掛かった壁際",
+          "value": "bedroom wall, school uniform hanging, mirror, calendar, polaroid photos, "
+        },
+        {
+          "name": "整えられていないベッド",
+          "value": "unmade bed, "
+        },
+        {
+          "name": "散らかった自室",
+          "value": "messy bedroom, clothes on floor, bed, PC desk, "
+        }
+      ],
+      "室内の小道具": [
         {
           "name": "しわくちゃのシーツ",
           "value": "crumpled sheets, "
@@ -7611,10 +7752,6 @@
         {
           "name": "雪見風呂",
           "value": "snowing, outdoor bath, "
-        },
-        {
-          "name": "銭湯/公衆浴場",
-          "value": "public bath, "
         }
       ],
       "背景のディテール・質感": [
@@ -7703,10 +7840,6 @@
           "value": "steam, "
         },
         {
-          "name": "濡れた肌",
-          "value": "wet skin, "
-        },
-        {
           "name": "滴る水滴",
           "value": "dripping wet, "
         }
@@ -7715,10 +7848,6 @@
         {
           "name": "浴衣",
           "value": "yukata, "
-        },
-        {
-          "name": "タオルを頭に乗せる",
-          "value": "towel on head, "
         },
         {
           "name": "体にタオルを巻く",
@@ -7803,10 +7932,6 @@
           "value": "internet cafe booth, dim cramped room, pc monitor glow, "
         },
         {
-          "name": "車内（後部座席）",
-          "value": "inside car, back seat, car interior, window view, "
-        },
-        {
           "name": "エレベーターの中",
           "value": "inside elevator, metal walls, mirror, fluorescent light, "
         },
@@ -7832,7 +7957,7 @@
         }
       ]
     },
-    "乗り物・移動中": {
+    "乗り物・駅・移動中": {
       "電車・バス": [
         {
           "name": "満員電車（ドア付近・密着）",
@@ -7853,6 +7978,24 @@
         {
           "name": "夜行バス（暗がり・カーテン）",
           "value": "night bus interior, dim blue lighting, reclining seats, curtains, "
+        }
+      ],
+      "駅・ホーム・改札": [
+        {
+          "name": "駅のホーム",
+          "value": "train platform, yellow line, tracks, station sign, "
+        },
+        {
+          "name": "駅ホームのベンチ",
+          "value": "train platform, bench, waiting for train, yellow line, "
+        },
+        {
+          "name": "乗客",
+          "value": "passengers, "
+        },
+        {
+          "name": "改札口",
+          "value": "ticket gates, "
         }
       ],
       "車・ゴンドラ・船": [
@@ -8052,112 +8195,111 @@
         }
       ]
     },
-    "駅": {
-      "場面": [
-        {
-          "name": "駅のホーム",
-          "value": "train platform, yellow line, tracks, station sign, "
-        },
-        {
-          "name": "電車の中",
-          "value": "train interior, "
-        }
-      ],
-      "小物": [
-        {
-          "name": "駅ホームのベンチ",
-          "value": "train platform, bench, waiting for train, yellow line, "
-        },
-        {
-          "name": "乗客",
-          "value": "passengers, "
-        },
-        {
-          "name": "改札口",
-          "value": "ticket gates, "
-        }
-      ]
-    },
     "オフィス・都会": {
-      "場面": [
+      "オフィス内（室内・仕事場）": [
         {
-          "name": "深夜のオフィス",
-          "value": "office, night, desk lamp, skyscraper view, ",
+          "name": "執務室・デスクワーク席（昼）",
+          "value": "modern office interior, office desk, computer monitor, office chair, bright window light, "
+        },
+        {
+          "name": "深夜の残業オフィス（デスクライト）",
+          "value": "office, night, desk lamp, dark office, city night view through window, ",
           "desc": "静かな残業風景。"
         },
         {
-          "name": "都会の雑踏",
-          "value": "busy street, crowd, bokeh, neon lights, ",
+          "name": "ガラス張り会議室（ホワイトボード）",
+          "value": "conference room, glass walls, meeting table, whiteboard, office blinds, "
+        },
+        {
+          "name": "社長室・役員室（革ソファ・高層階）",
+          "value": "executive office, leather sofa, large desk, skyscraper view, luxury office, "
+        },
+        {
+          "name": "給湯室・オフィス休憩スペース",
+          "value": "office break room, kitchenette, coffee maker, counter, indoor lighting, "
+        },
+        {
+          "name": "コピー室・資料室・書庫（死角・密室）",
+          "value": "office supply room, copy machine, tall filing cabinets, secluded room, fluorescent light, "
+        },
+        {
+          "name": "オフィスの廊下・エレベーターホール",
+          "value": "office hallway, elevator lobby, polished floor, modern building, "
+        },
+        {
+          "name": "会社の受付・エントランスロビー",
+          "value": "corporate lobby, reception desk, marble floor, glass atrium, "
+        },
+        {
+          "name": "オフィスビルの屋上（休憩・夜景/青空）",
+          "value": "office building rooftop, safety railing, skyscrapers in background, windy, "
+        }
+      ],
+      "都会・街並み・スポット": [
+        {
+          "name": "都会の雑踏・繁華街（ネオン・ボケ）",
+          "value": "busy city street, crowd, bokeh, neon lights, urban night, ",
           "desc": "背景ボケと喧騒。"
         },
         {
-          "name": "雨の路地裏",
+          "name": "おしゃれなカフェ通り（表参道・代官山風）",
+          "value": "stylish city street, boutique storefronts, sidewalk trees, sunny afternoon, "
+        },
+        {
+          "name": "ビジネス街・高層ビル群（昼）",
+          "value": "business district, skyscrapers, glass buildings, crosswalk, daytime, "
+        },
+        {
+          "name": "駅前ロータリー・スクランブル交差点",
+          "value": "city intersection, crosswalk, billboards, urban buildings, "
+        },
+        {
+          "name": "雨の路地裏（ネオン反射）",
           "value": "alleyway, rain, puddles, neon reflection, ",
           "desc": "路面反射の質感。"
         },
         {
-          "name": "高級ラウンジ",
-          "value": "hotel lounge, luxury, marble, chandelier, ",
+          "name": "高級ホテルラウンジ・バー",
+          "value": "hotel lounge, luxury bar, marble, chandelier, warm dim lighting, ",
           "desc": "リッチな空間。"
         },
         {
-          "name": "立体駐車場",
-          "value": "parking garage, concrete, fluorescent light, shadows, ",
-          "desc": "無機質なコンクリート。"
+          "name": "立体駐車場（無機質・コンクリート）",
+          "value": "parking garage, concrete pillars, fluorescent light, shadows, "
         },
         {
-          "name": "試着室",
-          "value": "fitting room, full mirror, curtains, ",
-          "desc": "鏡越しの空間。"
-        },
-        {
-          "name": "立体駐車場の影",
-          "value": "parking garage, concrete, shadow, fluorescent light, ",
-          "desc": "無機質なコンクリート。"
+          "name": "夜のベイエリア・川沿いプロムナード",
+          "value": "waterfront promenade at night, city skyline reflection on water, streetlights, "
         }
       ],
-      "小物": [
+      "オフィス・都会の小物": [
         {
-          "name": "人混み",
-          "value": "crowd, "
+          "name": "オフィスチェア・回転椅子",
+          "value": "office chair, swivel chair, "
         },
         {
-          "name": "歩行者",
-          "value": "pedestrians, "
+          "name": "ブラインド越し（窓・光）",
+          "value": "window blinds, sunlight through blinds, "
         },
         {
-          "name": "街灯",
-          "value": "street lamp, "
+          "name": "デスク上のPC・書類・コーヒー",
+          "value": "laptop, stack of papers, coffee cup on desk, "
         },
         {
-          "name": "背景に人",
-          "value": "background people, "
+          "name": "人混み・歩行者",
+          "value": "crowd, pedestrians, background people, "
         },
         {
-          "name": "信号機",
-          "value": "traffic light, "
-        },
-        {
-          "name": "歩道",
-          "value": "sidewalk, "
-        },
-        {
-          "name": "横断歩道",
-          "value": "crosswalk, "
+          "name": "街灯・信号機・横断歩道",
+          "value": "street lamp, traffic light, crosswalk, sidewalk, "
         },
         {
           "name": "超高層ビル",
           "value": "skyscraper, "
         },
         {
-          "name": "電線",
-          "value": "power lines, ",
-          "desc": "空を横切る電気を送る線。"
-        },
-        {
-          "name": "電柱",
-          "value": "utility pole, ",
-          "desc": "電線を支える柱。"
+          "name": "電線・電柱",
+          "value": "power lines, utility pole, "
         }
       ]
     },
@@ -8208,54 +8350,100 @@
       ]
     },
     "屋外": {
-      "場面": [
+      "自然・海・山・公園": [
         {
-          "name": "庭",
-          "value": "garden, flower, fountain, "
+          "name": "木漏れ日の公園（緑・小道）",
+          "value": "public park, park path, lush green trees, dappled sunlight, "
         },
         {
-          "name": "花畑",
-          "value": "field of flowers, "
+          "name": "芝生広場・ピクニック",
+          "value": "grassy field, picnic blanket, sunny day, blue sky, "
         },
         {
-          "name": "山",
-          "value": "mountain, "
+          "name": "桜並木・春の小道",
+          "value": "cherry blossom avenue, sakura trees, falling petals, spring path, "
         },
         {
-          "name": "森林",
-          "value": "forest, "
+          "name": "河川敷・草の土手（青空/夕日）",
+          "value": "riverbank, grassy embankment, river, wide sky, "
         },
         {
-          "name": "海辺",
-          "value": "seaside, "
+          "name": "海辺・砂浜・波打ち際",
+          "value": "seaside, sandy beach, ocean waves, horizon, "
         },
         {
-          "name": "ビーチ",
-          "value": "beach, "
+          "name": "リゾートビーチ（パラソル・ヤシの木）",
+          "value": "tropical beach, beach umbrella, palm trees, turquoise water, "
         },
         {
-          "name": "川辺",
-          "value": "riverside, clear water, bridge, "
+          "name": "桟橋・防波堤（海風）",
+          "value": "wooden pier, breakwater, ocean breeze, sea view, "
         },
         {
-          "name": "湖畔",
-          "value": "lakeside, "
+          "name": "花畑（ひまわり・ラベンダー・コスモス）",
+          "value": "field of flowers, blooming flowers, scenic nature, "
         },
         {
-          "name": "滝",
-          "value": "waterfall, "
+          "name": "庭園・噴水・薔薇園",
+          "value": "botanical garden, rose garden, stone fountain, "
         },
         {
-          "name": "砂漠",
-          "value": "desert, dune, sun, sunlight, "
+          "name": "森林・木々の小道",
+          "value": "forest, woodland trail, tall trees, sunbeams, "
         },
         {
-          "name": "青空",
-          "value": "blue sky, "
+          "name": "竹林（和風・静寂）",
+          "value": "bamboo forest, bamboo grove, serene path, green light, "
         },
         {
-          "name": "星空",
-          "value": "starry sky, "
+          "name": "山・高原・展望台",
+          "value": "mountain, highland meadow, scenic overlook, clouds, "
+        },
+        {
+          "name": "湖畔・川辺・滝",
+          "value": "lakeside, riverside, clear water, waterfall, "
+        },
+        {
+          "name": "キャンプ場・焚き火（屋外）",
+          "value": "campsite, campfire, forest at dusk, tent, "
+        },
+        {
+          "name": "雪原・雪の公園（冬）",
+          "value": "snowy landscape, snow-covered park, falling snow, winter, "
+        },
+        {
+          "name": "砂漠・砂丘",
+          "value": "desert, sand dunes, bright sunlight, "
+        }
+      ],
+      "街角・ノスタルジー・建築（屋外）": [
+        {
+          "name": "住宅街の坂道・ガードレール",
+          "value": "residential hillside street, guardrail, utility poles, blue sky, "
+        },
+        {
+          "name": "踏切（ローカル線・アニメ定番）",
+          "value": "railroad crossing, railway tracks, crossing gate, Japanese neighborhood, "
+        },
+        {
+          "name": "橋の上（川・夕焼け）",
+          "value": "on a bridge, bridge railing, river below, scenic sky, "
+        },
+        {
+          "name": "レンガ造りの洋館・テラス",
+          "value": "brick mansion exterior, stone terrace, ivy walls, European style, "
+        },
+        {
+          "name": "石畳のヨーロッパ風街並み",
+          "value": "cobblestone street, European old town, flower boxes, sunny, "
+        },
+        {
+          "name": "マンション・ビルの屋上",
+          "value": "rooftop, concrete floor, chain-link fence, city view, "
+        },
+        {
+          "name": "高台・夜景の見える展望スポット",
+          "value": "hilltop overlook, panoramic city night view, railing, starry sky, "
         }
       ]
     },
@@ -8361,27 +8549,125 @@
         }
       ]
     },
-    "単色": {
-      "色": [
+    "背景デザイン（単色・図形・パターン）": {
+      "単色・スタジオシンプル": [
+        {
+          "name": "純白のスタジオ（白ホリ）",
+          "value": "white background, simple background, studio background, bright light, "
+        },
         {
           "name": "薄いピンク一色",
-          "value": "solid pink background, simple background, "
+          "value": "pink background, solid pink background, simple background, "
         },
         {
-          "name": "薄いブルー一色",
-          "value": "solid sky blue background, simple background, "
+          "name": "薄い水色・スカイブルー一色",
+          "value": "blue background, pastel blue background, simple background, "
         },
         {
-          "name": "淡いクリーム色",
-          "value": "solid pale white background, "
+          "name": "淡いクリーム・アイボリー一色",
+          "value": "cream background, pale beige background, simple background, "
         },
         {
-          "name": "純白のスタジオ",
-          "value": "solid white background, studio background, bright light, "
+          "name": "パステルミント・ラベンダー一色",
+          "value": "pastel lavender background, simple background, "
         },
         {
-          "name": "グラデーション背景",
-          "value": "soft color gradient background, stylish aesthetic, "
+          "name": "漆黒・ダーク背景（キャラ強調）",
+          "value": "black background, dark simple background, dramatic contrast, "
+        },
+        {
+          "name": "グレー・無機質スタジオ",
+          "value": "grey background, neutral studio backdrop, simple background, "
+        }
+      ],
+      "グラデーション・多色・光彩": [
+        {
+          "name": "パステル2色グラデーション（ピンク×水色）",
+          "value": "gradient background, pastel pink and light blue gradient, dreamy aesthetic, "
+        },
+        {
+          "name": "夕焼け・暖色グラデーション",
+          "value": "gradient background, warm orange and pink gradient, soft glow, "
+        },
+        {
+          "name": "サイバー・ネオングラデーション（紫×青）",
+          "value": "gradient background, neon purple and cyan gradient, glowing aesthetic, "
+        },
+        {
+          "name": "水彩にじみ・アート背景（ウォーターカラー）",
+          "value": "watercolor background, soft color splashes, artistic backdrop, "
+        },
+        {
+          "name": "キラキラ玉ボケ背景（ライトボケ）",
+          "value": "bokeh background, glowing light orbs, sparkling lights, dreamy, "
+        },
+        {
+          "name": "スポットライト（円形の光＋周囲暗め）",
+          "value": "spotlight, circular light beam, dark background, stage lighting, "
+        }
+      ],
+      "図形・幾何学・ポップパターン": [
+        {
+          "name": "水玉・ドット柄（ポップ可愛い）",
+          "value": "polka dot background, cute pastel dots, patterned background, "
+        },
+        {
+          "name": "ストライプ柄（縦縞・斜め）",
+          "value": "striped background, diagonal stripes, stylish graphic background, "
+        },
+        {
+          "name": "チェック・ギンガム柄",
+          "value": "checkered background, gingham pattern background, cute backdrop, "
+        },
+        {
+          "name": "ハート柄パターン（可愛い・小悪魔）",
+          "value": "heart background, floating hearts, cute pink pattern, "
+        },
+        {
+          "name": "星・キラキラパターン（ゆめかわ）",
+          "value": "starry pattern background, floating stars, sparkles, pastel motif, "
+        },
+        {
+          "name": "幾何学模様（三角・丸・メンフィス風）",
+          "value": "geometric background, abstract shapes, triangles and circles, pop graphic design, "
+        },
+        {
+          "name": "ハーフトーン・網点ドット（ポップアート風）",
+          "value": "halftone background, pop art style, comic dot pattern, vibrant contrast, "
+        },
+        {
+          "name": "集中線・スピード線（漫画・勢い演出）",
+          "value": "speed lines, action lines, manga background, dramatic focus, "
+        },
+        {
+          "name": "花柄・ボタニカル装飾背景",
+          "value": "floral background, decorative flowers and leaves, elegant frame, "
+        },
+        {
+          "name": "リボン・レース装飾背景（ガーリー）",
+          "value": "lace background, ribbon motifs, frilly pastel border, "
+        }
+      ],
+      "フレーム・雑誌表紙・写真風デザイン": [
+        {
+          "name": "ファッション雑誌の表紙風（レイアウト）",
+          "value": "magazine cover style, stylish graphic layout, typography background, editorial look, "
+        },
+        {
+          "name": "ポラロイド写真・チェキ風フレーム",
+          "value": "polaroid frame, white border, instant photo style, "
+        },
+        {
+          "name": "スマホ画面・SNS投稿風フレーム",
+          "value": "smartphone screen frame, social media interface, selfie style, "
+        },
+        {
+          "name": "アンティーク額縁・ヴィンテージ枠",
+          "value": "ornate picture frame, vintage border, classical portrait style, "
+        },
+        {
+          "name": "色面分割・バイカラー（左右・斜め2色）",
+          "value": "split color background, two-tone graphic background, bold diagonal split, "
         }
       ]
     },
