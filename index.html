@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-  <title>Prompt Generator v9（目元メイク分離・左右分割＆全45種プリセット）</title>
+  <title>Prompt Generator v10（衣装状態＆授乳系・左右分割＆全45種）</title>
   <style>
     :root {
       --bg-color: #f1f5f9;
@@ -802,7 +802,7 @@
   <header class="app-header">
     <div class="app-title">
       <span>🎨 Prompt Generator</span>
-      <span class="version-badge">v9 メイク分離・45種</span>
+      <span class="version-badge">v10 状態・授乳拡充</span>
     </div>
     <div class="json-loader">
       <input type="text" id="json-url" value="prompts.json" placeholder="prompts.json">
@@ -823,7 +823,7 @@
     <main class="center-pane">
       <div class="center-toolbar">
         <div class="search-input-wrap">
-          <input type="text" id="search-input" placeholder="🔍 全項目から横断検索（例：夕日、パン線、ブラずらし、正常位...）">
+          <input type="text" id="search-input" placeholder="🔍 全2,013項目から横断検索（例：夕日、パン線、ブラずらし、正常位...）">
           <button id="search-clear" class="search-clear-btn" onclick="clearSearch()">✕</button>
         </div>
         <span id="search-status" class="search-status">読込中...</span>
@@ -963,7 +963,9 @@
         name: "春：フレンチガーリー（ビッグ襟×黒カーデ×メリージェーン）",
         desc: "白ビッグカラーブラウス＋黒クロップドカーデ＋黒台形ミニ＋白フリル靴下×メリージェーン。",
         tags: [
-          "brown hair", "medium hair", "half updo", "ribbon hair tie", "see-through bangs", "glossy pink lips", "big collar blouse", "white blouse", "black cardigan", "black miniskirt", "frilled ankle socks", "mary janes", "quilted bag"
+          "brown hair", "medium hair", "half updo", "ribbon hair tie", "see-through bangs",
+          "aegyo sal", "glossy pink lips",
+          "big collar blouse", "white blouse", "black cardigan", "black miniskirt", "frilled ankle socks", "mary janes", "quilted bag"
         ]
       },
       {
@@ -973,7 +975,9 @@
         name: "春：韓国ストリート（短丈ジップパーカー×ワイドカーゴ）",
         desc: "黒クロップドジップパーカー（へそチラ）＋白リブタンク＋ライトグレードロストカーゴ＋厚底スニーカー。",
         tags: [
-          "black hair", "spiky bun", "messy bun with stray ends", "see-through bangs", "glossy pink lips", "cropped zip-up hoodie", "black hoodie", "white tank top", "midriff", "wide cargo pants", "gray pants", "chunky sneakers", "baseball cap"
+          "black hair", "spiky bun", "messy bun with stray ends", "see-through bangs",
+          "glossy pink lips",
+          "cropped zip-up hoodie", "black hoodie", "white tank top", "midriff", "wide cargo pants", "gray pants", "chunky sneakers", "baseball cap"
         ]
       },
       {
@@ -983,7 +987,9 @@
         name: "春：バレエコア＆ウィッシュコア（オフショル×バルーンミニ）",
         desc: "ベビーピンクのオフショルリボンニット＋白バルーンミニ＋白リブレッグウォーマー×バレエ靴。",
         tags: [
-          "black hair", "twin braids", "hair ribbon", "see-through bangs", "peach blush", "glossy pink lips", "off-shoulder sweater", "pink sweater", "ribbon details", "balloon skirt", "white miniskirt", "leg warmers", "ballet flats"
+          "black hair", "twin braids", "hair ribbon", "see-through bangs",
+          "glitter eyeshadow", "peach blush", "glossy pink lips",
+          "off-shoulder sweater", "pink sweater", "ribbon details", "balloon skirt", "white miniskirt", "leg warmers", "ballet flats"
         ]
       },
       {
@@ -993,7 +999,9 @@
         name: "春：淡色女子＆令和森ガール（レースブラウス×かぎ針ベスト）",
         desc: "アイボリーレースブラウス＋ベージュかぎ針編みベスト＋モカティアードロングスカート＋白スニーカー。",
         tags: [
-          "brown hair", "loose braid", "curtain bangs", "freckles", "peach blush", "matte lips", "white lace blouse", "crochet vest", "beige vest", "tiered skirt", "long skirt", "white ribbed crew socks", "white sneakers"
+          "brown hair", "loose braid", "curtain bangs",
+          "freckles", "peach blush", "matte lips",
+          "white lace blouse", "crochet vest", "beige vest", "tiered skirt", "long skirt", "white ribbed crew socks", "white sneakers"
         ]
       },
       {
@@ -1003,7 +1011,9 @@
         name: "春：王道デート（デニムジャケット×花柄ミニワンピ）",
         desc: "ライトブルーのオーバーサイズGジャン＋白小花柄ミニワンピース＋白ソックス×ローファー。",
         tags: [
-          "dark brown hair", "shoulder-length hair", "half updo", "see-through bangs", "natural makeup", "light blush", "glossy pink lips", "denim jacket", "floral dress", "white minidress", "white ribbed crew socks", "brown leather loafers"
+          "dark brown hair", "shoulder-length hair", "half updo", "see-through bangs",
+          "natural makeup", "light blush", "glossy pink lips",
+          "denim jacket", "floral dress", "white minidress", "white ribbed crew socks", "brown leather loafers"
         ]
       },
 
@@ -1015,7 +1025,9 @@
         name: "夏：スナ系大人甘め（パフ袖ブラウス×マーメイド）",
         desc: "白パフスリーブスクエアネックブラウス＋ハイウエストマーメイドスカート＋華奢ストラップサンダル。",
         tags: [
-          "brown hair", "layered medium hair", "flipped ends", "see-through bangs", "face-framing side tendrils", "glossy pink lips", "puff sleeves", "white blouse", "square neckline", "mermaid skirt", "long skirt", "sandals"
+          "brown hair", "layered medium hair", "flipped ends", "see-through bangs", "face-framing side tendrils",
+          "aegyo sal", "glossy pink lips",
+          "puff sleeves", "white blouse", "square neckline", "mermaid skirt", "long skirt", "sandals"
         ]
       },
       {
@@ -1025,7 +1037,9 @@
         name: "夏：ブロークコア（サッカーゲームシャツ×プリーツミニ）",
         desc: "オーバーサイズメッシュゲームシャツ＋グレープリーツミニ＋ラインクルーソックス×スニーカー。",
         tags: [
-          "dark brown hair", "high ponytail", "scrunchie", "see-through bangs", "natural makeup", "glossy pink lips", "soccer jersey", "sports jersey", "oversized shirt", "pleated skirt", "gray miniskirt", "striped crew socks", "sneakers"
+          "dark brown hair", "high ponytail", "scrunchie", "see-through bangs",
+          "natural makeup", "glossy pink lips",
+          "soccer jersey", "sports jersey", "oversized shirt", "pleated skirt", "gray miniskirt", "striped crew socks", "sneakers"
         ]
       },
       {
@@ -1035,7 +1049,9 @@
         name: "夏：Y2K＆令和ギャル（ちびT×デニムショーパン×厚底サンダル）",
         desc: "ハイトーン巻き髪＋ピチめリンガーちびT（へそ出し）＋デニムショートパンツ＋黒厚底サンダル。",
         tags: [
-          "blonde hair", "long layered hair", "loose waves", "face-framing side tendrils", "glossy pink lips", "cropped ringer t-shirt", "tight crop top", "midriff", "denim shorts", "platform sports sandals", "sunglasses on head"
+          "blonde hair", "long layered hair", "loose waves", "face-framing side tendrils",
+          "glossy pink lips",
+          "cropped ringer t-shirt", "tight crop top", "midriff", "denim shorts", "platform sports sandals", "sunglasses on head"
         ]
       },
       {
@@ -1045,7 +1061,9 @@
         name: "夏：きれいめ韓国お姉さん（ノースリリブ×ハイウエストデニム）",
         desc: "黒ノースリーブリブニット＋淡色ハイウエストストレートデニム＋華奢サンダル＋ストレートヘア。",
         tags: [
-          "black hair", "long straight hair", "curtain bangs", "red lips", "sleeveless sweater", "black ribbed tank top", "high-waist jeans", "light blue jeans", "sandals", "thin gold chain necklace"
+          "black hair", "long straight hair", "curtain bangs",
+          "winged eyeliner", "red lips",
+          "sleeveless sweater", "black ribbed tank top", "high-waist jeans", "light blue jeans", "sandals", "thin gold chain necklace"
         ]
       },
       {
@@ -1055,7 +1073,9 @@
         name: "夏：清楚リゾート（白キャミワンピース×麦わら帽子）",
         desc: "肩出しの純白サマーワンピース＋麦わら帽子＋華奢サンダル。夏の海や避暑地に最適。",
         tags: [
-          "black hair", "long hair", "straw hat", "see-through bangs", "natural makeup", "light blush", "white sundress", "camisole dress", "bare shoulders", "sandals"
+          "black hair", "long hair", "straw hat", "see-through bangs",
+          "natural makeup", "light blush",
+          "white sundress", "camisole dress", "bare shoulders", "sandals"
         ]
       },
 
@@ -1067,7 +1087,9 @@
         name: "秋：ツイードセットアップ（ノーカラーJK×ミニ×ベレー帽）",
         desc: "アイボリーツイードジャケット＋白リボンタイブラウス＋ツイードミニ＋白フリル靴下×黒厚底ローファー。",
         tags: [
-          "dark brown hair", "half-up twin tails", "beret", "see-through bangs", "glossy pink lips", "tweed jacket", "bow tie blouse", "tweed miniskirt", "frilled ankle socks", "platform loafers"
+          "dark brown hair", "half-up twin tails", "beret", "see-through bangs",
+          "aegyo sal", "glossy pink lips",
+          "tweed jacket", "bow tie blouse", "tweed miniskirt", "frilled ankle socks", "platform loafers"
         ]
       },
       {
@@ -1077,7 +1099,9 @@
         name: "秋：きれいめカジュアル（ショートトレンチ×タートル×スラックス）",
         desc: "ベージュショートトレンチ＋黒ハイゲージタートル＋タックワイドスラックス＋スクエアショートブーツ。",
         tags: [
-          "brown hair", "layered medium hair", "side-swept bangs", "high blush", "glossy pink lips", "beige trench coat", "turtleneck sweater", "black sweater", "wide-leg slacks", "ankle boots"
+          "brown hair", "layered medium hair", "side-swept bangs",
+          "high blush", "glossy pink lips",
+          "beige trench coat", "turtleneck sweater", "black sweater", "wide-leg slacks", "ankle boots"
         ]
       },
       {
@@ -1087,7 +1111,9 @@
         name: "秋：韓国ストリート（黒レザーブルゾン×ラインスウェット）",
         desc: "黒フェイクレザーブルゾン＋白ロンT＋グレーサイドラインスウェットワイドパンツ＋厚底スニーカー＆ビーニー。",
         tags: [
-          "black hair", "long layered hair", "beanie", "matte lips", "natural makeup", "black leather jacket", "long sleeve t-shirt", "side-stripe sweatpants", "gray pants", "chunky sneakers"
+          "black hair", "long layered hair", "beanie",
+          "matte lips", "natural makeup",
+          "black leather jacket", "long sleeve t-shirt", "side-stripe sweatpants", "gray pants", "chunky sneakers"
         ]
       },
       {
@@ -1097,7 +1123,9 @@
         name: "秋：ギークシック／オフィスサイレン（細眼鏡×総レースタイツ）",
         desc: "細フレーム眼鏡＋ピタッとポロニット＋チェックペンシルスカート＋総レース黒タイツ×パンプス。",
         tags: [
-          "black hair", "claw clip updo", "sleek hair", "glasses", "red lips", "collared shirt", "tight sweater", "pencil skirt", "plaid skirt", "lace tights", "high heels"
+          "black hair", "claw clip updo", "sleek hair",
+          "glasses", "red lips",
+          "collared shirt", "tight sweater", "pencil skirt", "plaid skirt", "lace tights", "high heels"
         ]
       },
       {
@@ -1107,7 +1135,9 @@
         name: "秋：古着アメカジ（オーバーサイズチェックシャツ×デニムミニ）",
         desc: "赤系チェックの古着ネルシャツ羽織り＋白T＋インディゴデニムミニ＋白リブ靴下×スニーカー。",
         tags: [
-          "brown hair", "bob cut", "hairclip", "see-through bangs", "matte lips", "natural makeup", "plaid flannel shirt", "open shirt", "white t-shirt", "denim miniskirt", "white ribbed crew socks", "sneakers"
+          "brown hair", "bob cut", "hairclip", "see-through bangs",
+          "matte lips", "natural makeup",
+          "plaid flannel shirt", "open shirt", "white t-shirt", "denim miniskirt", "white ribbed crew socks", "sneakers"
         ]
       },
 
@@ -1119,7 +1149,9 @@
         name: "冬：スナ系デート（ファー襟コート×フェイクタイツ×ロングブーツ）",
         desc: "【ブーツ鉄則遵守】白ファー襟ロングコート＋オフショルニット＋チェックミニ＋素肌風フェイクタイツ単体×ロングブーツ。",
         tags: [
-          "brown hair", "long layered hair", "loose waves", "see-through bangs", "glossy pink lips", "fur-trimmed coat", "long winter coat", "off-shoulder sweater", "plaid miniskirt", "sheer black tights", "translucent black pantyhose", "knee-high boots"
+          "brown hair", "long layered hair", "loose waves", "see-through bangs",
+          "aegyo sal", "glossy pink lips",
+          "fur-trimmed coat", "long winter coat", "off-shoulder sweater", "plaid miniskirt", "sheer black tights", "translucent black pantyhose", "knee-high boots"
         ]
       },
       {
@@ -1129,7 +1161,9 @@
         name: "冬：淡色女子（シャギーニット×ショートブーツ×80D茶タイツ）",
         desc: "【ブーツ鉄則遵守】毛足長めシャギーニット＋淡色ミニ＋コゲチャ80Dマットタイツ単体×ショートブーツ＋チェックマフラー。",
         tags: [
-          "brown hair", "layered medium hair", "curtain bangs", "high blush", "glossy pink lips", "fuzzy sweater", "fluffy knit", "beige miniskirt", "dark brown tights", "ankle boots", "plaid scarf"
+          "brown hair", "layered medium hair", "curtain bangs",
+          "high blush", "glossy pink lips",
+          "fuzzy sweater", "fluffy knit", "beige miniskirt", "dark brown tights", "ankle boots", "plaid scarf"
         ]
       },
       {
@@ -1139,7 +1173,9 @@
         name: "冬：韓国カジュアル（ショートダウン×ワイドデニム×ムートン）",
         desc: "黒ショート丈ダウン（ペディン風）＋ボーダーハイネック＋ワイドデニム＋厚底ムートンブーツ＆イヤーマフ。",
         tags: [
-          "black hair", "blunt bob", "earmuffs", "see-through bangs", "matte lips", "natural makeup", "cropped puffer jacket", "black down jacket", "striped turtleneck", "baggy jeans", "fur-lined boots", "white scarf"
+          "black hair", "blunt bob", "earmuffs", "see-through bangs",
+          "matte lips", "natural makeup",
+          "cropped puffer jacket", "black down jacket", "striped turtleneck", "baggy jeans", "fur-lined boots", "white scarf"
         ]
       },
       {
@@ -1149,7 +1185,9 @@
         name: "冬：甘クラシックガーリー（白ケープコート×白タイツ×メリージェーン）",
         desc: "白ケープコート＋リボンモヘアニット＋ツイードミニ＋白タイツ×厚底メリージェーン＋白ファーマフラー。",
         tags: [
-          "dark brown hair", "long wavy hair", "large hair ribbon", "blunt bangs", "glossy pink lips", "white cape coat", "fuzzy sweater", "tweed miniskirt", "white tights", "mary janes", "fur scarf"
+          "dark brown hair", "long wavy hair", "large hair ribbon", "blunt bangs",
+          "aegyo sal", "glossy pink lips",
+          "white cape coat", "fuzzy sweater", "tweed miniskirt", "white tights", "mary janes", "fur scarf"
         ]
       },
       {
@@ -1159,7 +1197,9 @@
         name: "冬：ボディライン強調（タートルニットワンピ×ロングブーツ）",
         desc: "【ブーツ鉄則遵守】体のラインが出るリブ編みタートルニットミニワンピ＋30D透け黒タイツ×ロングブーツ。",
         tags: [
-          "dark brown hair", "long layered hair", "loose waves", "curtain bangs", "high blush", "glossy pink lips", "ribbed sweater dress", "turtleneck dress", "tight minidress", "beige dress", "sheer black tights", "knee-high boots"
+          "dark brown hair", "long layered hair", "loose waves", "curtain bangs",
+          "high blush", "glossy pink lips",
+          "ribbed sweater dress", "turtleneck dress", "tight minidress", "beige dress", "sheer black tights", "knee-high boots"
         ]
       },
 
@@ -1171,7 +1211,9 @@
         name: "部屋着：もこもこパステルパジャマ（ジェラピケ風）",
         desc: "淡いパステルカラーのふわもこルームウェア＋ゆるお団子ヘア＋素足。リラックスしたお泊まりシーンに。",
         tags: [
-          "brown hair", "messy bun", "see-through bangs", "light blush", "natural makeup", "fluffy pajamas", "pastel pink pajamas", "cozy loungewear", "barefoot"
+          "brown hair", "messy bun", "see-through bangs",
+          "light blush", "natural makeup",
+          "fluffy pajamas", "pastel pink pajamas", "cozy loungewear", "barefoot"
         ]
       },
       {
@@ -1181,7 +1223,9 @@
         name: "部屋着：彼シャツ（オーバーサイズ白ワイシャツ1枚）",
         desc: "ダボッとした白ワイシャツ1枚だけ羽織った無防備な朝・お泊まりスタイル。裾から生脚。",
         tags: [
-          "black hair", "messy hair", "bedhead", "light blush", "parted lips", "oversized white shirt", "boyfriend shirt", "unbuttoned shirt", "bare legs", "barefoot"
+          "black hair", "messy hair", "bedhead",
+          "light blush", "parted lips",
+          "oversized white shirt", "boyfriend shirt", "unbuttoned shirt", "bare legs", "barefoot"
         ]
       },
       {
@@ -1191,7 +1235,9 @@
         name: "部屋着：キャミソール＆ラインショーパン（無防備ラフ）",
         desc: "華奢なキャミソール＋短いドルフィンパンツの夏のリラックス部屋着。無防備な日常感。",
         tags: [
-          "dark brown hair", "low ponytail", "hairclip", "natural makeup", "light blush", "white camisole", "dolphin shorts", "relaxed homewear", "bare legs", "barefoot"
+          "dark brown hair", "low ponytail", "hairclip",
+          "natural makeup", "light blush",
+          "white camisole", "dolphin shorts", "relaxed homewear", "bare legs", "barefoot"
         ]
       },
 
@@ -1203,7 +1249,9 @@
         name: "水着：パステルフリルビキニ（ビーチ・プール）",
         desc: "可愛らしいフリル付きビキニ＋ポニーテール。ビーチやリゾートプールにぴったりの王道水着。",
         tags: [
-          "brown hair", "high ponytail", "scrunchie", "see-through bangs", "light blush", "glossy pink lips", "frilled bikini", "pastel pink bikini", "swimsuit", "barefoot"
+          "brown hair", "high ponytail", "scrunchie", "see-through bangs",
+          "light blush", "glossy pink lips",
+          "frilled bikini", "pastel pink bikini", "swimsuit", "barefoot"
         ]
       },
       {
@@ -1213,7 +1261,9 @@
         name: "水着：光沢ハイレグ競泳水着（屋内プール）",
         desc: "ボディラインがくっきり出る紺の光沢ハイレグ競泳水着＋濡れ髪。",
         tags: [
-          "black hair", "wet hair", "ponytail", "light blush", "competition swimsuit", "navy swimsuit", "highleg swimsuit", "shiny spandex", "barefoot"
+          "black hair", "wet hair", "ponytail",
+          "light blush",
+          "competition swimsuit", "navy swimsuit", "highleg swimsuit", "shiny spandex", "barefoot"
         ]
       },
       {
@@ -1223,7 +1273,9 @@
         name: "スポーツ：ピラティス・アスレジャー（ブラトップ×レギンス）",
         desc: "くすみカラーのスポーツブラトップ＋密着黒レギンス＋白厚手リブソックス×白スニーカー。",
         tags: [
-          "black hair", "high ponytail", "sleek hair", "natural makeup", "dewy skin", "sports bra", "cropped zip-up hoodie", "black leggings", "white ribbed crew socks", "white sneakers"
+          "black hair", "high ponytail", "sleek hair",
+          "natural makeup", "dewy skin",
+          "sports bra", "cropped zip-up hoodie", "black leggings", "white ribbed crew socks", "white sneakers"
         ]
       },
 
@@ -1235,7 +1287,9 @@
         name: "コスプレ：ミニスカ・フレンチメイド（王道フルセット）",
         desc: "黒パフ袖ミニメイドドレス＋白フリルエプロン＋メイドカチューシャ＋白ニーハイ＆ガーター。",
         tags: [
-          "black hair", "twin tails", "see-through bangs", "light blush", "glossy pink lips", "french maid", "short maid dress", "maid headdress", "white frill apron", "white thighhighs", "garter straps", "mary janes"
+          "black hair", "twin tails", "see-through bangs",
+          "light blush", "glossy pink lips",
+          "french maid", "short maid dress", "maid headdress", "white frill apron", "white thighhighs", "garter straps", "mary janes"
         ]
       },
       {
@@ -1245,7 +1299,9 @@
         name: "コスプレ：王道バニーガール（黒レオタード×網タイツ）",
         desc: "光沢ブラックのハイレグバニーレオタード＋うさ耳＋タキシード襟＆蝶ネクタイ＋カフス＋網タイツ。",
         tags: [
-          "black hair", "long wavy hair", "curtain bangs", "red lips", "light blush", "bunny girl", "black leotard", "highleg leotard", "fake rabbit ears", "tuxedo collar", "bowtie", "wrist cuffs", "fishnet pantyhose", "high heels"
+          "black hair", "long wavy hair", "curtain bangs",
+          "red lips", "light blush",
+          "bunny girl", "black leotard", "highleg leotard", "fake rabbit ears", "tuxedo collar", "bowtie", "wrist cuffs", "fishnet pantyhose", "high heels"
         ]
       },
       {
@@ -1255,7 +1311,9 @@
         name: "コスプレ：ミニスカナース（ピンク白衣×聴診器）",
         desc: "可愛らしいミニ丈ピンクナース服＋ナースキャップ＋聴診器＋白ニーハイ。",
         tags: [
-          "brown hair", "medium hair", "hair up", "see-through bangs", "light blush", "glossy pink lips", "nurse", "pink nurse dress", "short dress", "nurse cap", "stethoscope", "white thighhighs"
+          "brown hair", "medium hair", "hair up", "see-through bangs",
+          "light blush", "glossy pink lips",
+          "nurse", "pink nurse dress", "short dress", "nurse cap", "stethoscope", "white thighhighs"
         ]
       },
       {
@@ -1265,7 +1323,9 @@
         name: "コスプレ：王道ロングチャイナドレス（深スリット×お団子）",
         desc: "金刺繍入りの赤・黒チャイナドレス＋深いサイドスリット＋シニヨンお団子カバー＋黒ストッキング。",
         tags: [
-          "black hair", "double bun", "hair bun covers", "blunt bangs", "red lips", "china dress", "cheongsam", "high side slit", "silk embroidery", "sheer black pantyhose", "high heels"
+          "black hair", "double bun", "hair bun covers", "blunt bangs",
+          "winged eyeliner", "red lips",
+          "china dress", "cheongsam", "high side slit", "silk embroidery", "sheer black pantyhose", "high heels"
         ]
       },
       {
@@ -1275,7 +1335,9 @@
         name: "コスプレ：正統派・巫女装束（白衣×緋袴×黒髪ロング）",
         desc: "清純な白衣＋鮮やかな緋袴（赤ハカマ）＋黒髪ロングひとつ結び＋白足袋＆草履。",
         tags: [
-          "black hair", "long straight hair", "low ponytail", "white hair ribbon", "blunt bangs", "natural makeup", "light blush", "miko", "shrine maiden", "white kosode", "red hakama", "tabi", "zouri"
+          "black hair", "long straight hair", "low ponytail", "white hair ribbon", "blunt bangs",
+          "natural makeup", "light blush",
+          "miko", "shrine maiden", "white kosode", "red hakama", "tabi", "zouri"
         ]
       },
 
@@ -1287,7 +1349,9 @@
         name: "エロ衣装：スケスケ白ベビードール（レース×ガーター）",
         desc: "薄く透ける白レースのベビードール＋白ガーター＆ニーハイ。清楚さと色気を両立した王道。",
         tags: [
-          "brown hair", "long wavy hair", "see-through bangs", "blush", "parted lips", "glossy pink lips", "sheer white babydoll", "see-through lingerie", "lace trim", "visible nipples", "white thong", "garter straps", "white thighhighs"
+          "brown hair", "long wavy hair", "see-through bangs",
+          "blush", "parted lips", "glossy pink lips",
+          "sheer white babydoll", "see-through lingerie", "lace trim", "visible nipples", "white thong", "garter straps", "white thighhighs"
         ]
       },
       {
@@ -1297,7 +1361,9 @@
         name: "エロ衣装：極小マイクロビキニ（紐×高露出）",
         desc: "布面積ギリギリの紐マイクロビキニ＋ポニーテール＋火照った肌。圧倒的な露出感。",
         tags: [
-          "dark brown hair", "high ponytail", "see-through bangs", "blush", "seductive smirking", "glossy pink lips", "micro bikini", "string bikini", "minimal coverage", "side-tie bikini", "bare legs"
+          "dark brown hair", "high ponytail", "see-through bangs",
+          "blush", "seductive smirking", "glossy pink lips",
+          "micro bikini", "string bikini", "minimal coverage", "side-tie bikini", "bare legs"
         ]
       },
       {
@@ -1307,7 +1373,9 @@
         name: "エロ衣装：裸リボン（赤いプレゼントリボン巻き）",
         desc: "素肌に赤いサテンリボンだけを巻いて胸元で大きく結んだ王道プレゼントスタイル。",
         tags: [
-          "black hair", "medium hair", "half updo", "see-through bangs", "full-face blush", "shy", "upturned eyes", "naked ribbon", "red ribbon wrapped around body", "ribbon bow on chest", "bare skin", "bare legs"
+          "black hair", "medium hair", "half updo", "see-through bangs",
+          "full-face blush", "shy", "upturned eyes",
+          "naked ribbon", "red ribbon wrapped around body", "ribbon bow on chest", "bare skin", "bare legs"
         ]
       },
       {
@@ -1317,7 +1385,9 @@
         name: "エロ衣装：裸マフラー＆ニーソ（冬の無防備エロ）",
         desc: "チェックの大判マフラーと黒ニーハイソックスだけ身に着けた、冬ならではの背徳感。",
         tags: [
-          "brown hair", "shoulder-length hair", "see-through bangs", "blush", "shy smile", "naked scarf", "plaid scarf", "black thighhighs", "nude", "bare skin"
+          "brown hair", "shoulder-length hair", "see-through bangs",
+          "blush", "shy smile",
+          "naked scarf", "plaid scarf", "black thighhighs", "nude", "bare skin"
         ]
       },
       {
@@ -1327,7 +1397,9 @@
         name: "エロ衣装：全身網タイツ（ボディストッキング×ハイヒール）",
         desc: "全身を透ける黒の網目で包むボディストッキング＋ハイヒール。体のラインと網目のコントラスト。",
         tags: [
-          "black hair", "long layered hair", "curtain bangs", "red lips", "bedroom eyes", "blush", "fishnet bodysuit", "bodystocking", "sheer mesh", "visible nipples", "high heels"
+          "black hair", "long layered hair", "curtain bangs",
+          "red lips", "bedroom eyes", "blush",
+          "fishnet bodysuit", "bodystocking", "sheer mesh", "visible nipples", "high heels"
         ]
       },
       {
@@ -1337,7 +1409,9 @@
         name: "エロ衣装：黒エナメル・ボンデージ（ハーネス×首輪×ニーハイブーツ）",
         desc: "光沢ブラックのボディスーツ＋レザーハーネス＋チョーカー＋サイハイブーツのSっ気スタイル。",
         tags: [
-          "black hair", "high ponytail", "tsurime", "smug", "red lips", "black latex bodysuit", "leather harness", "collar", "thighhigh boots", "black latex gloves"
+          "black hair", "high ponytail", "tsurime",
+          "smug", "red lips",
+          "black latex bodysuit", "leather harness", "collar", "thighhigh boots", "black latex gloves"
         ]
       },
       {
@@ -1347,7 +1421,9 @@
         name: "エロ衣装：オープンカップ＆穴あきショーツ（黒レース）",
         desc: "乳首が露出するオープンカップブラ＋クロッチレスショーツ＋ガーター＆黒ニーハイの過激ランジェリー。",
         tags: [
-          "dark brown hair", "long wavy hair", "see-through bangs", "heavy blush", "parted lips", "watery eyes", "cupless bra", "shelf bra", "exposed nipples", "crotchless panties", "garter belt", "black thighhighs"
+          "dark brown hair", "long wavy hair", "see-through bangs",
+          "heavy blush", "parted lips", "watery eyes",
+          "cupless bra", "shelf bra", "exposed nipples", "crotchless panties", "garter belt", "black thighhighs"
         ]
       },
       {
@@ -1357,7 +1433,9 @@
         name: "エロ衣装：胸開きエロチャイナ（ハートくり抜き×深スリット）",
         desc: "胸元がハート型に開いたチャイナドレス＋ノーパン深スリット＋黒ストッキング＆お団子カバー。",
         tags: [
-          "black hair", "double bun", "hair bun covers", "blunt bangs", "red lips", "seductive smirking", "blush", "china dress", "heart-shaped chest cutout", "cleavage", "high side slit", "no panties", "sheer black pantyhose", "high heels"
+          "black hair", "double bun", "hair bun covers", "blunt bangs",
+          "red lips", "seductive smirking", "blush",
+          "china dress", "heart-shaped chest cutout", "cleavage", "high side slit", "no panties", "sheer black pantyhose", "high heels"
         ]
       },
 
@@ -1369,7 +1447,9 @@
         name: "地雷系（黒×ピンクフリル＋姫カットツイン×超厚底）",
         desc: "姫カットツインテール＋地雷赤み垂れ目メイク＋フリルブラウス×サス付き黒ミニ＋黒レースニーハイ×超厚底ローファー。",
         tags: [
-          "black hair", "twin tails", "hime cut", "hair ribbon", "matte lips", "jirai kei", "frilled blouse", "black suspender skirt", "ribbon tie", "black lace thighhighs", "platform loafers"
+          "black hair", "twin tails", "hime cut", "hair ribbon",
+          "red eyeshadow", "drooping eyes", "aegyo sal", "matte lips",
+          "jirai kei", "frilled blouse", "black suspender skirt", "ribbon tie", "black lace thighhighs", "platform loafers"
         ]
       },
       {
@@ -1379,7 +1459,9 @@
         name: "天使界隈・水色界隈（ビッグジャージ×レッグカバー）",
         desc: "白×水色のオーバーサイズジャージ＋白プリーツミニ＋極太レッグカバー×厚底スニーカー＋ヘッドホン。",
         tags: [
-          "silver hair", "bob cut", "x hair ornament", "see-through bangs", "glossy pink lips", "light blue and white oversized tracksuit jacket", "cyber fashion", "white miniskirt", "pleated skirt", "leg warmers", "chunky sneakers", "headphones"
+          "silver hair", "bob cut", "x hair ornament", "see-through bangs",
+          "aegyo sal", "glossy pink lips",
+          "light blue and white oversized tracksuit jacket", "cyber fashion", "white miniskirt", "pleated skirt", "leg warmers", "chunky sneakers", "headphones"
         ]
       },
       {
@@ -1389,7 +1471,9 @@
         name: "和洋折衷・大正ロマン（アンティーク羽織×レース×袴ブーツ）",
         desc: "アンティーク羽織＋白レースハイネック＋プリーツロング＋黒80Dタイツ×編み上げブーツ＆ベレー帽。",
         tags: [
-          "black hair", "inward-curled bob", "beret", "blunt bangs", "red lips", "haori", "japanese clothes", "white lace turtleneck", "pleated long skirt", "opaque black tights", "platform lace-up boots"
+          "black hair", "inward-curled bob", "beret", "blunt bangs",
+          "red lips", "winged eyeliner",
+          "haori", "japanese clothes", "white lace turtleneck", "pleated long skirt", "opaque black tights", "platform lace-up boots"
         ]
       },
 
@@ -1401,7 +1485,9 @@
         name: "JK夏服（半袖白セーラー×プリーツミニ×白アンクル）",
         desc: "半袖夏セーラー服＋紺スカーフ＋プリーツミニスカート＋白アンクルソックス×黒ローファー。",
         tags: [
-          "black hair", "high ponytail", "scrunchie", "see-through bangs", "natural makeup", "light blush", "summer serafuku", "short sleeves", "white sailor collar", "pleated miniskirt", "white ankle socks", "black leather loafers"
+          "black hair", "high ponytail", "scrunchie", "see-through bangs",
+          "natural makeup", "light blush",
+          "summer serafuku", "short sleeves", "white sailor collar", "pleated miniskirt", "white ankle socks", "black leather loafers"
         ]
       },
       {
@@ -1411,7 +1497,9 @@
         name: "JK春秋（ベージュカーデ×ゆる赤ネクタイ×紺ハイソ）",
         desc: "ベージュカーディガン＋ボタン開け白シャツ＋ゆる赤ネクタイ＋グレーチェックミニ＋紺ハイソ×ローファー。",
         tags: [
-          "brown hair", "shoulder-length hair", "hime cut", "x hair ornament", "subtle blush", "glossy pink lips", "school uniform", "beige cardigan", "white shirt", "unbuttoned shirt", "red necktie", "plaid miniskirt", "dark gray skirt", "dark navy knee socks", "black leather loafers"
+          "brown hair", "shoulder-length hair", "hime cut", "x hair ornament",
+          "subtle blush", "glossy pink lips",
+          "school uniform", "beige cardigan", "white shirt", "unbuttoned shirt", "red necktie", "plaid miniskirt", "dark gray skirt", "dark navy knee socks", "black leather loafers"
         ]
       },
       {
@@ -1421,7 +1509,9 @@
         name: "JK冬服（紺ブレザー×赤リボン×チェックミニ×80D黒タイツ）",
         desc: "長袖白シャツ＋紺ブレザー＋赤スクールリボン＋チェックミニスカート＋80D黒タイツ×黒ローファー＋マフラー。",
         tags: [
-          "black hair", "medium hair", "half updo", "see-through bangs", "natural makeup", "light blush", "school uniform", "navy blazer", "white shirt", "button up", "red school ribbon", "plaid miniskirt", "opaque black tights", "black leather loafers", "scarf"
+          "black hair", "medium hair", "half updo", "see-through bangs",
+          "natural makeup", "light blush",
+          "school uniform", "navy blazer", "white shirt", "button up", "red school ribbon", "plaid miniskirt", "opaque black tights", "black leather loafers", "scarf"
         ]
       }
     ];

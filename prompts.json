@@ -2947,6 +2947,52 @@
           "value": "hand under shirt, touching breasts through clothes, "
         }
       ]
+    },
+    "授乳・母乳・マタニティプレイ": {
+      "母乳・噴乳・搾乳プレイ": [
+        {
+          "name": "母乳分泌（授乳期・ラクテーション）",
+          "value": "lactation, producing breast milk, milk leaking, ",
+          "desc": "母乳が出ている状態のフェティッシュな表現。"
+        },
+        {
+          "name": "おっぱいから母乳が噴き出す（噴乳）",
+          "value": "squirt breast milk, spraying milk, lactating breasts, ",
+          "desc": "乳首から母乳が勢いよく飛び出している瞬間。"
+        },
+        {
+          "name": "母乳で濡れたブラ・服のシミ",
+          "value": "milk stain on bra, wet shirt from milk, lactation stain, ",
+          "desc": "母乳が染み出して下着や服に大きなシミができている状態。"
+        },
+        {
+          "name": "自分で母乳を搾る（搾乳アクション）",
+          "value": "expressing breast milk, squeezing own breasts, lactation, ",
+          "desc": "手で自分の胸を絞って母乳を出している仕草。"
+        },
+        {
+          "name": "母乳を口に直接含ませる（授乳プレイ）",
+          "value": "breastfeeding, nursing, feeding milk, motherly, ",
+          "desc": "母乳を相手に飲ませている聖母・授乳シチュエーション。"
+        },
+        {
+          "name": "哺乳瓶・ミルク哺乳プレイ",
+          "value": "nursing bottle, feeding with bottle, regression play, ",
+          "desc": "哺乳瓶を使ってミルクを飲む（飲ませる）幼児退行・ごっこ遊び。"
+        }
+      ],
+      "妊婦・ママ（マタニティ）要素": [
+        {
+          "name": "大きなお腹・妊娠（マタニティ）",
+          "value": "pregnant, pregnant belly, large pregnant belly, maternity, ",
+          "desc": "お腹が大きく膨らんだ妊娠中の神秘的・母性的な姿。"
+        },
+        {
+          "name": "妊婦の大きなお腹と母乳の組み合わせ",
+          "value": "pregnant lactation, pregnant woman, large belly, lactating, ",
+          "desc": "妊娠と授乳の要素をあわせ持ったグラビア的シチュエーション。"
+        }
+      ]
     }
   },
   "6. 体の造形": {
@@ -6749,36 +6795,85 @@
       ]
     },
     "着衣・下着の乱れ状態": {
-      "はだけ・ずり落ち・食い込み状態": [
+      "生地・服の状態（濡れ・破れ・はだけ）": [
         {
-          "name": "シャツのボタンが外れている",
-          "value": "unbuttoned shirt, open shirt, messy clothes, ",
-          "desc": "ボタンが外され、前がはだけたままの状態。"
+          "name": "濡れて肌にぴったり張り付く服",
+          "value": "wet clothes, clinging clothes, translucent fabric, ",
+          "desc": "雨や水で濡れて体のラインや下着がくっきり浮き出る状態。"
         },
         {
-          "name": "ブラのストラップが落ちている",
-          "value": "bra strap off shoulder, detached strap, ",
-          "desc": "肩紐が腕まで滑り落ちた、しどけない状態。"
+          "name": "部分的に破れた服（裂け目・スリット）",
+          "value": "torn clothes, ripped fabric, clothes damage, ",
+          "desc": "戦いの中や引っかかって服が破れ、肌が覗いている状態。"
         },
         {
-          "name": "パンティが横にずれている",
-          "value": "panties aside, "
+          "name": "片方の肩がすっぽり落ちた服",
+          "value": "off-shoulder clothes, dropped shoulder, asymmetrical top, ",
+          "desc": "片側の肩と鎖骨が無防備に露出している状態。"
         },
         {
-          "name": "パンティが膝まで下がっている",
-          "value": "panties around knees, "
+          "name": "前後が逆・乱れた着こなし",
+          "value": "messy clothes, backward clothes, disheveled outfit, ",
+          "desc": "あわてて着たような、どこかアンバランスで乱れた姿。"
         },
         {
-          "name": "パンティが片足に掛かっている",
-          "value": "panties around one leg, "
+          "name": "ボタンが全部外れて前が全開のシャツ",
+          "value": "fully unbuttoned shirt, open shirt, exposed chest, ",
+          "desc": "フロントのボタンがすべて外され、インナーや素肌が丸見え。"
         },
         {
-          "name": "パンティが足首にある",
-          "value": "panties around ankles, "
+          "name": "襟元が大きく広がっただらしない着こなし",
+          "value": "wide neckline, sagging collar, slouchy clothes, ",
+          "desc": "首元が大きく開き、デコルテから胸元が無防備に覗く状態。"
         },
         {
-          "name": "お尻に食い込んでいる",
-          "value": "ass wedgie, "
+          "name": "丈が短すぎてお腹・下着が見える状態",
+          "value": "too short clothes, riding up clothes, midriff and panties visible, ",
+          "desc": "サイズが合わず丈が上がりすぎてしまっている状態。"
+        }
+      ],
+      "下着・インナーの露出状態": [
+        {
+          "name": "ブラが完全に露出している状態",
+          "value": "exposed bra, visible underwear, unbuttoned with bra showing, ",
+          "desc": "上着が開いて下着が隠さず露出している状態。"
+        },
+        {
+          "name": "パンティのゴムが大きく上に見えている",
+          "value": "exposed panties waistband, high-waist panty peek, sagging pants, ",
+          "desc": "ボトムスが下がって下着のゴムベルトが大きく露出。"
+        },
+        {
+          "name": "下着の紐がちぎれそう・ほどけかけ",
+          "value": "loose straps, untying ribbon lingerie, about to slip off, ",
+          "desc": "セクシーな紐やリボンがほどけかかっているスリリングな状態。"
+        },
+        {
+          "name": "ずり下がったボトムス（半脱ぎ）",
+          "value": "pants around hips, partially dropped trousers, sagging bottoms, ",
+          "desc": "ズボンやスカートが腰や太ももまで落ちている状態。"
+        }
+      ]
+    },
+    "授乳服・マタニティ・エプロン": {
+      "授乳服・ママファッション": [
+        {
+          "name": "【セット】授乳口付きカシュクールワンピ",
+          "value": "maternity dress, wrap dress, crossover top, nursing dress, bare legs, ",
+          "desc": "胸元がクロスしてすぐに授乳できるカシュクールワンピ。"
+        },
+        {
+          "name": "【セット】授乳トップス＆ゆったりマタニティパンツ",
+          "value": "nursing top, loose pants, comfortable homewear, maternity wear, ",
+          "desc": "リラックスした授乳期・ママ向けカジュアル。"
+        },
+        {
+          "name": "【単品】授乳口付きトップス",
+          "value": "nursing shirt, crossover neckline top, "
+        },
+        {
+          "name": "【単品】マタニティロングワンピース",
+          "value": "maternity long dress, loose fitting dress, "
         }
       ]
     }
