@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prompt Generator</title>
+  <title>Prompt Generator v4（春夏秋冬プリセット対応）</title>
   <style>
     :root {
       --bg-color: #f8fafc;
@@ -13,6 +13,9 @@
       --border-color: #e2e8f0;
       --primary: #0284c7;
       --primary-hover: #0369a1;
+      --accent-purple: #7c3aed;
+      --accent-purple-bg: #f3e8ff;
+      --accent-purple-border: #c084fc;
       --success: #10b981;
       --highlight-bg: #e0f2fe;
       --highlight-border: #38bdf8;
@@ -49,7 +52,7 @@
       justify-content: space-between;
       align-items: center;
       gap: 1rem;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.25rem;
       padding-bottom: 1rem;
       border-bottom: 2px solid var(--border-color);
     }
@@ -58,6 +61,18 @@
       font-size: 1.5rem;
       font-weight: 700;
       color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .version-badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      background: var(--highlight-bg);
+      color: var(--primary);
+      padding: 0.15rem 0.55rem;
+      border-radius: 9999px;
     }
 
     .json-loader {
@@ -74,25 +89,34 @@
       width: 240px;
     }
 
-    /* 絵柄スタイル選択エリア */
-    .style-section {
+    /* カードセクション共通 */
+    .panel-section {
       background: var(--card-bg);
       border: 1px solid var(--border-color);
       border-radius: 8px;
       padding: 1.25rem;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.25rem;
       box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+    }
+
+    .section-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
     }
 
     .section-title {
       font-size: 1.05rem;
       font-weight: 700;
-      margin-bottom: 0.75rem;
       display: flex;
       align-items: center;
       gap: 0.4rem;
     }
 
+    /* 絵柄スタイル選択 */
     .style-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -100,7 +124,6 @@
     }
 
     .style-card {
-      position: relative;
       border: 2px solid var(--border-color);
       border-radius: 8px;
       padding: 0.85rem 1rem;
@@ -141,6 +164,251 @@
       line-height: 1.4;
     }
 
+    /* コーディネート・プリセット選択 */
+    .preset-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .preset-tab {
+      background: var(--pill-bg);
+      color: var(--text-sub);
+      padding: 0.3rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.15s;
+    }
+
+    .preset-tab:hover {
+      background: #e2e8f0;
+      color: var(--text-main);
+    }
+
+    .preset-tab.active {
+      background: var(--accent-purple);
+      color: #ffffff;
+    }
+
+    .preset-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.7rem;
+      max-height: 360px;
+      overflow-y: auto;
+      padding-right: 0.25rem;
+    }
+
+    .preset-card {
+      border: 2px solid var(--border-color);
+      border-radius: 8px;
+      padding: 0.75rem 0.9rem;
+      cursor: pointer;
+      background: #fafafa;
+      transition: all 0.15s ease-in-out;
+      user-select: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .preset-card:hover {
+      background: #f5f3ff;
+      border-color: #d8b4fe;
+    }
+
+    .preset-card.active {
+      background: var(--accent-purple-bg);
+      border-color: var(--accent-purple);
+      box-shadow: 0 2px 8px rgba(124, 58, 237, 0.15);
+    }
+
+    .preset-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.4rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .preset-card-title {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--text-main);
+    }
+
+    .preset-card.active .preset-card-title {
+      color: var(--accent-purple);
+    }
+
+    .preset-badge {
+      font-size: 0.68rem;
+      font-weight: 700;
+      background: #e2e8f0;
+      color: #475569;
+      padding: 0.1rem 0.45rem;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    .preset-card.active .preset-badge {
+      background: var(--accent-purple);
+      color: #ffffff;
+    }
+
+    .preset-card-desc {
+      font-size: 0.76rem;
+      color: var(--text-sub);
+      line-height: 1.38;
+      margin-bottom: 0.35rem;
+    }
+
+    .preset-card-tags {
+      font-size: 0.7rem;
+      color: #6b21a8;
+      background: rgba(255, 255, 255, 0.75);
+      padding: 0.25rem 0.45rem;
+      border-radius: 4px;
+      border: 1px solid #e9d5ff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* 検索＆ツールバー（スティッキー） */
+    .toolbar-sticky {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(248, 250, 252, 0.96);
+      backdrop-filter: blur(6px);
+      padding: 0.75rem 0;
+      margin-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .search-input-wrap {
+      position: relative;
+      flex: 1;
+      min-width: 240px;
+    }
+
+    .search-input-wrap input {
+      width: 100%;
+      padding: 0.55rem 2.2rem 0.55rem 0.85rem;
+      border: 2px solid var(--border-color);
+      border-radius: 8px;
+      font-size: 0.92rem;
+      background: #ffffff;
+      transition: border-color 0.2s;
+    }
+
+    .search-input-wrap input:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .search-clear-btn {
+      position: absolute;
+      right: 0.5rem;
+      top: 50%;
+      transform: translateY(-50%);
+      background: transparent;
+      border: none;
+      color: var(--text-sub);
+      font-size: 1rem;
+      cursor: pointer;
+      padding: 0.2rem 0.4rem;
+      display: none;
+    }
+    .search-clear-btn.visible {
+      display: block;
+    }
+
+    .search-meta {
+      font-size: 0.8rem;
+      color: var(--text-sub);
+      margin-top: 0.35rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* 選択中タグ一覧（チップエリア） */
+    .selected-tray {
+      background: var(--card-bg);
+      border: 1px solid var(--highlight-border);
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+      margin-top: 0.6rem;
+      display: none;
+    }
+
+    .selected-tray.has-items {
+      display: block;
+    }
+
+    .selected-tray-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.45rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .selected-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      max-height: 120px;
+      overflow-y: auto;
+    }
+
+    .selected-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: var(--highlight-bg);
+      color: #0369a1;
+      padding: 0.2rem 0.55rem;
+      border-radius: 9999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+
+    .selected-chip:hover {
+      background: #bae6fd;
+    }
+
+    .selected-chip.preset-chip {
+      background: var(--accent-purple-bg);
+      color: #6b21a8;
+      border: 1px solid var(--accent-purple-border);
+    }
+
+    .selected-chip.preset-chip:hover {
+      background: #e9d5ff;
+    }
+
+    .selected-chip .chip-x {
+      font-weight: 700;
+    }
+
     /* アコーディオン・階層構造 */
     .accordion-group {
       display: flex;
@@ -155,6 +423,12 @@
       border-radius: 8px;
       overflow: hidden;
       transition: border-color 0.2s, background-color 0.2s, box-shadow 0.2s;
+    }
+
+    details.search-hidden,
+    .low-category-block.search-hidden,
+    .pill.search-hidden {
+      display: none !important;
     }
 
     summary {
@@ -250,6 +524,16 @@
       box-shadow: 0 2px 4px rgba(2, 132, 199, 0.25);
     }
 
+    .no-results {
+      text-align: center;
+      padding: 2rem;
+      color: var(--text-sub);
+      background: var(--card-bg);
+      border: 1px dashed var(--border-color);
+      border-radius: 8px;
+      display: none;
+    }
+
     /* 出力エリア */
     .output-section {
       background: var(--card-bg);
@@ -273,9 +557,9 @@
     }
 
     button {
-      padding: 0.5rem 1rem;
+      padding: 0.5rem 0.9rem;
       border-radius: 6px;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 600;
       cursor: pointer;
       border: none;
@@ -296,11 +580,14 @@
       background-color: #f1f5f9;
       color: var(--text-main);
       border: 1px solid var(--border-color);
-      flex: 1;
-      min-width: 120px;
     }
     .btn-secondary:hover {
       background-color: #e2e8f0;
+    }
+
+    .btn-small {
+      padding: 0.4rem 0.75rem;
+      font-size: 0.8rem;
     }
 
     .textarea-group {
@@ -341,7 +628,7 @@
 
     textarea {
       width: 100%;
-      height: 130px;
+      height: 135px;
       padding: 0.75rem;
       border: 1px solid var(--border-color);
       border-radius: 6px;
@@ -371,39 +658,86 @@
   <div class="container">
     <!-- ヘッダー -->
     <header class="app-header">
-      <div class="app-title">🎨 Prompt Generator</div>
+      <div class="app-title">
+        <span>🎨 Prompt Generator</span>
+        <span class="version-badge">v4 春夏秋冬コーデ対応</span>
+      </div>
       <div class="json-loader">
         <input type="text" id="json-url" value="prompts.json" placeholder="JSONのパスまたはRaw URL">
-        <button class="btn-secondary" onclick="fetchAndRenderJSON()">再読込</button>
+        <button class="btn-secondary btn-small" onclick="fetchAndRenderJSON()">再読込</button>
       </div>
     </header>
 
     <div id="status-msg"></div>
 
     <!-- 1. 絵柄スタイル選択エリア（パターン3除外） -->
-    <section class="style-section">
-      <div class="section-title">🖌️ ステップ1：絵柄スタイルを選択（ハイブリッド配置）</div>
+    <section class="panel-section">
+      <div class="section-header-row">
+        <div class="section-title">🖌️ ステップ1：絵柄スタイルを選択（ハイブリッド配置）</div>
+      </div>
       <div id="style-grid" class="style-grid">
         <!-- JSで動的生成 -->
       </div>
     </section>
 
-    <!-- 2. 項目選択エリア（生成の流れに沿った順序） -->
+    <!-- 2. コーディネート・プリセット一発着せ替えエリア（新設） -->
+    <section class="panel-section">
+      <div class="section-header-row">
+        <div class="section-title">👗 ステップ2：コーディネート・プリセット（一発着せ替え・任意）</div>
+        <button id="btn-clear-preset" class="btn-secondary btn-small" style="display: none;" onclick="clearCoordPreset()">✕ プリセット解除</button>
+      </div>
+      <div id="preset-tabs" class="preset-tabs">
+        <!-- JSで動的生成 -->
+      </div>
+      <div id="preset-grid" class="preset-grid">
+        <!-- JSで動的生成 -->
+      </div>
+    </section>
+
+    <!-- 3. 検索バー＆選択中タグトレイ（スクロール追従） -->
+    <div class="toolbar-sticky">
+      <div class="search-row">
+        <div class="search-input-wrap">
+          <input type="text" id="search-input" placeholder="🔍 キーワード検索（例：夕日、カチューシャ、フェイクタイツ、正常位...）">
+          <button id="search-clear" class="search-clear-btn" title="検索をクリア" onclick="clearSearch()">✕</button>
+        </div>
+        <button class="btn-secondary btn-small" onclick="toggleAllAccordions(true)">📂 すべて開く</button>
+        <button class="btn-secondary btn-small" onclick="toggleAllAccordions(false)">📁 すべて閉じる</button>
+        <button class="btn-primary btn-small" style="flex: 0 0 auto; min-width: auto;" onclick="generatePrompts(); scrollToOutput();">🚀 生成へ</button>
+      </div>
+
+      <div class="search-meta">
+        <span id="search-status">全項目を表示中</span>
+        <span id="total-selected-label">選択中: 0件</span>
+      </div>
+
+      <!-- 選択中チップ一覧（プリセット＋手動選択を統合表示・個別解除可能） -->
+      <div id="selected-tray" class="selected-tray">
+        <div class="selected-tray-header">
+          <span>✅ 選択中のタグ（紫＝コーデプリセット / 青＝個別選択・クリックで解除）</span>
+          <button class="btn-secondary" style="padding: 0.15rem 0.5rem; font-size: 0.72rem;" onclick="resetAll()">すべて解除</button>
+        </div>
+        <div id="selected-chips" class="selected-chips"></div>
+      </div>
+    </div>
+
+    <!-- 4. 個別項目選択エリア -->
     <section>
-      <div class="section-title">🔍 ステップ2：シチュエーションを選択（上から推奨生成順）</div>
+      <div class="section-title" style="margin-bottom: 0.65rem;">🔍 ステップ3：ポーズ・体位・背景・パーツを個別追加</div>
+      <div id="no-results" class="no-results">該当するタグが見つかりませんでした。別のキーワードをお試しください。</div>
       <div id="accordion-root" class="accordion-group">
         <!-- JSで動的生成 -->
       </div>
     </section>
 
-    <!-- 3. 生成結果エリア -->
-    <section class="output-section">
-      <div class="output-header">📄 ステップ3：生成結果</div>
+    <!-- 5. 生成結果エリア -->
+    <section id="output-section" class="output-section">
+      <div class="output-header">📄 ステップ4：生成結果</div>
       
       <div class="actions">
         <button class="btn-primary" onclick="generatePrompts()">🚀 プロンプトを作成する</button>
-        <button class="btn-secondary" onclick="resetAll()">♻️ 選択をリセット</button>
-        <button class="btn-secondary" onclick="clearOutput()">🗑️ 表示をクリア</button>
+        <button class="btn-secondary" style="flex: 1;" onclick="resetAll()">♻️ 選択をすべてリセット</button>
+        <button class="btn-secondary" style="flex: 1;" onclick="clearOutput()">🗑️ 表示をクリア</button>
       </div>
 
       <!-- 標準（タグ系モデル / DomoAI等）出力 -->
@@ -429,8 +763,12 @@
   <script>
     let jsonData = {};
     let currentStyleId = "semi_realistic";
+    let currentPresetTab = "all";
+    let activePresetId = null;
+    let activePresetTags = []; // [{ label, value }]
+    let totalPillCount = 0;
 
-    // 絵柄プリセット定義（パターン3＝レトロアニメ除外、ハイブリッド配置対応）
+    // 1. 絵柄プリセット定義（パターン3＝レトロアニメ除外、ハイブリッド配置対応）
     const STYLE_PRESETS = [
       {
         id: "semi_realistic",
@@ -466,6 +804,295 @@
       }
     ];
 
+    // 2. コーディネート・プリセット定義（春夏秋冬×系統別・JD/JKファッションDB準拠）
+    const COORD_TABS = [
+      { id: "all", name: "すべて (22)" },
+      { id: "spring", name: "🌸 春コーデ" },
+      { id: "summer", name: "🌻 夏コーデ" },
+      { id: "autumn", name: "🍁 秋コーデ" },
+      { id: "winter", name: "❄️ 冬コーデ" },
+      { id: "subcul", name: "🖤 地雷・サブカル" },
+      { id: "uniform", name: "🏫 JK制服（季節別）" }
+    ];
+
+    const COORD_PRESETS = [
+      // ===== 🌸 春コーデ（4種） =====
+      {
+        id: "spring_french_girly",
+        category: "spring",
+        badge: "🌸 春・フレガリ",
+        name: "春：フレンチガーリー（ビッグ襟×黒カーデ×メリージェーン）",
+        desc: "白ビッグカラーブラウス＋黒クロップドカーデ＋黒台形ミニ＋白フリル靴下×メリージェーン。ベロアリボン＆うさぎ舌リップ。",
+        tags: [
+          "brown hair", "medium hair", "half updo", "ribbon hair tie", "see-through bangs",
+          "aegyo sal", "glossy pink lips",
+          "big collar blouse", "white blouse", "black cardigan", "black miniskirt", "frilled ankle socks", "mary janes", "quilted bag"
+        ]
+      },
+      {
+        id: "spring_korean_street",
+        category: "spring",
+        badge: "🌸 春・韓スト",
+        name: "春：韓国ストリート（短丈ジップパーカー×ワイドカーゴ）",
+        desc: "黒クロップドジップパーカー（へそチラ）＋白リブタンク＋ライトグレードロストカーゴ＋厚底ダッドスニーカー。",
+        tags: [
+          "black hair", "spiky bun", "messy bun with stray ends", "see-through bangs",
+          "clustered eyelashes", "glossy pink lips",
+          "cropped zip-up hoodie", "black hoodie", "white tank top", "midriff", "wide cargo pants", "gray pants", "chunky sneakers", "baseball cap"
+        ]
+      },
+      {
+        id: "spring_ballet_wish",
+        category: "spring",
+        badge: "🌸 春・バレエコア",
+        name: "春：バレエコア＆ウィッシュコア（オフショル×バルーンミニ）",
+        desc: "ベビーピンクのオフショルリボンニット＋シアーボレロ＋白バルーンミニ＋白リブレッグウォーマー×バレエ靴。",
+        tags: [
+          "black hair", "twin braids", "hair ribbon", "see-through bangs",
+          "glitter eyeshadow", "peach blush", "glossy pink lips",
+          "off-shoulder sweater", "pink sweater", "ribbon details", "balloon skirt", "white miniskirt", "leg warmers", "ballet flats"
+        ]
+      },
+      {
+        id: "spring_tanshoku_mori",
+        category: "spring",
+        badge: "🌸 春・淡色森ガール",
+        name: "春：淡色女子＆令和森ガール（レースブラウス×かぎ針ベスト）",
+        desc: "アイボリーレースブラウス＋ベージュかぎ針編みベスト＋モカティアードロングスカート＋白スニーカー。",
+        tags: [
+          "brown hair", "loose braid", "curtain bangs",
+          "freckles", "peach blush", "matte lips",
+          "white lace blouse", "crochet vest", "beige vest", "tiered skirt", "long skirt", "white ribbed crew socks", "white sneakers"
+        ]
+      },
+
+      // ===== 🌻 夏コーデ（4種） =====
+      {
+        id: "summer_suna_kei",
+        category: "summer",
+        badge: "🌻 夏・スナ系",
+        name: "夏：スナ系大人甘め（パフ袖ブラウス×マーメイド）",
+        desc: "白パフスリーブスクエアネックブラウス＋ハイウエストマーメイドスカート＋華奢ストラップサンダル。くびれミディ×涙袋。",
+        tags: [
+          "brown hair", "layered medium hair", "flipped ends", "see-through bangs", "face-framing side tendrils",
+          "aegyo sal", "clustered eyelashes", "glossy pink lips",
+          "puff sleeves", "white blouse", "square neckline", "mermaid skirt", "long skirt", "sandals"
+        ]
+      },
+      {
+        id: "summer_blokecore",
+        category: "summer",
+        badge: "🌻 夏・ブロークコア",
+        name: "夏：ブロークコア（サッカーゲームシャツ×プリーツミニ）",
+        desc: "オーバーサイズメッシュゲームシャツ＋グレープリーツミニ＋ラインクルーソックス×スニーカーの甘辛MIX。",
+        tags: [
+          "dark brown hair", "high ponytail", "scrunchie", "see-through bangs",
+          "natural makeup", "glossy pink lips",
+          "soccer jersey", "sports jersey", "oversized shirt", "pleated skirt", "gray miniskirt", "striped crew socks", "sneakers"
+        ]
+      },
+      {
+        id: "summer_y2k_gyaru",
+        category: "summer",
+        badge: "🌻 夏・Y2Kギャル",
+        name: "夏：Y2K＆令和ギャル（ちびT×デニムショーパン×厚底サンダル）",
+        desc: "ハイトーン巻き髪＋ピチめリンガーちびT（へそ出し）＋デニムショートパンツ＋黒厚底スポーツサンダル。",
+        tags: [
+          "blonde hair", "long layered hair", "loose waves", "face-framing side tendrils",
+          "clustered eyelashes", "glossy pink lips",
+          "cropped ringer t-shirt", "tight crop top", "midriff", "denim shorts", "platform sports sandals", "sunglasses on head"
+        ]
+      },
+      {
+        id: "summer_korean_onni",
+        category: "summer",
+        badge: "🌻 夏・韓国オンニ",
+        name: "夏：きれいめ韓国お姉さん（ノースリリブ×ハイウエストデニム）",
+        desc: "黒ノースリーブリブニット＋淡色ハイウエストストレートデニム＋華奢サンダル＋ツヤ出しストレートヘア。",
+        tags: [
+          "black hair", "long straight hair", "curtain bangs",
+          "winged eyeliner", "red lips",
+          "sleeveless sweater", "black ribbed tank top", "high-waist jeans", "light blue jeans", "sandals", "thin gold chain necklace"
+        ]
+      },
+
+      // ===== 🍁 秋コーデ（4種） =====
+      {
+        id: "autumn_tweed_girly",
+        category: "autumn",
+        badge: "🍁 秋・フレガリ量産",
+        name: "秋：ツイードセットアップ（ノーカラーJK×ミニ×ベレー帽）",
+        desc: "アイボリーツイードジャケット＋白リボンタイブラウス＋ツイードミニ＋白フリル靴下×黒厚底ローファー。",
+        tags: [
+          "dark brown hair", "half-up twin tails", "beret", "see-through bangs",
+          "aegyo sal", "clustered eyelashes", "glossy pink lips",
+          "tweed jacket", "bow tie blouse", "tweed miniskirt", "frilled ankle socks", "platform loafers"
+        ]
+      },
+      {
+        id: "autumn_kireime_trench",
+        category: "autumn",
+        badge: "🍁 秋・きれいめ王道",
+        name: "秋：きれいめカジュアル（ショートトレンチ×タートル×スラックス）",
+        desc: "ベージュショートトレンチ＋黒ハイゲージタートル＋タックワイドスラックス＋スクエアショートブーツ（タイツ単体）。",
+        tags: [
+          "brown hair", "layered medium hair", "side-swept bangs",
+          "high blush", "glossy pink lips",
+          "beige trench coat", "turtleneck sweater", "black sweater", "wide-leg slacks", "ankle boots"
+        ]
+      },
+      {
+        id: "autumn_leather_street",
+        category: "autumn",
+        badge: "🍁 秋・韓スト辛口",
+        name: "秋：韓国ストリート（黒レザーブルゾン×ラインスウェット）",
+        desc: "黒フェイクレザーブルゾン＋白グラフィックロンT＋グレーサイドラインスウェットワイドパンツ＋厚底スニーカー＆ビーニー。",
+        tags: [
+          "black hair", "long layered hair", "beanie",
+          "matte lips", "natural makeup",
+          "black leather jacket", "long sleeve t-shirt", "side-stripe sweatpants", "gray pants", "chunky sneakers"
+        ]
+      },
+      {
+        id: "autumn_office_siren",
+        category: "autumn",
+        badge: "🍁 秋・サイレン系",
+        name: "秋：ギークシック／オフィスサイレン（細眼鏡×総レースタイツ）",
+        desc: "細フレーム眼鏡＋ピタッとポロニット＋チェックペンシルスカート＋総レース黒タイツ×パンプス。",
+        tags: [
+          "black hair", "claw clip updo", "sleek hair",
+          "glasses", "red lips",
+          "collared shirt", "tight sweater", "pencil skirt", "plaid skirt", "lace tights", "high heels"
+        ]
+      },
+
+      // ===== ❄️ 冬コーデ（4種） =====
+      {
+        id: "winter_suna_boots",
+        category: "winter",
+        badge: "❄️ 冬・真冬鉄則",
+        name: "冬：スナ系デート（ファー襟コート×フェイクタイツ×ロングブーツ）",
+        desc: "【ブーツ鉄則遵守】白ファー襟ロングコート＋オフショルニット＋チェックミニ＋素肌風フェイクタイツ（30D透け黒）単体×ロングブーツ。",
+        tags: [
+          "brown hair", "long layered hair", "loose waves", "see-through bangs",
+          "aegyo sal", "glossy pink lips",
+          "fur-trimmed coat", "long winter coat", "off-shoulder sweater", "plaid miniskirt", "sheer black tights", "translucent black pantyhose", "knee-high boots"
+        ]
+      },
+      {
+        id: "winter_shaggy_boots",
+        category: "winter",
+        badge: "❄️ 冬・淡色デート",
+        name: "冬：淡色女子（シャギーニット×ショートブーツ×80D茶タイツ）",
+        desc: "【ブーツ鉄則遵守】毛足長めシャギーニット＋淡色ミニ＋コゲチャ80Dマットタイツ単体×ショートブーツ＋大判チェックマフラー。",
+        tags: [
+          "brown hair", "layered medium hair", "curtain bangs",
+          "high blush", "glossy pink lips",
+          "fuzzy sweater", "fluffy knit", "beige miniskirt", "dark brown tights", "ankle boots", "plaid scarf"
+        ]
+      },
+      {
+        id: "winter_korean_down",
+        category: "winter",
+        badge: "❄️ 冬・韓スト防寒",
+        name: "冬：韓国カジュアル（ショートダウン×ワイドデニム×ムートン）",
+        desc: "黒ショート丈ダウン（ペディン風）＋ボーダーハイネック＋ワイドデニム＋厚底ムートンブーツ（厚手リブソックス）＆イヤーマフ。",
+        tags: [
+          "black hair", "blunt bob", "earmuffs", "see-through bangs",
+          "matte lips", "natural makeup",
+          "cropped puffer jacket", "black down jacket", "striped turtleneck", "baggy jeans", "fur-lined boots", "white scarf"
+        ]
+      },
+      {
+        id: "winter_cape_girly",
+        category: "winter",
+        badge: "❄️ 冬・甘クラシック",
+        name: "冬：甘クラシックガーリー（白ケープコート×白タイツ×メリージェーン）",
+        desc: "白ケープコート＋リボンモヘアニット＋ツイードミニ＋白タイツ×厚底メリージェーン＋白ファーマフラー。",
+        tags: [
+          "dark brown hair", "long wavy hair", "large hair ribbon", "blunt bangs",
+          "aegyo sal", "glossy pink lips",
+          "white cape coat", "fuzzy sweater", "tweed miniskirt", "white tights", "mary janes", "fur scarf"
+        ]
+      },
+
+      // ===== 🖤 地雷・サブカル（3種） =====
+      {
+        id: "subcul_jirai",
+        category: "subcul",
+        badge: "🖤 地雷系・王道",
+        name: "地雷系（黒×ピンクフリル＋姫カットツイン×超厚底）",
+        desc: "姫カットツインテール＋地雷赤み垂れ目メイク＋フリルブラウス×サス付き黒ミニ＋黒レースニーハイ×超厚底ローファー。",
+        tags: [
+          "black hair", "twin tails", "hime cut", "hair ribbon",
+          "red eyeshadow", "drooping eyes", "aegyo sal", "matte lips",
+          "jirai kei", "frilled blouse", "black suspender skirt", "ribbon tie", "black lace thighhighs", "platform loafers"
+        ]
+      },
+      {
+        id: "subcul_tenshi",
+        category: "subcul",
+        badge: "🩵 天使界隈",
+        name: "天使界隈・水色界隈（ビッグジャージ×レッグカバー）",
+        desc: "白×水色のオーバーサイズジャージ＋白プリーツミニ＋極太レッグカバー×厚底スニーカー＋ヘッドホン。",
+        tags: [
+          "silver hair", "bob cut", "x hair ornament", "see-through bangs",
+          "aegyo sal", "glossy pink lips",
+          "light blue and white oversized tracksuit jacket", "cyber fashion", "white miniskirt", "pleated skirt", "leg warmers", "chunky sneakers", "headphones"
+        ]
+      },
+      {
+        id: "subcul_taisho_roman",
+        category: "subcul",
+        badge: "👘 和洋折衷",
+        name: "和洋折衷・大正ロマン（アンティーク羽織×レース×袴ブーツ）",
+        desc: "アンティーク羽織＋白レースハイネック＋プリーツロング＋黒80Dタイツ×編み上げブーツ＆ベレー帽。",
+        tags: [
+          "black hair", "inward-curled bob", "beret", "blunt bangs",
+          "red lips", "winged eyeliner",
+          "haori", "japanese clothes", "white lace turtleneck", "pleated long skirt", "opaque black tights", "platform lace-up boots"
+        ]
+      },
+
+      // ===== 🏫 JK制服（季節別3種） =====
+      {
+        id: "uniform_summer",
+        category: "uniform",
+        badge: "🏫 夏制服",
+        name: "JK夏服（半袖白セーラー×プリーツミニ×白アンクル）",
+        desc: "半袖夏セーラー服＋紺スカーフ＋プリーツミニスカート＋白アンクルソックス×黒ローファー。",
+        tags: [
+          "black hair", "high ponytail", "scrunchie", "see-through bangs",
+          "natural makeup", "light blush",
+          "summer serafuku", "short sleeves", "white sailor collar", "pleated miniskirt", "white ankle socks", "black leather loafers"
+        ]
+      },
+      {
+        id: "uniform_spring_autumn",
+        category: "uniform",
+        badge: "🏫 春秋制服",
+        name: "JK春秋（ベージュカーデ×ゆる赤ネクタイ×紺ハイソ）",
+        desc: "ベージュカーディガン＋ボタン開け白シャツ＋ゆる赤ネクタイ＋グレーチェックミニ＋紺ハイソ×ローファー。",
+        tags: [
+          "brown hair", "shoulder-length hair", "hime cut", "x hair ornament",
+          "subtle blush", "glossy pink lips",
+          "school uniform", "beige cardigan", "white shirt", "unbuttoned shirt", "red necktie", "plaid miniskirt", "dark gray skirt", "dark navy knee socks", "black leather loafers"
+        ]
+      },
+      {
+        id: "uniform_winter",
+        category: "uniform",
+        badge: "🏫 冬制服",
+        name: "JK冬服（紺ブレザー×赤リボン×チェックミニ×80D黒タイツ）",
+        desc: "長袖白シャツ＋紺ブレザー＋赤スクールリボン＋チェックミニスカート＋80D黒タイツ×黒ローファー＋マフラー。",
+        tags: [
+          "black hair", "medium hair", "half updo", "see-through bangs",
+          "natural makeup", "light blush",
+          "school uniform", "navy blazer", "white shirt", "button up", "red school ribbon", "plaid miniskirt", "opaque black tights", "black leather loafers", "scarf"
+        ]
+      }
+    ];
+
     // 1. スタイル選択UIの描画
     function renderStyleSelector() {
       const grid = document.getElementById('style-grid');
@@ -484,7 +1111,6 @@
         card.addEventListener('click', () => {
           currentStyleId = style.id;
           renderStyleSelector();
-          // 既に出力されている場合は即座に再生成して反映
           if (document.getElementById('output-domo').value) {
             generatePrompts();
           }
@@ -493,7 +1119,80 @@
       });
     }
 
-    // 2. JSON読み込みと初期化
+    // 2. コーディネート・プリセットUIの描画
+    function renderCoordPresets() {
+      const tabsEl = document.getElementById('preset-tabs');
+      const gridEl = document.getElementById('preset-grid');
+      const clearBtn = document.getElementById('btn-clear-preset');
+
+      clearBtn.style.display = activePresetId ? 'inline-block' : 'none';
+
+      tabsEl.innerHTML = '';
+      COORD_TABS.forEach(tab => {
+        const btn = document.createElement('span');
+        btn.className = `preset-tab ${tab.id === currentPresetTab ? 'active' : ''}`;
+        btn.textContent = tab.name;
+        btn.addEventListener('click', () => {
+          currentPresetTab = tab.id;
+          renderCoordPresets();
+        });
+        tabsEl.appendChild(btn);
+      });
+
+      gridEl.innerHTML = '';
+      const filtered = currentPresetTab === 'all'
+        ? COORD_PRESETS
+        : COORD_PRESETS.filter(p => p.category === currentPresetTab);
+
+      filtered.forEach(preset => {
+        const isSelected = preset.id === activePresetId;
+        const card = document.createElement('div');
+        card.className = `preset-card ${isSelected ? 'active' : ''}`;
+        card.innerHTML = `
+          <div>
+            <div class="preset-card-top">
+              <div class="preset-card-title">${isSelected ? '✓ ' : ''}${preset.name}</div>
+              <span class="preset-badge">${preset.badge}</span>
+            </div>
+            <div class="preset-card-desc">${preset.desc}</div>
+          </div>
+          <div class="preset-card-tags" title="${preset.tags.join(', ')}">${preset.tags.join(', ')}</div>
+        `;
+        card.addEventListener('click', () => {
+          if (activePresetId === preset.id) {
+            clearCoordPreset();
+          } else {
+            applyCoordPreset(preset);
+          }
+        });
+        gridEl.appendChild(card);
+      });
+    }
+
+    function applyCoordPreset(preset) {
+      activePresetId = preset.id;
+      activePresetTags = preset.tags.map(t => ({
+        presetName: preset.name,
+        value: t
+      }));
+      renderCoordPresets();
+      updateSelectedTray();
+      if (document.getElementById('output-domo').value) {
+        generatePrompts();
+      }
+    }
+
+    function clearCoordPreset() {
+      activePresetId = null;
+      activePresetTags = [];
+      renderCoordPresets();
+      updateSelectedTray();
+      if (document.getElementById('output-domo').value) {
+        generatePrompts();
+      }
+    }
+
+    // 3. JSON読み込みと初期化
     async function fetchAndRenderJSON() {
       const urlInput = document.getElementById('json-url').value.trim();
       const statusMsg = document.getElementById('status-msg');
@@ -510,6 +1209,7 @@
         }
         jsonData = await response.json();
         renderUI(jsonData);
+        clearSearch();
       } catch (err) {
         statusMsg.textContent = `JSONの読み込みに失敗しました: ${err.message}`;
         statusMsg.className = 'error';
@@ -517,14 +1217,16 @@
       }
     }
 
-    // 3. アコーディオンUIの動的構築
+    // 4. アコーディオンUIの動的構築
     function renderUI(data) {
       const root = document.getElementById('accordion-root');
       root.innerHTML = '';
+      totalPillCount = 0;
 
       for (const [topCat, midData] of Object.entries(data)) {
         const topDetails = document.createElement('details');
         topDetails.className = 'top-category';
+        topDetails.dataset.topName = topCat;
 
         const topSummary = document.createElement('summary');
         topSummary.innerHTML = `<span>📂 ${topCat}</span>`;
@@ -533,6 +1235,7 @@
         for (const [midCat, lowData] of Object.entries(midData)) {
           const midDetails = document.createElement('details');
           midDetails.className = 'mid-category';
+          midDetails.dataset.midName = midCat;
 
           const midSummary = document.createElement('summary');
           midSummary.innerHTML = `<span>🔹 ${midCat}</span>`;
@@ -543,6 +1246,7 @@
 
             const block = document.createElement('div');
             block.className = 'low-category-block';
+            block.dataset.lowName = lowCat;
 
             const title = document.createElement('div');
             title.className = 'low-category-title';
@@ -553,17 +1257,24 @@
             pillsWrap.className = 'pills-container';
 
             items.forEach(item => {
+              totalPillCount++;
               const pill = document.createElement('span');
               pill.className = 'pill';
               pill.textContent = item.name;
               pill.dataset.value = item.value;
+              pill.dataset.name = item.name;
+              pill.dataset.topCat = topCat;
+              pill.dataset.searchText = `${topCat} ${midCat} ${lowCat} ${item.name} ${item.value} ${item.desc || ''}`.toLowerCase();
               if (item.desc) {
-                pill.title = item.desc;
+                pill.title = `${item.desc} (${item.value.trim()})`;
+              } else {
+                pill.title = item.value.trim();
               }
 
               pill.addEventListener('click', () => {
                 pill.classList.toggle('selected');
                 updateCategoryHighlights();
+                updateSelectedTray();
               });
 
               pillsWrap.appendChild(pill);
@@ -578,9 +1289,133 @@
 
         root.appendChild(topDetails);
       }
+
+      document.getElementById('search-status').textContent = `全 ${totalPillCount} 項目を表示中`;
+      updateSelectedTray();
     }
 
-    // 4. 親・祖父階層のハイライトと件数バッジの更新
+    // 5. リアルタイム検索フィルタリング
+    function filterPills(query) {
+      const q = query.trim().toLowerCase();
+      const clearBtn = document.getElementById('search-clear');
+      const statusEl = document.getElementById('search-status');
+      const noResultsEl = document.getElementById('no-results');
+
+      clearBtn.classList.toggle('visible', q.length > 0);
+
+      if (!q) {
+        document.querySelectorAll('.search-hidden').forEach(el => el.classList.remove('search-hidden'));
+        noResultsEl.style.display = 'none';
+        statusEl.textContent = `全 ${totalPillCount} 項目を表示中`;
+        return;
+      }
+
+      const terms = q.split(/\s+/).filter(Boolean);
+      let matchCount = 0;
+
+      document.querySelectorAll('.top-category').forEach(topEl => {
+        let topHasMatch = false;
+
+        topEl.querySelectorAll('.mid-category').forEach(midEl => {
+          let midHasMatch = false;
+
+          midEl.querySelectorAll('.low-category-block').forEach(lowEl => {
+            let lowHasMatch = false;
+
+            lowEl.querySelectorAll('.pill').forEach(pill => {
+              const hay = pill.dataset.searchText || '';
+              const matched = terms.every(t => hay.includes(t));
+              pill.classList.toggle('search-hidden', !matched);
+              if (matched) {
+                lowHasMatch = true;
+                matchCount++;
+              }
+            });
+
+            lowEl.classList.toggle('search-hidden', !lowHasMatch);
+            if (lowHasMatch) midHasMatch = true;
+          });
+
+          midEl.classList.toggle('search-hidden', !midHasMatch);
+          if (midHasMatch) {
+            midEl.open = true;
+            topHasMatch = true;
+          }
+        });
+
+        topEl.classList.toggle('search-hidden', !topHasMatch);
+        if (topHasMatch) {
+          topEl.open = true;
+        }
+      });
+
+      noResultsEl.style.display = matchCount === 0 ? 'block' : 'none';
+      statusEl.textContent = `「${query.trim()}」の検索結果: ${matchCount} 件ヒット`;
+    }
+
+    function clearSearch() {
+      const input = document.getElementById('search-input');
+      input.value = '';
+      filterPills('');
+    }
+
+    function toggleAllAccordions(openState) {
+      document.querySelectorAll('details.top-category:not(.search-hidden), details.mid-category:not(.search-hidden)').forEach(d => {
+        d.open = openState;
+      });
+    }
+
+    // 6. 選択中チップ一覧の更新（プリセット＋手動ピルの統合表示）
+    function updateSelectedTray() {
+      const selectedPills = document.querySelectorAll('.pill.selected');
+      const tray = document.getElementById('selected-tray');
+      const chipsContainer = document.getElementById('selected-chips');
+      const countLabel = document.getElementById('total-selected-label');
+
+      const totalCount = activePresetTags.length + selectedPills.length;
+      countLabel.textContent = `選択中: ${totalCount}件${activePresetId ? '（プリセット適用中）' : ''}`;
+      chipsContainer.innerHTML = '';
+
+      if (totalCount === 0) {
+        tray.classList.remove('has-items');
+        return;
+      }
+
+      tray.classList.add('has-items');
+
+      // プリセット由来のタグチップ
+      activePresetTags.forEach((pt, idx) => {
+        const chip = document.createElement('span');
+        chip.className = 'selected-chip preset-chip';
+        chip.title = `プリセット「${pt.presetName}」のタグ（クリックで個別除外）`;
+        chip.innerHTML = `<span>👗 ${pt.value}</span><span class="chip-x">✕</span>`;
+        chip.addEventListener('click', () => {
+          activePresetTags.splice(idx, 1);
+          if (activePresetTags.length === 0) {
+            activePresetId = null;
+            renderCoordPresets();
+          }
+          updateSelectedTray();
+        });
+        chipsContainer.appendChild(chip);
+      });
+
+      // 手動選択ピルのチップ
+      selectedPills.forEach(pill => {
+        const chip = document.createElement('span');
+        chip.className = 'selected-chip';
+        chip.title = `クリックで解除 (${pill.dataset.value.trim()})`;
+        chip.innerHTML = `<span>${pill.dataset.name}</span><span class="chip-x">✕</span>`;
+        chip.addEventListener('click', () => {
+          pill.classList.remove('selected');
+          updateCategoryHighlights();
+          updateSelectedTray();
+        });
+        chipsContainer.appendChild(chip);
+      });
+    }
+
+    // 7. 親・祖父階層のハイライトと件数バッジの更新
     function updateCategoryHighlights() {
       document.querySelectorAll('.top-category').forEach(topEl => {
         const topSelectedCount = topEl.querySelectorAll('.pill.selected').length;
@@ -626,33 +1461,51 @@
       if (badge) badge.remove();
     }
 
-    // 5. プロンプト生成（ハイブリッド配置＋自動クリーニング＆重複除去）
-    function generatePrompts() {
-      const style = STYLE_PRESETS.find(s => s.id === currentStyleId) || STYLE_PRESETS[0];
-      const selectedPills = document.querySelectorAll('.pill.selected');
-
-      // 選択された値を結合（末尾スペースのみの色タグは直後のタグと結合される）
-      let rawMiddle = '';
-      selectedPills.forEach(p => {
+    // 8. プロンプト生成（ハイブリッド語順＋プリセット自動統合＋重複除去）
+    function buildMiddleFromPills(pillNodeList) {
+      let raw = '';
+      pillNodeList.forEach(p => {
         const val = p.dataset.value;
         if (!val) return;
-        // 色タグ（カンマを含まず末尾スペース）ならそのまま結合、それ以外はカンマを保証
         if (!val.includes(',') && val.endsWith(' ')) {
-          rawMiddle += val;
+          raw += val;
         } else {
           const trimmed = val.trim();
-          rawMiddle += trimmed.endsWith(',') ? `${trimmed} ` : `${trimmed}, `;
+          raw += trimmed.endsWith(',') ? `${trimmed} ` : `${trimmed}, `;
         }
       });
+      return raw;
+    }
 
-      // [先頭コア] + [中盤シチュエーション] + [末尾仕上げ] を結合してクリーニング
-      const fullRaw = [style.prefix, rawMiddle, style.suffix].filter(Boolean).join(', ');
+    function generatePrompts() {
+      const style = STYLE_PRESETS.find(s => s.id === currentStyleId) || STYLE_PRESETS[0];
+      const allSelectedPills = Array.from(document.querySelectorAll('.pill.selected'));
+
+      // 大分類 1〜6（人数・アングル・ポーズ・体位・性癖・体の造形）を前方に配置
+      const frontPills = allSelectedPills.filter(p => {
+        const top = p.dataset.topCat || '';
+        return /^[1-6]\./.test(top);
+      });
+      // 大分類 7〜12（頭部・衣類有無・服装・下着・装飾・環境演出）を後方に配置
+      const backPills = allSelectedPills.filter(p => {
+        const top = p.dataset.topCat || '';
+        return !/^[1-6]\./.test(top);
+      });
+
+      const frontStr = buildMiddleFromPills(frontPills);
+      const presetStr = activePresetTags.map(t => t.value).join(', ');
+      const backStr = buildMiddleFromPills(backPills);
+
+      // [先頭コア] + [1〜6:ポーズ・体位・体型] + [コーデプリセット] + [7〜12:追加服・背景・演出] + [末尾仕上げ]
+      const fullRaw = [style.prefix, frontStr, presetStr, backStr, style.suffix]
+        .filter(Boolean)
+        .join(', ');
+
       const tags = fullRaw
         .split(',')
         .map(t => t.trim())
         .filter(t => t.length > 0);
 
-      // 重複タグを順序を保ったまま除去（大文字小文字を区別せずチェック）
       const uniqueTags = [];
       const seenLower = new Set();
       for (const tag of tags) {
@@ -670,7 +1523,11 @@
       document.getElementById('output-gem').value = gemOutput;
     }
 
-    // 6. クリップボードへのコピー機能
+    function scrollToOutput() {
+      document.getElementById('output-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // 9. クリップボードへのコピー機能
     async function copyPrompt(textareaId, buttonId) {
       const textarea = document.getElementById(textareaId);
       const button = document.getElementById(buttonId);
@@ -696,10 +1553,14 @@
       }, 1500);
     }
 
-    // 7. リセットとクリア
+    // 10. リセットとクリア
     function resetAll() {
       document.querySelectorAll('.pill.selected').forEach(p => p.classList.remove('selected'));
+      activePresetId = null;
+      activePresetTags = [];
+      renderCoordPresets();
       updateCategoryHighlights();
+      updateSelectedTray();
       clearOutput();
     }
 
@@ -708,10 +1569,15 @@
       document.getElementById('output-gem').value = '';
     }
 
-    // 初期化
+    // 初期化＆イベント設定
     window.addEventListener('DOMContentLoaded', () => {
       renderStyleSelector();
+      renderCoordPresets();
       fetchAndRenderJSON();
+
+      document.getElementById('search-input').addEventListener('input', (e) => {
+        filterPills(e.target.value);
+      });
     });
   </script>
 </body>
