@@ -191,37 +191,37 @@
       ]
     },
     "女性の年齢・雰囲気": {
-      "若め・小柄・童顔系（下〜学生）": [
+      "小柄・可愛い系（ソフト・あどけない雰囲気）": [
         {
           "name": "小柄・華奢（ペティート）",
           "value": "petite, small stature, ",
           "desc": "背が低く華奢なシルエット。"
         },
         {
-          "name": "童顔（ベビーフェイス）",
-          "value": "baby face, youthful face, ",
-          "desc": "あどけない幼めの顔立ち。"
+          "name": "丸顔・可愛い系（キュート）",
+          "value": "round face, cute face, soft cheeks, ",
+          "desc": "丸みのある可愛らしい顔立ち。"
         },
         {
-          "name": "妹系・あどけない雰囲気",
-          "value": "youthful, cute young girl, ",
-          "desc": "若々しく可愛らしい印象。"
+          "name": "小動物系・あどけない雰囲気",
+          "value": "cute girl, innocent look, ",
+          "desc": "可憐で愛らしい印象。"
         },
         {
-          "name": "学生風（ティーン・JK感）",
-          "value": "teenage girl, schoolgirl, ",
-          "desc": "高校生くらいの標準的なバランス。"
+          "name": "学生風（制服が似合う雰囲気）",
+          "value": "1girl, student, ",
+          "desc": "制服や通学コーデが自然に似合うバランス。"
         }
       ],
       "標準・お姉さん・OL系（20代）": [
         {
-          "name": "若い女性（標準・girl）",
-          "value": "young woman, girl, ",
+          "name": "女性（標準・girl）",
+          "value": "1girl, woman, ",
           "desc": "最も汎用的な標準バランス。"
         },
         {
           "name": "大学生・お姉さん系",
-          "value": "older sister, college girl, ",
+          "value": "college student, older sister, ",
           "desc": "少し大人びた親しみやすい雰囲気。"
         },
         {
@@ -231,7 +231,7 @@
         },
         {
           "name": "キャリア・クール系（OL）",
-          "value": "mature young woman, elegant woman, ",
+          "value": "office lady, elegant woman, ",
           "desc": "知的で洗練された印象。"
         }
       ],
@@ -2153,35 +2153,539 @@
     }
   },
   "5. 性癖・プレイ": {
-    "おしっこ・おもらし": {
-      "おしっこ": [
+    "フェチ・透け・ライン（服装＆身体）": {
+      "ブラ透け・乳首浮き・上半身フェチ": [
         {
-          "name": "おしっこ",
+          "name": "白シャツ越しにブラ透け（王道）",
+          "value": "see-through shirt, visible bra, bra through clothes, ",
+          "desc": "薄手の白シャツやブラウスから下着がうっすら透ける表現。"
+        },
+        {
+          "name": "濡れ透けシャツ・ブラ透け",
+          "value": "wet shirt, wet clothes, see-through, visible bra, clinging clothes, ",
+          "desc": "雨や水で濡れて肌に張り付きブラが透けている状態。"
+        },
+        {
+          "name": "ブラのライン・ホックが服に浮く",
+          "value": "bra outline through clothes, tight top, ",
+          "desc": "タイトなニットやTシャツ越しにブラの凹凸ラインが浮き出る。"
+        },
+        {
+          "name": "ノーブラ・服越しに乳首浮き",
+          "value": "no bra, covered erect nipples, nipples through clothes, ",
+          "desc": "ブラなしで服の上から乳首の形がくっきり浮く表現。"
+        },
+        {
+          "name": "胸のボタンがパツパツ（隙間チラ）",
+          "value": "strained buttons, tight shirt, button gap, cleavage peek, ",
+          "desc": "胸の張りでシャツのボタンの間から隙間が覗くフェチ表現。"
+        },
+        {
+          "name": "ブラ紐チラ見え（襟元・肩）",
+          "value": "visible bra strap, bra strap peek, ",
+          "desc": "大きく開いた襟元やオフショルからブラの肩紐が覗く。"
+        },
+        {
+          "name": "インナー・キャミソール透け",
+          "value": "see-through top, visible camisole, ",
+          "desc": "シアー素材トップスからインナーが透けて見える上品なフェチ。"
+        },
+        {
+          "name": "脇の汗染み・シャツ張り付き",
+          "value": "armpit sweat, sweat stain on shirt, clinging clothes, ",
+          "desc": "夏場や運動後のリアルな汗染みと生地の密着感。"
+        },
+        {
+          "name": "胸の谷間に滴る汗",
+          "value": "sweat on breasts, cleavage sweat, wet skin, ",
+          "desc": "鎖骨から谷間へ汗が伝う艶やかな質感。"
+        }
+      ],
+      "パン線・透けパン・食い込み（下半身フェチ）": [
+        {
+          "name": "パン線（タイトスカート・パンツ越し）",
+          "value": "panty lines, visible panty line, tight skirt, ",
+          "desc": "お尻にフィットしたボトムスに下着のラインが浮き出るフェチ。"
+        },
+        {
+          "name": "透けパン（薄手スカート越し）",
+          "value": "see-through skirt, panties visible through clothes, ",
+          "desc": "逆光や薄手の白スカート越しにパンティの形や色が透ける。"
+        },
+        {
+          "name": "濡れ透けスカート・下着透け",
+          "value": "wet skirt, translucent fabric, panties visible through clothes, ",
+          "desc": "水や雨で濡れたスカートが貼り付きパンティが透ける状態。"
+        },
+        {
+          "name": "お尻へのパンティ食い込み（ウェッジ）",
+          "value": "wedgie, panties riding up, tight panties, ",
+          "desc": "お尻の割れ目に下着の布地が食い込んでいる状態。"
+        },
+        {
+          "name": "服越しのマンスジ（キャメルトゥ）",
+          "value": "cameltoe, tight pants, tight shorts, ",
+          "desc": "レギンスやタイトなショーパン越しに縦スジが浮き出る表現。"
+        },
+        {
+          "name": "パンスト・タイツ越しに透けるパンティ",
+          "value": "panties under pantyhose, sheer pantyhose, ",
+          "desc": "薄手ストッキングやフェイクタイツ越しに下着が透けるフェチ。"
+        },
+        {
+          "name": "ローライズからパンティ上端チラ見え",
+          "value": "low-rise pants, visible panties, panties peeking over waistband, ",
+          "desc": "しゃがんだ時や前かがみで腰元から下着の縁が見える構図。"
+        },
+        {
+          "name": "パンティの湿り気・染み",
+          "value": "wet panties, crotch stain, damp panties, ",
+          "desc": "下着のクロッチ部分がじんわり湿っている生々しい表現。"
+        },
+        {
+          "name": "スカートが脚のラインに張り付く",
+          "value": "skirt clinging to legs, wind, leg outline through skirt, ",
+          "desc": "向かい風や静電気で太もものシルエットがくっきり浮き出る。"
+        }
+      ],
+      "絶対領域・太もも・脚・足元フェチ": [
+        {
+          "name": "絶対領域（ミニスカ×ニーハイの隙間）",
+          "value": "zettai ryouiki, thighhighs, miniskirt, ",
+          "desc": "スカート裾とニーハイの間の生太ももを強調する王道フェチ。"
+        },
+        {
+          "name": "ニーハイの食い込み（ぷに肉感）",
+          "value": "skindentation, thighhighs indentation, thick thighs, ",
+          "desc": "靴下のゴムが太ももにわずかに食い込んで肉が乗る質感。"
+        },
+        {
+          "name": "タイツ・パンストの伝線・破れ",
+          "value": "torn pantyhose, ripped tights, run in pantyhose, ",
+          "desc": "ストッキングの一部が破れて生肌が覗いているフェチ表現。"
+        },
+        {
+          "name": "片方だけずり落ちたニーソ・靴下",
+          "value": "sagging socks, loose thighhighs, mismatched legwear, ",
+          "desc": "片脚だけずり下がった無防備・だらしなさの美学。"
+        },
+        {
+          "name": "太ももの内側の隙間・押し潰れ",
+          "value": "thigh gap, soft inner thighs, thighs pressed together, ",
+          "desc": "座った時や内股の太ももの柔らかさを強調。"
+        },
+        {
+          "name": "黒タイツ・パンスト越しの足裏",
+          "value": "pantyhose soles, black pantyhose feet, soles focus, ",
+          "desc": "靴を脱いだタイツ足裏の質感・透け感フェチ。"
+        },
+        {
+          "name": "ローファー脱ぎかけ（かかと浮き・ブラブラ）",
+          "value": "shoe dangling from foot, partially removed shoes, ",
+          "desc": "机の下などで靴をかかとから外して遊ばせる仕草。"
+        },
+        {
+          "name": "素足ローファー・裸足に上履き",
+          "value": "barefoot in shoes, no socks, ankles, ",
+          "desc": "靴下を履かずに直接靴を履いている無防備な足元。"
+        }
+      ],
+      "鎖骨・うなじ・脇・肌ディテールフェチ": [
+        {
+          "name": "華奢な鎖骨・デコルテライン",
+          "value": "collarbone, delicate clavicles, collarbone focus, ",
+          "desc": "首元から鎖骨にかけての繊細な骨格美。"
+        },
+        {
+          "name": "うなじ・おくれ毛の首筋",
+          "value": "nape, back of neck, hair up, stray hairs on neck, ",
+          "desc": "髪をまとめた時に露出するうなじと細いおくれ毛。"
+        },
+        {
+          "name": "脇・脇の下の柔らかな質感",
+          "value": "armpits, armpit crease, arms up, ",
+          "desc": "腕を上げた時に見える脇のラインと質感。"
+        },
+        {
+          "name": "くびれ・へそチラ（お腹の縦線）",
+          "value": "midriff, navel, slim waist, peeking belly, ",
+          "desc": "短丈トップスや伸びをした瞬間に覗くお腹。"
+        },
+        {
+          "name": "背中のくぼみ・肩甲骨ライン",
+          "value": "bare back, shoulder blades, spine indentation, ",
+          "desc": "背中が大きく開いた服や後ろ姿の骨格美。"
+        },
+        {
+          "name": "水着・下着の日焼け跡（コントラスト）",
+          "value": "tanlines, bikini tan lines, pale skin contrast, ",
+          "desc": "日焼け肌と隠れていた白い肌のくっきりした境界線。"
+        },
+        {
+          "name": "キスマーク・首筋や胸元の跡",
+          "value": "hickey, bite mark on neck, love bite, ",
+          "desc": "首元や鎖骨に残った生々しい痕跡。"
+        },
+        {
+          "name": "服のシワ・体への張り付き（密着感）",
+          "value": "clinging clothes, tight fabric folds, body outline, ",
+          "desc": "布地が体のカーブに沿ってぴったり貼り付く質感。"
+        }
+      ]
+    },
+    "オナニー・トイプレイ": {
+      "セルフオナニー（指・擦り付け）": [
+        {
+          "name": "オナニー（基本）",
+          "value": "masturbation, "
+        },
+        {
+          "name": "指入れ（セルフ手マン）",
+          "value": "self-fingering, female masturbation, "
+        },
+        {
+          "name": "クリトリス愛撫（セルフ）",
+          "value": "clitoris rub, clitoris stimulation, "
+        },
+        {
+          "name": "テーブル角オナ",
+          "value": "table corner humping, "
+        },
+        {
+          "name": "股こすりつけ（枕・物）",
+          "value": "crotch rub, humping, "
+        },
+        {
+          "name": "自撮りオナニー（録画）",
+          "value": "selfie masturbation, recording, holding smartphone, "
+        },
+        {
+          "name": "異物挿入",
+          "value": "object insertion, "
+        },
+        {
+          "name": "食べ物を挿入",
+          "value": "food insertion, "
+        }
+      ],
+      "トイプレイ（バイブ・電マ・ディルド）": [
+        {
+          "name": "バイブを押し当てる・挿入",
+          "value": "vibrator, vibrating toy, "
+        },
+        {
+          "name": "ローター・リモコンバイブ（翻弄）",
+          "value": "remote control toy, egg vibrator, teased, "
+        },
+        {
+          "name": "ディルド挿入（セルフ）",
+          "value": "inserting dildo, dildo, self-penetration, "
+        },
+        {
+          "name": "電マを押し付ける",
+          "value": "magic wand, intense vibration, "
+        },
+        {
+          "name": "アナルプラグ・アナルビーズ",
+          "value": "anal plug, anal beads, anal stimulation, "
+        },
+        {
+          "name": "二本使い・二穴トイ",
+          "value": "double penetration, two toys, "
+        },
+        {
+          "name": "トイを咥える・舐める",
+          "value": "holding dildo in mouth, toy play, "
+        },
+        {
+          "name": "愛液とトイの摩擦（濡れ光沢）",
+          "value": "wet toy, glistening pussy juice, "
+        },
+        {
+          "name": "他者の手でのトイ責め",
+          "value": "another's hand holding toy, vibrator in pussy, "
+        },
+        {
+          "name": "拘束・目隠しトイ放置",
+          "value": "bound, blindfolded, vibrating toy left inside, "
+        }
+      ],
+      "絶頂・潮吹き・身体反応": [
+        {
+          "name": "潮吹き（スプラッシュ）",
+          "value": "squirting, female ejaculation, "
+        },
+        {
+          "name": "つま先立ち（快感で硬直）",
+          "value": "tiptoes, straining legs, "
+        },
+        {
+          "name": "腰を浮かせる・反る",
+          "value": "arching back, lifting hips, "
+        },
+        {
+          "name": "震える身体・振動エフェクト",
+          "value": "trembling, shuddering, vibration effect, "
+        },
+        {
+          "name": "積極的な姿勢・腰振り",
+          "value": "aggressive, moving hips, "
+        }
+      ]
+    },
+    "愛撫・密着・痴漢プレイ": {
+      "胸・乳首・上半身責め": [
+        {
+          "name": "後ろから乳揉み（バックハグ揉み）",
+          "value": "breast grab from behind, reach-around, "
+        },
+        {
+          "name": "ガラスにおっぱい押し付け",
+          "value": "breasts on glass, hand on glass, "
+        },
+        {
+          "name": "乳首責め・刺激",
+          "value": "nipple stimulation, "
+        },
+        {
+          "name": "乳首ひねり・摘まみ",
+          "value": "nipple tweak, pinching nipples, "
+        },
+        {
+          "name": "乳首引っ張り",
+          "value": "nipple pull, "
+        },
+        {
+          "name": "乳首クリップ",
+          "value": "nipple clamps, "
+        },
+        {
+          "name": "乳しぼり・胸の圧迫",
+          "value": "breast squeeze, "
+        },
+        {
+          "name": "母乳・噴乳",
+          "value": "lactation, breast milk, "
+        },
+        {
+          "name": "石鹸の泡プレイ（ぬるぬる）",
+          "value": "soap bubbles, soapy skin, wet body, "
+        }
+      ],
+      "痴漢・悪戯・こっそりスリル": [
+        {
+          "name": "痴漢（背後から密着・触られる）",
+          "value": "molestation, groping from behind, "
+        },
+        {
+          "name": "満員電車で押し付けられる",
+          "value": "crowded train, pressed against, groping through clothes, "
+        },
+        {
+          "name": "声を出さずに耐える（口押さえ）",
+          "value": "hand over mouth, holding back voice, trembling, "
+        },
+        {
+          "name": "壁に押し付けて愛撫",
+          "value": "pinned against wall, groping, "
+        },
+        {
+          "name": "机の下・死角でこっそり手マン",
+          "value": "under desk, secret fingering, trying to stay quiet, "
+        },
+        {
+          "name": "後ろから抱きすくめられる",
+          "value": "being hugged from behind, intimate embrace, "
+        }
+      ]
+    },
+    "露出・野外・羞恥プレイ": {
+      "野外・公共露出（スリル）": [
+        {
+          "name": "露出症・野外露出",
+          "value": "exhibitionism, public nudity, outdoor, "
+        },
+        {
+          "name": "コートの下が全裸・下着のみ",
+          "value": "naked coat, open coat, flashing, "
+        },
+        {
+          "name": "屋外でスカートめくり見せつけ",
+          "value": "public skirt lift, flashing panties, outdoor, "
+        },
+        {
+          "name": "誰かに見られそう（視線・スリル）",
+          "value": "public sex, risk of being seen, looking around nervously, "
+        },
+        {
+          "name": "人前で下着姿・半裸",
+          "value": "public humiliation, underwear in public, embarrassed, "
+        }
+      ],
+      "羞恥・撮影・見せつけ": [
+        {
+          "name": "ハメ撮り・カメラ録画中",
+          "value": "recording, video camera, camera viewfinder, pov, "
+        },
+        {
+          "name": "スマホ自撮り晒し（鏡越し）",
+          "value": "mirror selfie, holding smartphone, taking photo of self, "
+        },
+        {
+          "name": "鏡の前で見せつけ・確認",
+          "value": "in front of mirror, reflection, looking at mirror, "
+        },
+        {
+          "name": "羞恥ピース・ダブルピース",
+          "value": "double v sign, embarrassed, heavy blush, crying, "
+        },
+        {
+          "name": "服を脱がされて赤面立ち",
+          "value": "forced undressing, standing naked, covering self, full-face blush, "
+        }
+      ]
+    },
+    "SM・拘束・主従プレイ": {
+      "拘束・緊縛": [
+        {
+          "name": "縛り・緊縛（ロープ）",
+          "value": "bondage, rope, tied up, "
+        },
+        {
+          "name": "亀甲縛り（和風緊縛）",
+          "value": "shibari, kinbaku, rope harness, "
+        },
+        {
+          "name": "吊られる（宙吊り）",
+          "value": "suspension, suspended bondage, "
+        },
+        {
+          "name": "カエル吊り",
+          "value": "frogtie, "
+        },
+        {
+          "name": "拘束されている状態",
+          "value": "bound, restrained, "
+        },
+        {
+          "name": "両手首を後ろで縛る",
+          "value": "bound wrists, hands tied behind back, "
+        },
+        {
+          "name": "さらし台",
+          "value": "pillory, stocks, "
+        },
+        {
+          "name": "固定拘束具",
+          "value": "stationary restraints, "
+        },
+        {
+          "name": "腕を後ろに縛る拘束具（アームバインダー）",
+          "value": "armbinder, "
+        },
+        {
+          "name": "全身拘束スーツ（ラバー・ボンデージ）",
+          "value": "bitchsuit, latex bodysuit, "
+        },
+        {
+          "name": "手袋型拘束具",
+          "value": "bondage mittens, "
+        },
+        {
+          "name": "おまたに食い込むロープ（股縄）",
+          "value": "crotch rope, "
+        }
+      ],
+      "調教・小道具": [
+        {
+          "name": "首輪（カラー）＆リード",
+          "value": "collar, leather collar, leash, "
+        },
+        {
+          "name": "手錠",
+          "value": "handcuffs, "
+        },
+        {
+          "name": "猿ぐつわ（ボールギャグ）",
+          "value": "ball gag, "
+        },
+        {
+          "name": "目隠し（アイマスク・布）",
+          "value": "blindfold, eye mask, "
+        },
+        {
+          "name": "足枷",
+          "value": "shackles, ankle cuffs, "
+        },
+        {
+          "name": "鞭（ウィップ）・スパンキングパドル",
+          "value": "whip, flogger, spanking paddle, "
+        },
+        {
+          "name": "お尻に赤い手形（スパンキング後）",
+          "value": "handprint on ass, red marks, spanked, "
+        },
+        {
+          "name": "セックスマシーン",
+          "value": "sex machine, "
+        }
+      ],
+      "主従・支配・S/Mシチュエーション": [
+        {
+          "name": "顔面騎乗（お尻で圧迫）",
+          "value": "facesitting, sitting on face, femdom, "
+        },
+        {
+          "name": "足・靴を舐めさせる（女王様・S）",
+          "value": "foot worship, shoe licking, femdom, looking down, "
+        },
+        {
+          "name": "ペット扱い（四つん這い＋首輪）",
+          "value": "pet play, on all fours, collar, leash, looking up, "
+        },
+        {
+          "name": "見下し・言葉責め（Sっ気）",
+          "value": "femdom, condescending gaze, stepping on viewer, "
+        },
+        {
+          "name": "ご奉仕・膝立ち待機（Mっ気）",
+          "value": "kneeling, submissive pose, looking up obediently, "
+        }
+      ]
+    },
+    "おしっこ・おもらし・放尿": {
+      "放尿・おもらし": [
+        {
+          "name": "おしっこ（放尿）",
           "value": "peeing, "
         },
         {
-          "name": "噴射",
+          "name": "勢いよく噴射",
           "value": "spraying pee, "
         },
         {
-          "name": "スカートを捲って",
+          "name": "スカートを捲って放尿",
           "value": "lifting skirt, peeing, "
         },
         {
-          "name": "しゃがみ込み",
-          "value": "squatting, peeing, "
-        },
-        {
-          "name": "水たまり",
-          "value": "urine puddle, "
+          "name": "しゃがみ込み放尿（野ション）",
+          "value": "squatting, peeing, outdoor, "
         },
         {
           "name": "尿の流れ",
           "value": "urine stream, "
         },
         {
-          "name": "おもらし",
-          "value": "peeing self, "
+          "name": "水たまり",
+          "value": "urine puddle, "
+        },
+        {
+          "name": "おもらし（着衣・下着濡れ）",
+          "value": "peeing self, wet panties, wet skirt, embarrassed, "
+        },
+        {
+          "name": "我慢の限界（内股・股間押さえ）",
+          "value": "desperation, holding crotch, pigeon-toed, blushing, "
         },
         {
           "name": "水に放尿",
@@ -2199,269 +2703,51 @@
         }
       ]
     },
-    "母乳": {
-      "母乳": [
+    "無抵抗・睡眠・催眠・時間停止": {
+      "睡眠・無防備・悪戯": [
         {
-          "name": "母乳",
-          "value": "lactation, "
-        }
-      ]
-    },
-    "愛撫": {
-      "a": [
-        {
-          "name": "後ろから乳揉み",
-          "value": "breast grab from behind, "
+          "name": "眠っている（無防備・寝顔）",
+          "value": "sleeping, closed eyes, peaceful face, lying on back, "
         },
         {
-          "name": "後ろから",
-          "value": "reach-around, "
+          "name": "睡眠中の悪戯（布団めくり）",
+          "value": "sleep molestation, lifting blanket, sleeping girl, "
         },
         {
-          "name": "痴漢",
-          "value": "molestation, "
+          "name": "うとうと・半目で無抵抗",
+          "value": "drowsy, half-closed eyes, limp body, unresponsive, "
         },
         {
-          "name": "後ろから抱きすくめられる",
-          "value": "being hugged from behind, "
-        },
-        {
-          "name": "ガラスにおっぱい押しつけ",
-          "value": "breasts on glass, "
-        },
-        {
-          "name": "ガラス越し",
-          "value": "hand on glass, "
-        },
-        {
-          "name": "石鹸の泡",
-          "value": "soap bubbles, "
-        },
-        {
-          "name": "乳首の刺激",
-          "value": "nipple stimulation, "
-        },
-        {
-          "name": "乳首ひねり",
-          "value": "nipple tweak, "
-        },
-        {
-          "name": "乳首引っ張り",
-          "value": "nipple pull, "
-        },
-        {
-          "name": "乳首クリップ",
-          "value": "nipple clamps, "
-        },
-        {
-          "name": "壁押し付け",
-          "value": "against wall, "
-        },
-        {
-          "name": "自分で胸揉み",
-          "value": "self fondle, "
-        },
-        {
-          "name": "乳しぼり",
-          "value": "breast squeeze, "
-        }
-      ]
-    },
-    "動作・オナニー": {
-      "オナニー": [
-        {
-          "name": "オナニー",
-          "value": "masturbation, "
-        },
-        {
-          "name": "指入れ",
-          "value": "self-fingering, "
-        },
-        {
-          "name": "テーブル角オナ",
-          "value": "table corner humping, "
-        },
-        {
-          "name": "股こすりつけ",
-          "value": "crotch rub, "
-        },
-        {
-          "name": "異物挿入",
-          "value": "object insertion, "
-        },
-        {
-          "name": "食べ物を挿入",
-          "value": "food insertion, "
-        },
-        {
-          "name": "クリトリス愛撫",
-          "value": "clitoris rub, clitoris stimulation, "
-        },
-        {
-          "name": "バイブを押し当てる",
-          "value": "vibrator, pressing toy, "
-        },
-        {
-          "name": "ディルド挿入",
-          "value": "inserting dildo, self-penetration, "
-        },
-        {
-          "name": "電マを押し付ける",
-          "value": "magic wand, intense vibration, "
-        },
-        {
-          "name": "アナルプラグ挿入",
-          "value": "anal plug, anal stimulation, "
-        },
-        {
-          "name": "二本使い（ダブル）",
-          "value": "double penetration, two toys, "
-        },
-        {
-          "name": "トイを咥える",
-          "value": "holding dildo in mouth, toy play, "
-        },
-        {
-          "name": "リモコン操作・翻弄",
-          "value": "remote control toy, teased, "
-        },
-        {
-          "name": "潮吹き",
-          "value": "squirting, "
-        },
-        {
-          "name": "つま先立ち（硬直）",
-          "value": "tiptoes, straining legs, "
-        },
-        {
-          "name": "腰を浮かせる",
-          "value": "arching back, lifting hips, "
-        },
-        {
-          "name": "震える身体",
-          "value": "trembling, vibration effect, "
-        },
-        {
-          "name": "愛液とトイの摩擦",
-          "value": "wet toy, glistening pussy juice, "
-        },
-        {
-          "name": "自撮り自慰",
-          "value": "selfie masturbation, recording, "
-        },
-        {
-          "name": "他者の手でのトイ使用",
-          "value": "another's hand holding toy, "
-        },
-        {
-          "name": "目隠しトイプレイ",
-          "value": "blindfolded, being used by toys, "
-        },
-        {
-          "name": "拘束放置",
-          "value": "bound, vibrating toy left inside, "
-        },
-        {
-          "name": "露出症",
-          "value": "exhibitionism, "
-        },
-        {
-          "name": "積極的な姿勢・行動",
-          "value": "aggressive, "
-        }
-      ]
-    },
-    "SM": {
-      "拘束具": [
-        {
-          "name": "縛り",
-          "value": "bondage, "
-        },
-        {
-          "name": "吊られる",
-          "value": "suspension, "
-        },
-        {
-          "name": "カエル吊り",
-          "value": "frogtie, "
-        },
-        {
-          "name": "拘束されている状態",
-          "value": "bound, "
-        },
-        {
-          "name": "さらし台",
-          "value": "pillory, "
-        },
-        {
-          "name": "固定拘束具",
-          "value": "stationary restraints, "
-        },
-        {
-          "name": "腕を後ろに縛る拘束具",
-          "value": "armbinder, "
-        },
-        {
-          "name": "全身拘束スーツ",
-          "value": "bitchsuit, "
-        },
-        {
-          "name": "身体に密着する全身衣装",
-          "value": "bodysuit, "
-        },
-        {
-          "name": "手袋型拘束具",
-          "value": "bondage mittens, "
-        },
-        {
-          "name": "おまたに食い込むロープ",
-          "value": "crotch rope, "
+          "name": "酔っ払い・泥酔（顔が赤い）",
+          "value": "drunk, flushed face, messy clothes, slumped, "
         }
       ],
-      "プレイ用小道具": [
+      "催眠・洗脳・常識改変": [
         {
-          "name": "首輪（カラー）",
-          "value": "collar, leather collar, "
+          "name": "催眠状態（ぐるぐる目・虚ろ）",
+          "value": "hypnosis, mind control, spiral eyes, blank stare, "
         },
         {
-          "name": "手錠",
-          "value": "handcuffs, "
+          "name": "洗脳・ハート目で言いなり",
+          "value": "mind control, heart-shaped pupils, vacant smile, obedient, "
         },
         {
-          "name": "猿ぐつわ",
-          "value": "ball gag, "
+          "name": "無表情でされるがまま（常識改変）",
+          "value": "expressionless, empty eyes, blank expression, unbothered, "
+        }
+      ],
+      "時間停止・壁尻・固定": [
+        {
+          "name": "時間停止（無反応・静止）",
+          "value": "time stop, frozen in place, expressionless, unaware, "
         },
         {
-          "name": "目隠し",
-          "value": "blindfold, "
-        },
-        {
-          "name": "足枷",
-          "value": "shackles, "
-        },
-        {
-          "name": "セックスマシーン",
-          "value": "sex machine, "
-        },
-        {
-          "name": "鞭（ウィップ）",
-          "value": "whip, flogger, "
-        },
-        {
-          "name": "パドル",
-          "value": "spanking paddle, "
-        },
-        {
-          "name": "アイマスク",
-          "value": "eye mask, silk blindfold, "
-        },
-        {
-          "name": "バイブレーター",
-          "value": "vibrator, sex toy, "
+          "name": "壁尻（壁に挟まって動けない）",
+          "value": "stuck in wall, through wall, from behind, ass focus, "
         }
       ]
     },
-    "レズビアン": {
+    "レズビアン・百合プレイ": {
       "百合の関係性": [
         {
           "name": "対等な恋人",
@@ -2492,6 +2778,10 @@
         {
           "name": "貝合わせ（磨擦）",
           "value": "scissoring, tribadism, rubbing pussies together, "
+        },
+        {
+          "name": "シックスナイン（69）",
+          "value": "69, mutual cunnilingus, yuri, "
         },
         {
           "name": "バックから抱きしめる",
@@ -3378,7 +3668,7 @@
         },
         {
           "name": "詳細な瞳",
-          "value": "detailed eyes, detailed iris, eyelashes, sharp focus on eyes, defined eyes, "
+          "value": "detailed eyes, detailed iris, sharp focus on eyes, defined eyes, "
         }
       ]
     },
@@ -3806,13 +4096,168 @@
           "name": "飴や物をくわえる",
           "value": "holding lollipop in mouth, "
         }
+      ],
+      "甘え・デレ・恋心系": [
+        {
+          "name": "上目遣いで甘える",
+          "value": "upturned eyes, puppy eyes, looking up at viewer, blush, ",
+          "desc": "庇護欲をそそる王道の甘え表情。"
+        },
+        {
+          "name": "うっとり・とろけた笑顔",
+          "value": "loving expression, dreamy smile, half-closed eyes, blush, ",
+          "desc": "相手を見つめて幸せそうに緩んだ顔。"
+        },
+        {
+          "name": "うるうる瞳でおねだり",
+          "value": "watery eyes, pleading eyes, parted lips, blush, ",
+          "desc": "少し潤んだ瞳で期待する表情。"
+        },
+        {
+          "name": "キス待ち顔（目を閉じて唇を寄せる）",
+          "value": "closed eyes, puckered lips, waiting for kiss, blush, ",
+          "desc": "目を閉じて少し口を尖らせた無防備な顔。"
+        },
+        {
+          "name": "恋する乙女の眼差し（デレ顔）",
+          "value": "fond smile, affectionate gaze, soft blush, ",
+          "desc": "好意がダダ漏れな優しい表情。"
+        },
+        {
+          "name": "期待に胸を膨らませる顔",
+          "value": "sparkling eyes, eager expression, slight smile, ",
+          "desc": "ワクワクと目を輝かせた表情。"
+        },
+        {
+          "name": "甘えながら頬を膨らませる",
+          "value": "cute pout, puffed cheeks, upturned eyes, blush, ",
+          "desc": "可愛く拗ねて甘えてくる表情。"
+        }
+      ],
+      "小悪魔・からかい・Sっ気系": [
+        {
+          "name": "ニヤニヤ見下し（からかい）",
+          "value": "teasing smile, smug, looking down at viewer, half-closed eyes, ",
+          "desc": "相手をからかって楽しむ小悪魔スマイル。"
+        },
+        {
+          "name": "片眉を上げてニヤリ",
+          "value": "raised eyebrow, smirk, confident expression, ",
+          "desc": "余裕たっぷりの大人びた挑発顔。"
+        },
+        {
+          "name": "舌をチロッと出して挑発",
+          "value": "tongue out, teasing, wink, playful expression, ",
+          "desc": "あざとく舌を出して誘う仕草。"
+        },
+        {
+          "name": "勝ち誇ったドヤ顔",
+          "value": "triumphant smile, smug, narrowed eyes, ",
+          "desc": "イタズラが成功したような得意気な顔。"
+        },
+        {
+          "name": "悪戯っぽいウインク",
+          "value": "wink, mischievous smile, light blush, ",
+          "desc": "可愛い小悪魔系の定番ウインク。"
+        },
+        {
+          "name": "冷たい蔑み＋薄い笑み（Sっ気）",
+          "value": "condescending gaze, cold smirk, looking down on viewer, ",
+          "desc": "少し冷ややかでゾクッとする見下し表情。"
+        }
+      ],
+      "羞恥・我慢・葛藤系（ドラマ・エロ特化）": [
+        {
+          "name": "恥ずかしさに必死で耐える",
+          "value": "trying not to blush, embarrassed, averted eyes, biting lip, ",
+          "desc": "平静を装おうとして顔が真っ赤な状態。"
+        },
+        {
+          "name": "声を出さないように我慢",
+          "value": "holding back voice, clenched lips, enduring, blush, sweat, ",
+          "desc": "声が出そうなのを必死に堪えている表情。"
+        },
+        {
+          "name": "嫌がりつつも赤面（ツンデレ・葛藤）",
+          "value": "reluctant expression, frowning, heavy blush, looking away, ",
+          "desc": "口では嫌と言いつつ耳まで赤い表情。"
+        },
+        {
+          "name": "涙目で睨みつける",
+          "value": "glaring with tears, teary-eyed, angry blush, ",
+          "desc": "悔しさと恥ずかしさで涙目になりながら睨む顔。"
+        },
+        {
+          "name": "顔を背けて真っ赤になる",
+          "value": "looking away, full-face blush, shy, flustered, ",
+          "desc": "直視できずに視線を逸らした恥じらい顔。"
+        },
+        {
+          "name": "恥じらいの伏し目",
+          "value": "downcast eyes, shy smile, soft blush, ",
+          "desc": "目を伏せて静かに照れる上品な恥じらい。"
+        },
+        {
+          "name": "動揺して言葉が出ない（あわあわ）",
+          "value": "flustered, wide-eyed, stammering expression, heavy blush, ",
+          "desc": "想定外の展開にパニック気味の可愛い反応。"
+        }
+      ],
+      "無防備・ボーッと・事後系": [
+        {
+          "name": "ぼんやり・虚ろな表情",
+          "value": "dazed, spaced out, parted lips, unfocused eyes, ",
+          "desc": "力が抜けて意識が飛んでいるような顔。"
+        },
+        {
+          "name": "余韻に浸る（事後・とろけ）",
+          "value": "afterglow, exhausted smile, flushed face, messy hair, panting, ",
+          "desc": "行為後の火照りと脱力感が残る表情。"
+        },
+        {
+          "name": "寝起き・とろーんとした眠気顔",
+          "value": "sleepy eyes, drowsy, half-closed eyes, bedhead, ",
+          "desc": "朝起きたばかりの無防備でゆるい表情。"
+        },
+        {
+          "name": "ぐったり脱力・息切れ",
+          "value": "exhausted, heavy breathing, panting, sweat, flushed skin, ",
+          "desc": "体力を消耗して息を整えている状態。"
+        },
+        {
+          "name": "口元がゆるんだ無防備顔",
+          "value": "slack-jawed, relaxed expression, slightly open mouth, ",
+          "desc": "ガードが完全に下がった無防備な顔。"
+        }
+      ],
+      "病み・ヤンデレ・虚無系": [
+        {
+          "name": "ハイライトのない瞳（虚無・病み）",
+          "value": "empty eyes, no eye highlights, expressionless, ",
+          "desc": "瞳の光が消えたダーク・病み系の定番。"
+        },
+        {
+          "name": "ヤンデレの狂気スマイル",
+          "value": "yandere, crazed smile, dilated pupils, blush, ",
+          "desc": "執着と狂気が滲むゾクッとする笑顔。"
+        },
+        {
+          "name": "顔の上半分に影（不穏・圧）",
+          "value": "shaded face, shadow over eyes, ominous expression, ",
+          "desc": "目元が影で隠れた不穏・ミステリアスな演出。"
+        },
+        {
+          "name": "冷たく無関心なジト目",
+          "value": "cold stare, jitome, unimpressed, expressionless, ",
+          "desc": "感情の温度が低いクール・冷徹な眼差し。"
+        }
       ]
     },
     "輪郭・メイク・肌質感（トレンド）": {
       "顔立ち・輪郭": [
         {
           "name": "丸顔・童顔（下心顔・可愛い系）",
-          "value": "round face, soft cheeks, youthful proportions, "
+          "value": "round face, soft cheeks, cute proportions, "
         },
         {
           "name": "卵型・整った美人輪郭",
@@ -3837,8 +4282,9 @@
           "value": "aegyo sal, puffy under eyes, "
         },
         {
-          "name": "ピンセット束感まつ毛",
-          "value": "clustered eyelashes, curled eyelashes, "
+          "name": "控えめナチュラルまつ毛",
+          "value": "delicate natural lashes, ",
+          "desc": "強調しすぎない繊細で自然なまつ毛。"
         },
         {
           "name": "地雷メイク（赤み囲み・タレ目ライン）",
@@ -5063,128 +5509,618 @@
     "コスプレ": {
       "メイド": [
         {
-          "name": "セット",
-          "value": "maid, maid headdress, frill apron, "
+          "name": "【セット】王道クラシカルメイド",
+          "value": "maid, maid dress, maid headdress, white frill apron, thighhighs, ",
+          "desc": "黒ドレス＋白フリルエプロン＋カチューシャの王道フルセット。"
         },
         {
-          "name": "基本",
-          "value": "maid, "
+          "name": "【セット】ミニスカ・フレンチメイド",
+          "value": "french maid, short maid dress, maid headdress, frill apron, puffy sleeves, ",
+          "desc": "ミニ丈で可愛らしいフレンチメイド一式。"
         },
         {
-          "name": "ヘッドレスト",
+          "name": "【単品】メイドドレス（本体）",
+          "value": "maid dress, "
+        },
+        {
+          "name": "【単品】メイドカチューシャ",
           "value": "maid headdress, "
         },
         {
-          "name": "エプロン",
-          "value": "frill apron, "
+          "name": "【単品】フリルエプロン",
+          "value": "frill apron, white apron, "
+        },
+        {
+          "name": "【単品】メイド用ガーター＆ニーソ",
+          "value": "white thighhighs, garter straps, "
         }
       ],
-      "テニス": [
+      "バニーガール・逆バニー": [
         {
-          "name": "セット",
-          "value": "tennis wear, sun visor, "
+          "name": "【セット】王道バニーガール",
+          "value": "bunny girl, playboy bunny, black leotard, fake rabbit ears, bunny tail, bowtie, wrist cuffs, fishnets, high heels, ",
+          "desc": "光沢レオタード＋うさ耳＋網タイツの完全セット。"
+        },
+        {
+          "name": "【セット】逆バニーガール",
+          "value": "reverse bunnysuit, fake rabbit ears, bunny tail, wrist cuffs, pasties, fishnets, ",
+          "desc": "露出度の高い逆バニー一式。"
+        },
+        {
+          "name": "【単品】うさ耳カチューシャ",
+          "value": "fake rabbit ears, bunny ear headband, "
+        },
+        {
+          "name": "【単品】ハイレグバニーレオタード",
+          "value": "strapless leotard, highleg leotard, shiny leotard, "
+        },
+        {
+          "name": "【単品】タキシード襟＆蝶ネクタイ",
+          "value": "tuxedo collar, bowtie, "
+        },
+        {
+          "name": "【単品】手首カフス",
+          "value": "wrist cuffs, "
+        },
+        {
+          "name": "【単品】うさぎの尻尾",
+          "value": "bunny tail, "
+        },
+        {
+          "name": "【単品】網タイツ（バニー用）",
+          "value": "fishnet pantyhose, "
         }
       ],
-      "その他": [
+      "ナース・看護師": [
         {
-          "name": "裸タオル",
-          "value": "naked towel, "
+          "name": "【セット】王道白ナース",
+          "value": "nurse, nurse outfit, white nurse dress, nurse cap, white pantyhose, ",
+          "desc": "白衣の天使の定番ナースフルセット。"
         },
         {
-          "name": "裸エプロン",
-          "value": "naked apron, "
+          "name": "【セット】ピンク・ミニスカナース",
+          "value": "nurse, pink nurse dress, short dress, nurse cap, white thighhighs, ",
+          "desc": "可愛らしいピンクのミニ丈ナース一式。"
         },
         {
-          "name": "ウエイトレス",
-          "value": "waitress, "
+          "name": "【単品】ナース服（ワンピ）",
+          "value": "nurse dress, medical uniform, "
         },
         {
-          "name": "ナース・看護師",
-          "value": "nurse outfit, medical uniform, nurse cap, white dress, "
+          "name": "【単品】ナースキャップ",
+          "value": "nurse cap, "
         },
         {
-          "name": "ポリス・警察官",
-          "value": "police officer, "
+          "name": "【単品】聴診器（首掛け）",
+          "value": "stethoscope, "
         },
         {
-          "name": "バニーガール",
-          "value": "bunny girl, leotard, bunny ears, fishnets, tuxedo collar, "
+          "name": "【単品】注射器（小物）",
+          "value": "holding syringe, "
+        }
+      ],
+      "ポリス・婦警": [
+        {
+          "name": "【セット】ミニスカポリス",
+          "value": "policewoman, police uniform, police hat, tight miniskirt, necktie, badge, ",
+          "desc": "制帽＋タイトミニの婦警フルセット。"
         },
         {
-          "name": "逆バニーガール",
-          "value": "reverse bunnysuit, "
+          "name": "【単品】ポリス制帽",
+          "value": "police hat, peaked cap, "
         },
         {
-          "name": "チャイナドレス",
-          "value": "cheongsam, qipao, side slit, silk embroidery, "
+          "name": "【単品】ポリスシャツ＆ネクタイ",
+          "value": "police shirt, necktie, police badge, "
         },
         {
-          "name": "巫女装束",
-          "value": "miko, shrine maiden, red hakama, white kosode, "
+          "name": "【単品】タイトミニスカート（紺・黒）",
+          "value": "tight miniskirt, navy skirt, "
         },
         {
-          "name": "シスター・修道女",
-          "value": "nun outfit, religious habit, cross necklace, veil, "
+          "name": "【単品】手錠（小物・腰付け）",
+          "value": "handcuffs, "
+        }
+      ],
+      "チャイナドレス・中華": [
+        {
+          "name": "【セット】王道ロングチャイナドレス",
+          "value": "china dress, cheongsam, high side slit, silk embroidery, hair bun covers, ",
+          "desc": "深いスリットと刺繍が美しい王道チャイナ一式。"
         },
         {
-          "name": "オフィスレディ（OL）",
-          "value": "business suit, "
+          "name": "【セット】ミニチャイナ＆ニーソ",
+          "value": "short china dress, mini cheongsam, thighhighs, hair bun covers, ",
+          "desc": "可愛くて動きやすいミニ丈チャイナ一式。"
         },
         {
-          "name": "体操服・ブルマ",
-          "value": "gym uniform, bloomers, track jacket, sporty hairstyle, "
+          "name": "【単品】チャイナドレス（本体）",
+          "value": "cheongsam, qipao, "
         },
         {
-          "name": "レースクイーン",
-          "value": "race queen, tight jumpsuit, high boots, parasol, "
+          "name": "【単品】深いサイドスリット",
+          "value": "high side slit, "
         },
         {
-          "name": "着物・浴衣",
-          "value": "kimono, yukata, obi, traditional japanese clothing, "
+          "name": "【単品】お団子カバー（シニヨン）",
+          "value": "hair bun covers, double bun, "
         },
         {
-          "name": "競泳水着",
-          "value": "competition swimsuit, high cut, shiny spandex, slim fit, "
+          "name": "【単品】チャイナボタン（盤扣）",
+          "value": "frog buttons, chinese clothes, "
+        }
+      ],
+      "巫女・和装・浴衣": [
+        {
+          "name": "【セット】王道巫女装束",
+          "value": "miko, shrine maiden, white kosode, red hakama, tabi, zouri, ",
+          "desc": "白衣＋緋袴の正統派巫女フルセット。"
         },
         {
-          "name": "チアリーダー",
-          "value": "cheerleader uniform, pom poms, pleated skirt, "
+          "name": "【セット】夏祭り・浴衣",
+          "value": "yukata, floral print, obi, hair flower, geta, ",
+          "desc": "夏祭りにぴったりの浴衣フルセット。"
         },
         {
-          "name": "キャビンアテンダント（CA）",
-          "value": "flight attendant, airline uniform, neck scarf, elegant, "
+          "name": "【セット】着物・花魁風（はだけ可）",
+          "value": "kimono, ornate kimono, wide obi, kanzashi, ",
+          "desc": "華やかな着物一式。"
         },
         {
-          "name": "教師・女教師",
-          "value": "school teacher, black pantyhose, suit, tight skirt, "
+          "name": "【単品】巫女白衣（トップス）",
+          "value": "white kosode, wide sleeves, "
         },
         {
-          "name": "ゴシックロリータ",
-          "value": "gothic lolita, ruffled dress, black lace, bonnet, heavy boots, "
+          "name": "【単品】緋袴（赤ハカマ）",
+          "value": "red hakama, "
         },
         {
-          "name": "花嫁（ウェディングドレス）",
-          "value": "wedding dress, bridal veil, white lace, bouquet, "
+          "name": "【単品】浴衣（本体）",
+          "value": "yukata, "
         },
         {
-          "name": "パジャマ",
+          "name": "【単品】帯・リボン帯",
+          "value": "obi, sash, "
+        },
+        {
+          "name": "【単品】足袋・下駄・草履",
+          "value": "tabi, zouri, geta, "
+        }
+      ],
+      "シスター・修道女": [
+        {
+          "name": "【セット】王道シスター",
+          "value": "nun, nun outfit, religious habit, veil, cross necklace, ",
+          "desc": "清楚で背徳感のある修道女フルセット。"
+        },
+        {
+          "name": "【セット】スリット・セクシーシスター",
+          "value": "nun, sexy nun outfit, high slit dress, veil, cross necklace, thighhighs, ",
+          "desc": "スリットやボディラインを強調したアレンジ版。"
+        },
+        {
+          "name": "【単品】シスターヴェール",
+          "value": "nun veil, wimple, "
+        },
+        {
+          "name": "【単品】修道服（本体）",
+          "value": "religious habit, black robe, "
+        },
+        {
+          "name": "【単品】十字架ネックレス",
+          "value": "cross necklace, "
+        }
+      ],
+      "チア・テニス・スポーツ": [
+        {
+          "name": "【セット】チアリーダー",
+          "value": "cheerleader, cheerleader uniform, cropped top, pleated miniskirt, pom poms, high ponytail, ",
+          "desc": "元気で健康的なチアリーダー一式。"
+        },
+        {
+          "name": "【セット】テニスウェア",
+          "value": "tennis uniform, polo shirt, pleated tennis skirt, sun visor, white socks, sneakers, ",
+          "desc": "爽やかなテニス女子フルセット。"
+        },
+        {
+          "name": "【セット】競泳水着（スポーツ）",
+          "value": "competition swimsuit, highleg swimsuit, shiny spandex, slim fit, ",
+          "desc": "ボディラインがくっきり出る競泳水着。"
+        },
+        {
+          "name": "【セット】体操服＆ブルマ",
+          "value": "gym uniform, white gym shirt, navy bloomers, white socks, ",
+          "desc": "レトロ王道の体操服・ブルマセット。"
+        },
+        {
+          "name": "【単品】ポンポン（チア小物）",
+          "value": "holding pom poms, "
+        },
+        {
+          "name": "【単品】サンバイザー",
+          "value": "sun visor, "
+        },
+        {
+          "name": "【単品】テニスラケット",
+          "value": "holding tennis racket, "
+        },
+        {
+          "name": "【単品】ブルマ（単品）",
+          "value": "bloomers, buruma, "
+        }
+      ],
+      "OL・女教師・CA（職業系）": [
+        {
+          "name": "【セット】セクシー女教師",
+          "value": "school teacher, business suit, white blouse, tight pencil skirt, black pantyhose, glasses, ",
+          "desc": "眼鏡＋タイトスカート＋黒ストッキングの王道女教師。"
+        },
+        {
+          "name": "【セット】オフィスレディ（OL）",
+          "value": "office lady, business suit, tailored jacket, white shirt, pencil skirt, sheer black pantyhose, pumps, ",
+          "desc": "知的で上品なOLスーツ一式。"
+        },
+        {
+          "name": "【セット】キャビンアテンダント（CA）",
+          "value": "flight attendant, airline uniform, neck scarf, tight skirt, sheer pantyhose, ",
+          "desc": "スカーフが映える洗練されたCA制服。"
+        },
+        {
+          "name": "【単品】スーツジャケット",
+          "value": "suit jacket, blazer, "
+        },
+        {
+          "name": "【単品】タイトペンシルスカート",
+          "value": "tight pencil skirt, "
+        },
+        {
+          "name": "【単品】CAスカーフ（首巻き）",
+          "value": "neck scarf, ascot, "
+        },
+        {
+          "name": "【単品】指示棒・クリップボード",
+          "value": "holding pointer, clipboard, "
+        }
+      ],
+      "レースクイーン・アイドル・花嫁": [
+        {
+          "name": "【セット】レースクイーン",
+          "value": "race queen, tight highleg bodysuit, thighhigh boots, holding parasol, ",
+          "desc": "光沢ボディスーツ＋ロングブーツの華やかなセット。"
+        },
+        {
+          "name": "【セット】ステージアイドル衣装",
+          "value": "idol outfit, frilled stage dress, ribbons, mini crown, thighhighs, ",
+          "desc": "フリルとリボン満載の可愛いアイドル衣装一式。"
+        },
+        {
+          "name": "【セット】ウェディング花嫁",
+          "value": "bride, wedding dress, bridal veil, white lace, holding bouquet, ",
+          "desc": "純白のウェディングドレスフルセット。"
+        },
+        {
+          "name": "【単品】ブライダルヴェール",
+          "value": "bridal veil, "
+        },
+        {
+          "name": "【単品】ウェディングドレス（本体）",
+          "value": "wedding dress, "
+        },
+        {
+          "name": "【単品】花束・ブーケ",
+          "value": "holding bouquet, "
+        },
+        {
+          "name": "【単品】レースクイーン用パラソル",
+          "value": "holding parasol, "
+        }
+      ],
+      "小悪魔・天使・ハロウィン・ゴス": [
+        {
+          "name": "【セット】小悪魔・サキュバス",
+          "value": "succubus costume, demon horns, small demon wings, demon tail, black corset dress, ",
+          "desc": "角・羽・尻尾が揃った小悪魔コスプレ一式。"
+        },
+        {
+          "name": "【セット】天使コスプレ",
+          "value": "angel costume, halo, white feathered wings, white frilled dress, ",
+          "desc": "天使の輪と白い羽の清純コスプレ。"
+        },
+        {
+          "name": "【セット】ゴシック・クラシカルドレス",
+          "value": "gothic fashion, ruffled black dress, white lace, bonnet, heavy boots, ",
+          "desc": "黒レースとフリルの重厚なゴシック衣装。"
+        },
+        {
+          "name": "【セット】ハロウィン魔女",
+          "value": "witch costume, witch hat, black dress, striped thighhighs, ",
+          "desc": "とんがり帽子の可愛い魔女セット。"
+        },
+        {
+          "name": "【単品】悪魔の羽＆尻尾",
+          "value": "demon wings, demon tail, "
+        },
+        {
+          "name": "【単品】天使の輪＆羽",
+          "value": "halo, angel wings, "
+        },
+        {
+          "name": "【単品】魔女のとんがり帽子",
+          "value": "witch hat, "
+        }
+      ],
+      "部屋着・裸系・その他": [
+        {
+          "name": "【セット】彼シャツ（オーバーサイズ白シャツ1枚）",
+          "value": "oversized white shirt, boyfriend shirt, unbuttoned shirt, bare legs, ",
+          "desc": "ダボッとした白ワイシャツ1枚だけの無防備スタイル。"
+        },
+        {
+          "name": "【セット】もこもこパジャマ（部屋着）",
+          "value": "fluffy pajamas, pastel pajamas, cozy loungewear, ",
+          "desc": "ジェラピケ風のふわもこパジャマ。"
+        },
+        {
+          "name": "【セット】キャミ＆ショーパン部屋着",
+          "value": "camisole, dolphin shorts, relaxed homewear, bare legs, ",
+          "desc": "夏の無防備なリラックス部屋着。"
+        },
+        {
+          "name": "【セット】裸エプロン",
+          "value": "naked apron, bare back, bare legs, ",
+          "desc": "素肌にエプロン1枚だけの王道フェチ衣装。"
+        },
+        {
+          "name": "【セット】裸タオル（お風呂上がり）",
+          "value": "naked towel, bath towel wrap, wet hair, ",
+          "desc": "バスタオル1枚を巻いたお風呂上がり姿。"
+        },
+        {
+          "name": "【単品】パジャマ",
           "value": "pajamas, "
         },
         {
-          "name": "ジャージ",
+          "name": "【単品】ジャージ",
           "value": "tracksuit, "
         },
         {
-          "name": "レオタード",
+          "name": "【単品】レオタード",
           "value": "leotard, "
         },
         {
-          "name": "ハロウィン",
-          "value": "halloween costume, "
+          "name": "【単品】ミイラ巻き（ハロウィン）",
+          "value": "mummy costume, bandages, "
+        }
+      ]
+    },
+    "エロ衣装・セクシーコス": {
+      "スケスケ・シースルー・ベビードール": [
+        {
+          "name": "【セット】スケスケ白ベビードール＆ガーター",
+          "value": "sheer white babydoll, see-through lingerie, lace trim, visible nipples, white thong, garter straps, white thighhighs, ",
+          "desc": "透け感のある白ベビードールとガーターの王道セクシーセット。"
         },
         {
-          "name": "ミイラ",
-          "value": "mummy costume, "
+          "name": "【セット】スケスケ黒ベビードール（大人セクシー）",
+          "value": "sheer black babydoll, see-through lace lingerie, visible nipples, black lace panties, black thighhighs, ",
+          "desc": "妖艶な黒の透けベビードール一式。"
+        },
+        {
+          "name": "【セット】シースルーエロメイド",
+          "value": "see-through maid dress, sheer frill apron, maid headdress, visible lingerie, white thighhighs, garter straps, ",
+          "desc": "服全体が透けて下着や肌が見えるエロメイドセット。"
+        },
+        {
+          "name": "【セット】濡れ透け彼シャツ（ノーブラ・透け）",
+          "value": "wet oversized white shirt, see-through shirt, clinging clothes, no bra, nipples through clothes, bare legs, ",
+          "desc": "濡れて肌に張り付き透けている無防備な白シャツ。"
+        },
+        {
+          "name": "【単品】シースルーベビードール",
+          "value": "sheer babydoll, see-through negligee, "
+        },
+        {
+          "name": "【単品】透けシフォンガウン・ローブ",
+          "value": "sheer robe, open chiffon gown, see-through, "
+        },
+        {
+          "name": "【単品】スケスケスリップドレス",
+          "value": "see-through slip dress, sheer satin, "
+        }
+      ],
+      "マイクロ・スリングショット・過激水着": [
+        {
+          "name": "【セット】極小マイクロビキニ（紐）",
+          "value": "micro bikini, string bikini, minimal coverage, side-tie bikini, bare legs, ",
+          "desc": "布面積が極端に小さい過激な紐マイクロビキニ。"
+        },
+        {
+          "name": "【セット】スリングショット水着（V字ハイレグ）",
+          "value": "slingshot swimsuit, extreme highleg, shiny spandex, bare back, ",
+          "desc": "肩から股間へV字に食い込むハイレグ水着。"
+        },
+        {
+          "name": "【セット】牛柄マイクロビキニ（カウガール）",
+          "value": "cow print micro bikini, cow ears, cowbell choker, cow tail, thighhighs, ",
+          "desc": "フェチ人気の高い牛柄の極小ビキニ一式。"
+        },
+        {
+          "name": "【セット】ニップレス＆紐Tバック（ほぼ裸）",
+          "value": "pasties, heart pasties, string thong, micro panties, nearly naked, ",
+          "desc": "最小限のパーツだけで隠した極限露出セット。"
+        },
+        {
+          "name": "【単品】スリングショット水着",
+          "value": "slingshot swimsuit, "
+        },
+        {
+          "name": "【単品】マイクロビキニ（単品）",
+          "value": "micro bikini, "
+        },
+        {
+          "name": "【単品】ハイレグV字レオタード",
+          "value": "highleg leotard, shiny leotard, "
+        }
+      ],
+      "ボンデージ・ラバー・SMコス": [
+        {
+          "name": "【セット】黒エナメル・ボンデージ女王様",
+          "value": "black latex bodysuit, leather harness, corset, collar, thighhigh boots, latex gloves, ",
+          "desc": "光沢レザーとハーネスで固めたSっ気全開のボンデージ一式。"
+        },
+        {
+          "name": "【セット】ラテックス・キャットスーツ（全身光沢）",
+          "value": "shiny latex catsuit, tight black bodysuit, zipper front, gleaming material, high heels, ",
+          "desc": "体のラインを完全に拾う全身光沢スーツ。"
+        },
+        {
+          "name": "【セット】ハーネス＆ガーターランジェリー",
+          "value": "chest harness, strappy lingerie, black lace bra, garter belt, thighhighs, choker, ",
+          "desc": "ベルトの食い込みが色っぽいハーネスランジェリー。"
+        },
+        {
+          "name": "【セット】全身網タイツ（ボディストッキング）",
+          "value": "fishnet bodysuit, bodystocking, sheer mesh, visible nipples, high heels, ",
+          "desc": "全身を網目で包むセクシーなボディストッキング一式。"
+        },
+        {
+          "name": "【単品】全身網タイツ（ボディストッキング）",
+          "value": "bodystocking, fishnet bodysuit, "
+        },
+        {
+          "name": "【単品】オープンバスト・コルセット",
+          "value": "underbust corset, open-bust corset, "
+        },
+        {
+          "name": "【単品】レザーハーネス（胸・太もも）",
+          "value": "chest harness, thigh harness, leather straps, "
+        },
+        {
+          "name": "【単品】光沢ラテックスグローブ＆ブーツ",
+          "value": "black latex gloves, thighhigh latex boots, "
+        }
+      ],
+      "穴あき・オープン・過激デザイン": [
+        {
+          "name": "【セット】胸開き・背中全開ニット（童貞を殺すセーター）",
+          "value": "virgin killer sweater, backless sweater, sideboob, turtleneck sleeveless, bare legs, ",
+          "desc": "背中とサイドが丸見えの定番セクシーニット。"
+        },
+        {
+          "name": "【セット】オープンカップブラ＆穴あきショーツ",
+          "value": "cupless bra, shelf bra, exposed nipples, crotchless panties, garter belt, black thighhighs, ",
+          "desc": "胸も股間も開いた過激なオープンランジェリー一式。"
+        },
+        {
+          "name": "【セット】穴あきボディストッキング（クロッチレス）",
+          "value": "crotchless bodystocking, open-crotch fishnet, lace bodysuit, ",
+          "desc": "着用したまま行為が可能な穴あきボディタイツ。"
+        },
+        {
+          "name": "【セット】胸開きエロチャイナ（ハートくり抜き）",
+          "value": "china dress, heart-shaped chest cutout, cleavage, high side slit, no panties, hair bun covers, sheer black pantyhose, ",
+          "desc": "胸元がハート型に開いた超ハイスリットのエロチャイナ。"
+        },
+        {
+          "name": "【セット】エロシスター（胸開き＆深スリット）",
+          "value": "sexy nun outfit, nun veil, chest cutout, high slit robe, garter belt, black thighhighs, cross necklace, ",
+          "desc": "背徳感MAXの胸開き＆スリット修道女一式。"
+        },
+        {
+          "name": "【単品】胸元ハートくり抜きトップス",
+          "value": "heart-shaped chest cutout, cleavage cutout, "
+        },
+        {
+          "name": "【単品】オープンカップブラ（乳首露出）",
+          "value": "cupless bra, shelf bra, breasts out, "
+        },
+        {
+          "name": "【単品】クロッチレスショーツ（穴あき）",
+          "value": "crotchless panties, open crotch, "
+        },
+        {
+          "name": "【単品】背中全開オープンバック",
+          "value": "backless outfit, bare back, "
+        }
+      ],
+      "裸○○・フェチ衣装": [
+        {
+          "name": "【セット】裸リボン（プレゼントリボン巻き）",
+          "value": "naked ribbon, red ribbon wrapped around body, ribbon bow on chest, bare skin, ",
+          "desc": "素肌に赤いプレゼントリボンだけを巻いた王道エロ衣装。"
+        },
+        {
+          "name": "【セット】裸マフラー＆ニーソ（冬のエロ鉄板）",
+          "value": "naked scarf, plaid scarf, thighhighs, nude, bare skin, ",
+          "desc": "マフラーとニーハイソックスだけを身に着けた冬の無防備フェチ。"
+        },
+        {
+          "name": "【セット】裸サスペンダー",
+          "value": "naked suspenders, suspenders covering nipples, nude, ",
+          "desc": "サスペンダーの紐だけで胸を隠すフェティッシュな姿。"
+        },
+        {
+          "name": "【セット】裸ジャケット・裸コート（前開き）",
+          "value": "naked coat, open coat, no bra, no panties, bare skin, ",
+          "desc": "素肌に直接コートやジャケットを羽織った露出スタイル。"
+        },
+        {
+          "name": "【セット】裸ワイシャツ（ボタン1つ留め）",
+          "value": "naked shirt, oversized white shirt, partially unbuttoned, no bra, no panties, bare legs, ",
+          "desc": "素肌にYシャツ1枚でボタンを1つだけ留めた状態。"
+        },
+        {
+          "name": "【セット】裸エプロン（白フリル・サイド全開）",
+          "value": "naked apron, white frill apron, sideboob, bare back, bare legs, ",
+          "desc": "横から胸やお尻が覗く王道の裸エプロン。"
+        },
+        {
+          "name": "【セット】裸ニーソ＆チョーカー（首輪）",
+          "value": "nude, collar, choker, black thighhighs, ",
+          "desc": "首輪とニーハイだけを身に着けた背徳スタイル。"
+        },
+        {
+          "name": "【単品】体に巻いたプレゼントリボン",
+          "value": "ribbon wrapped around body, naked ribbon, "
+        },
+        {
+          "name": "【単品】裸サスペンダー（紐のみ）",
+          "value": "naked suspenders, "
+        }
+      ],
+      "エロアレンジ・職業＆バニー派生": [
+        {
+          "name": "【セット】エロナース（超ミニ＆胸元全開＆ガーター）",
+          "value": "sexy nurse, unbuttoned nurse dress, cleavage, nurse cap, white thighhighs, garter straps, stethoscope, ",
+          "desc": "胸元をはだけさせた過激なミニスカナース一式。"
+        },
+        {
+          "name": "【セット】スケベバニー（胸開き＆ハイレグ）",
+          "value": "sexy bunny girl, cutout leotard, cleavage, fake rabbit ears, bowtie, wrist cuffs, fishnet pantyhose, ",
+          "desc": "胸元が開いたハイレグ仕様のセクシーバニー。"
+        },
+        {
+          "name": "【セット】逆バニー（ニップレス＆ハイレグ＆尻尾）",
+          "value": "reverse bunnysuit, fake rabbit ears, bunny tail, pasties, wrist cuffs, fishnets, ",
+          "desc": "布の配置が逆転した高露出逆バニー一式。"
+        },
+        {
+          "name": "【セット】エロ巫女（肩出し・ミニ袴・さらし）",
+          "value": "sexy miko, off-shoulder kosode, sarashi, mini red hakama, white thighhighs, ",
+          "desc": "肩をはだけてさらしを覗かせたミニ丈エロ巫女。"
+        },
+        {
+          "name": "【セット】淫魔サキュバス（極小レザービキニ）",
+          "value": "succubus, demon horns, demon wings, demon tail, black leather micro bikini, thighhigh boots, ",
+          "desc": "角・羽・尻尾＋極小レザー衣装のサキュバス一式。"
+        },
+        {
+          "name": "【単品】さらし（胸巻き布）",
+          "value": "sarashi, chest bandage, "
+        },
+        {
+          "name": "【単品】ガーターベルト＆レースストッキング",
+          "value": "garter belt, lace-trimmed thighhighs, "
         }
       ]
     },
@@ -6403,6 +7339,46 @@
         {
           "name": "通学路（河川敷・土手）",
           "value": "riverbank, grassy slope, blue sky, "
+        },
+        {
+          "name": "図書室の書架の奥（死角）",
+          "value": "library, between bookshelves, secluded corner, dim lighting, "
+        },
+        {
+          "name": "屋上の貯水タンク裏（死角）",
+          "value": "rooftop, behind water tank, concrete wall, blue sky, "
+        },
+        {
+          "name": "体育館のステージ裏（暗幕）",
+          "value": "backstage, heavy curtains, dim gym stage, "
+        },
+        {
+          "name": "プール更衣室・シャワー室",
+          "value": "pool locker room, tiled shower room, lockers, wet floor, "
+        },
+        {
+          "name": "部活のロッカー室",
+          "value": "school locker room, metal lockers, wooden bench, "
+        },
+        {
+          "name": "放送室・視聴覚室",
+          "value": "broadcasting room, audio equipment, microphones, soundproof walls, "
+        },
+        {
+          "name": "家庭科室・調理室",
+          "value": "home economics room, cooking tables, kitchen sinks, "
+        },
+        {
+          "name": "生徒会室・会議室",
+          "value": "student council room, conference table, papers, window, "
+        },
+        {
+          "name": "職員室・進路指導室",
+          "value": "teacher's office, office desks, bookshelves, fluorescent light, "
+        },
+        {
+          "name": "校舎裏（人気のない場所）",
+          "value": "behind school building, secluded outdoor area, concrete wall, shadows, "
         }
       ],
       "小物": [
@@ -6493,6 +7469,38 @@
         {
           "name": "トイレ",
           "value": "toilet room, "
+        },
+        {
+          "name": "ワンルーム（一人暮らし部屋）",
+          "value": "small apartment room, studio apartment, bed, low table, cozy, "
+        },
+        {
+          "name": "ベランダ・バルコニー",
+          "value": "balcony, apartment veranda, laundry hanging, railing, "
+        },
+        {
+          "name": "家の廊下・階段",
+          "value": "house hallway, wooden stairs, indoor lighting, "
+        },
+        {
+          "name": "クローゼット・押し入れの中",
+          "value": "inside closet, cramped space, hanging clothes, dim light, "
+        },
+        {
+          "name": "洗面所・鏡の前",
+          "value": "bathroom vanity, large mirror, sink, bright light, "
+        },
+        {
+          "name": "こたつ（冬のリビング）",
+          "value": "kotatsu, living room, warm blanket, winter indoor, "
+        },
+        {
+          "name": "和室・布団の上",
+          "value": "tatami room, futon on floor, sliding shoji door, "
+        },
+        {
+          "name": "キッチンカウンター",
+          "value": "kitchen counter, cooking area, morning light, "
         }
       ],
       "小道具": [
@@ -6758,6 +7766,114 @@
         }
       ]
     },
+    "ホテル・密室": {
+      "ホテル・宿泊": [
+        {
+          "name": "ラブホテル（ムーディ）",
+          "value": "love hotel, dim lighting, pink neon light, large bed, "
+        },
+        {
+          "name": "ラブホテル（鏡張り・円形ベッド）",
+          "value": "love hotel, round bed, mirrored wall, moody lighting, "
+        },
+        {
+          "name": "ビジネスホテル（リアル）",
+          "value": "hotel room, white bedsheets, warm lamp, curtains, "
+        },
+        {
+          "name": "高級ホテル（夜景ビュー）",
+          "value": "luxury hotel room, floor-to-ceiling window, city night view, "
+        },
+        {
+          "name": "ラブホテルのジャグジー浴室",
+          "value": "love hotel bathroom, jacuzzi bathtub, colorful mood lighting, steam, "
+        },
+        {
+          "name": "リゾートホテル（オーシャンビュー）",
+          "value": "resort hotel room, ocean view balcony, white curtains, bright sunlight, "
+        },
+        {
+          "name": "カプセルホテル（狭い個室）",
+          "value": "capsule hotel pod, cramped futuristic bed space, dim warm light, "
+        }
+      ],
+      "密室・スリル系": [
+        {
+          "name": "ネットカフェ・漫画喫茶（個室）",
+          "value": "internet cafe booth, dim cramped room, pc monitor glow, "
+        },
+        {
+          "name": "車内（後部座席）",
+          "value": "inside car, back seat, car interior, window view, "
+        },
+        {
+          "name": "エレベーターの中",
+          "value": "inside elevator, metal walls, mirror, fluorescent light, "
+        },
+        {
+          "name": "ビルの非常階段",
+          "value": "emergency stairs, concrete stairwell, dim lighting, "
+        },
+        {
+          "name": "薄暗い倉庫・物置",
+          "value": "dim storage room, shelves, cardboard boxes, "
+        },
+        {
+          "name": "公衆トイレの個室",
+          "value": "public restroom stall, closed door, cramped space, "
+        },
+        {
+          "name": "個室ビデオ・試写室",
+          "value": "private video booth, dim cramped room, sofa, monitor glow, "
+        },
+        {
+          "name": "カラオケのVIPルーム（暗がり）",
+          "value": "luxury karaoke room, dim neon lights, leather sofa, "
+        }
+      ]
+    },
+    "乗り物・移動中": {
+      "電車・バス": [
+        {
+          "name": "満員電車（ドア付近・密着）",
+          "value": "crowded train, train interior, pressed against door, holding strap, "
+        },
+        {
+          "name": "夜のローカル線・ガラガラの電車",
+          "value": "empty train interior, night train, dark windows, fluorescent light, "
+        },
+        {
+          "name": "新幹線・特急列車の座席",
+          "value": "bullet train interior, plush seats, window view, "
+        },
+        {
+          "name": "路線バス（後部座席）",
+          "value": "bus interior, back seat of bus, city view through window, "
+        },
+        {
+          "name": "夜行バス（暗がり・カーテン）",
+          "value": "night bus interior, dim blue lighting, reclining seats, curtains, "
+        }
+      ],
+      "車・ゴンドラ・船": [
+        {
+          "name": "車の助手席（ドライブ）",
+          "value": "inside car, passenger seat, seatbelt, daytime road view, "
+        },
+        {
+          "name": "車の後部座席（夜間・密室）",
+          "value": "inside car, back seat, night, dim interior light, parking lot, "
+        },
+        {
+          "name": "観覧車のゴンドラ（密室・夜景）",
+          "value": "inside ferris wheel gondola, night city view, glass windows, "
+        },
+        {
+          "name": "フェリー・客船のデッキ",
+          "value": "ferry deck, ocean view, sea breeze, railings, "
+        }
+      ]
+    },
     "デート・日常スポット": {
       "カフェ・飲食": [
         {
@@ -6830,49 +7946,109 @@
         }
       ]
     },
-    "ホテル・密室": {
-      "ホテル・宿泊": [
+    "商業施設・バイト先・街の死角": {
+      "店舗・バイト先・バックヤード": [
         {
-          "name": "ラブホテル（ムーディ）",
-          "value": "love hotel, dim lighting, pink neon light, large bed, "
+          "name": "アパレル試着室（鏡・カーテン）",
+          "value": "fitting room, full-length mirror, closed curtain, bright light, "
         },
         {
-          "name": "ラブホテル（鏡張り・円形ベッド）",
-          "value": "love hotel, round bed, mirrored wall, moody lighting, "
+          "name": "コンビニのバックヤード",
+          "value": "convenience store backroom, storage shelves, cardboard boxes, fluorescent light, "
         },
         {
-          "name": "ビジネスホテル（リアル）",
-          "value": "hotel room, white bedsheets, warm lamp, curtains, "
+          "name": "カフェの控え室・更衣室",
+          "value": "cafe staff room, small locker room, aprons hanging, "
         },
         {
-          "name": "高級ホテル（夜景ビュー）",
-          "value": "luxury hotel room, floor-to-ceiling window, city night view, "
+          "name": "ファミレス・飲食店の厨房裏",
+          "value": "restaurant kitchen, stainless steel counters, dim backdoor, "
+        },
+        {
+          "name": "美容室・ヘアサロン",
+          "value": "hair salon, large mirror, styling chair, bright interior, "
+        },
+        {
+          "name": "デパートの化粧室・パウダールーム",
+          "value": "luxury public restroom, powder room, mirrors, warm lighting, "
+        },
+        {
+          "name": "メイドカフェ・コンカフェ店内",
+          "value": "maid cafe interior, cute pastel decor, tables, warm lighting, "
         }
       ],
-      "密室・スリル系": [
+      "街中・夜の死角・スリル": [
         {
-          "name": "ネットカフェ・漫画喫茶（個室）",
-          "value": "internet cafe booth, dim cramped room, pc monitor glow, "
+          "name": "ビルの隙間・狭い路地裏",
+          "value": "narrow alleyway, between buildings, dim shadows, pipes, "
         },
         {
-          "name": "車内（後部座席）",
-          "value": "inside car, back seat, car interior, window view, "
+          "name": "高架下・トンネルの中",
+          "value": "underpass, concrete pillars, dim lighting, urban shadows, "
         },
         {
-          "name": "エレベーターの中",
-          "value": "inside elevator, metal walls, mirror, fluorescent light, "
+          "name": "夜の公園（東屋・ベンチ）",
+          "value": "park at night, wooden bench, streetlight glow, dark trees, "
         },
         {
-          "name": "ビルの非常階段",
-          "value": "emergency stairs, concrete stairwell, dim lighting, "
+          "name": "夜の自動販売機コーナー",
+          "value": "vending machines at night, glowing light, quiet street, "
         },
         {
-          "name": "薄暗い倉庫・物置",
-          "value": "dim storage room, shelves, cardboard boxes, "
+          "name": "コインパーキング（夜）",
+          "value": "parking lot at night, parked cars, streetlight, asphalt, "
+        }
+      ]
+    },
+    "レジャー・スポーツ・スタジオ": {
+      "プール・海・アウトドア": [
+        {
+          "name": "屋内・温水プール",
+          "value": "indoor swimming pool, clear blue water, glass roof, "
         },
         {
-          "name": "公衆トイレの個室",
-          "value": "public restroom stall, closed door, cramped space, "
+          "name": "屋外プール・リゾートプール",
+          "value": "outdoor swimming pool, poolside chairs, bright summer sun, "
+        },
+        {
+          "name": "海の家（休憩所・更衣室）",
+          "value": "beach house, wooden interior, ocean view, summer light, "
+        },
+        {
+          "name": "キャンプ場・テントの中",
+          "value": "inside camping tent, lantern light, sleeping bag, cozy, "
+        }
+      ],
+      "スポーツ・ジム・スタジオ": [
+        {
+          "name": "トレーニングジム・フィットネス",
+          "value": "fitness gym, exercise equipment, mirrors, bright lighting, "
+        },
+        {
+          "name": "ヨガ・ピラティススタジオ",
+          "value": "pilates studio, wooden floor, large mirrors, natural window light, "
+        },
+        {
+          "name": "ダンススタジオ（鏡張り）",
+          "value": "dance studio, wall-to-wall mirror, wooden floor, "
+        },
+        {
+          "name": "ボウリング場",
+          "value": "bowling alley, neon lights, bowling lanes, "
+        }
+      ],
+      "ライブ・撮影・エンタメ": [
+        {
+          "name": "ライブハウス・楽屋（バックステージ）",
+          "value": "backstage dressing room, vanity mirror with bulbs, sofa, "
+        },
+        {
+          "name": "撮影スタジオ（白ホリ・照明機材）",
+          "value": "photo studio, white cyclorama, softbox lighting, studio equipment, "
+        },
+        {
+          "name": "廃墟・廃校の教室（退廃・スリル）",
+          "value": "abandoned classroom, broken windows, overgrown ivy, dusty sunlight, "
         }
       ]
     },
@@ -7080,6 +8256,36 @@
         {
           "name": "星空",
           "value": "starry sky, "
+        }
+      ]
+    },
+    "ファンタジー・非日常": {
+      "洋館・城・教会": [
+        {
+          "name": "洋館・アンティーク書斎",
+          "value": "antique study room, tall wooden bookshelves, fireplace, warm candlelight, "
+        },
+        {
+          "name": "お城の豪華な寝室（天蓋ベッド）",
+          "value": "royal bedroom, canopy bed, silk curtains, chandelier, "
+        },
+        {
+          "name": "教会・ステンドグラス",
+          "value": "church interior, stained glass windows, sunbeams, pews, "
+        }
+      ],
+      "異世界・神秘・SF": [
+        {
+          "name": "森の泉・秘密の花園",
+          "value": "secret forest spring, glowing water, flowers, dappled sunlight, fantasy, "
+        },
+        {
+          "name": "ギルド酒場・宿屋の部屋",
+          "value": "medieval tavern, wooden inn room, warm lantern light, fantasy, "
+        },
+        {
+          "name": "サイバーパンク路地裏（ネオン＆雨）",
+          "value": "cyberpunk alleyway, neon signs, rain puddles, holographic ads, night, "
         }
       ]
     },
