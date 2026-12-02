@@ -5348,6 +5348,72 @@
         }
       ]
     },
+    "【OL・スーツ】オフィス＆キャリアコーデ（全12種）": {
+      "王道オフィス・リクルート・きれいめOL": [
+        {
+          "name": "【OLスーツ】王道黒リクルート・新卒OL（黒JK×白シャツ×タイトスカ×肌色ストッキング）",
+          "value": "office lady, black business suit, tailored jacket, crisp white collared shirt, black tight pencil skirt, sheer beige pantyhose, black pumps, ",
+          "desc": "清潔感あふれる王道の黒スーツ×白シャツ×ベージュストッキング。"
+        },
+        {
+          "name": "【OLスーツ】知的ネイビーキャリアOL（紺JK×とろみブラウス×30D透け黒×細眼鏡）",
+          "value": "office lady, navy business suit, tailored blazer, white chiffon blouse, navy tight pencil skirt, sheer black pantyhose, black pumps, thin-rimmed glasses, ",
+          "desc": "ネイビーのスーツにとろみ白ブラウスと細眼鏡を合わせた知的OL。"
+        },
+        {
+          "name": "【OLスーツ】グレーピンストライプ（オフィスサイレン×スリットタイト×ハイヒール）",
+          "value": "office lady, gray pinstripe suit, tailored jacket, white dress shirt, tight pencil skirt, side slit, sheer black pantyhose, high heels, ",
+          "desc": "細身のピンストライプスーツとスリット入りタイトスカートで魅せる都会派キャリア。"
+        },
+        {
+          "name": "【OLスーツ】ベージュノーカラー・受付＆営業OL（ベージュJK×ボウタイ×パンプス）",
+          "value": "office lady, beige collarless jacket, white bow tie blouse, beige tight pencil skirt, sheer beige pantyhose, beige pumps, pearl earrings, ",
+          "desc": "柔らかく親しみやすい印象のベージュ系きれいめスーツスタイル。"
+        },
+        {
+          "name": "【OLスーツ】ハンサム・パンツスーツ（チャコールJK×黒タートル×スラックス）",
+          "value": "office lady, charcoal gray pantsuit, sharp tailored blazer, black turtleneck sweater, straight slacks, pointed pumps, wristwatch, ",
+          "desc": "直線的シルエットで自立心と知性を演出するパンツスーツOL。"
+        },
+        {
+          "name": "【OLスーツ】白スーツ・華やか広報OL（白JK×くすみピンクブラウス×タイトスカ）",
+          "value": "office lady, white business suit, tailored jacket, dusty pink silky blouse, white pencil skirt, sheer beige pantyhose, high heels, ",
+          "desc": "明るく華やかな印象の白スーツ×ピンクとろみブラウス。"
+        }
+      ],
+      "ジャケット脱ぎ・事務服・着崩し・艶OL": [
+        {
+          "name": "【OLスーツ】ジャケット脱ぎ王道（長袖白ワイシャツ×黒タイトスカ×黒ストッキング×IDカード）",
+          "value": "office lady, crisp white dress shirt, tucked in, black tight pencil skirt, sheer black pantyhose, black pumps, lanyard, id card, ",
+          "desc": "デスクワーク中の王道スタイル。白シャツのラインとタイトスカートの曲線美。"
+        },
+        {
+          "name": "【OLスーツ】夏OL（半袖白ブラウス×グレータイトミニ×肌色ストッキング）",
+          "value": "office lady, short sleeves, white collared blouse, tucked in, gray tight miniskirt, sheer beige pantyhose, black pumps, ",
+          "desc": "爽やかな夏の半袖白ブラウス＋タイトスカートのオフィススタイル。"
+        },
+        {
+          "name": "【OLスーツ】事務服ベストOL（黒ベスト×白ブラウス×リボンタイ×タイトスカ）",
+          "value": "office lady, black office vest, waistcoat, white blouse, neck ribbon, black tight pencil skirt, sheer black pantyhose, black pumps, ",
+          "desc": "銀行・一般事務などで定番のベスト＋リボンタイ＋タイトスカート制服。"
+        },
+        {
+          "name": "【OLスーツ】艶めき秘書OL（黒スーツ×ボルドーサテン×深スリット×30D透け黒）",
+          "value": "office lady, black tailored suit, wine red satin blouse, tight pencil skirt, high side slit, sheer black pantyhose, stiletto heels, red lips, ",
+          "desc": "黒スーツに艶やかなボルドーサテンと深めスリットを合わせた大人の色気OL。"
+        },
+        {
+          "name": "【OLスーツ】残業・着崩しOL（ボタン外し白シャツ×黒タイトスカ×眼鏡外し）",
+          "value": "office lady, white dress shirt, partially unbuttoned shirt, rolled up sleeves, cleavage peek, black tight pencil skirt, sheer black pantyhose, messy hair, ",
+          "desc": "夜のオフィスでジャケットを脱ぎ、胸元のボタンを少し外した無防備な残業スタイル。"
+        },
+        {
+          "name": "【OLスーツ】冬通勤OL（キャメルロングコート×スーツ×80D黒タイツ×パンプス）",
+          "value": "office lady, camel wool coat, open coat, business suit underneath, white blouse, black pencil skirt, opaque black tights, black pumps, scarf, ",
+          "desc": "冬の通勤・外回り向け。コートの前からスーツと黒タイツが覗く定番スタイル。"
+        }
+      ]
+    },
     "トレンド私服（系統別アイテム）": {
       "ガーリー・スナ系・バレエコア": [
         {
@@ -5509,6 +5575,68 @@
       ]
     },
     "JKセット": {
+      "【セット】白シャツ×グレープリーツミニ（王道JKプリセット）": [
+        {
+          "name": "【JKセット】王道夏服（半袖白ワイシャツ×グレープリーツミニ×白アンクル）",
+          "value": "school uniform, short sleeves, white shirt, button up, gray pleated miniskirt, red school ribbon, white ankle socks, black leather loafers, ",
+          "desc": "白ワイシャツ＋グレープリーツミニ＋赤リボン＋白アンクルの鉄板夏スタイル。"
+        },
+        {
+          "name": "【JKセット】清楚王道（長袖白ワイシャツ×グレープリーツミニ×紺ハイソ）",
+          "value": "school uniform, long sleeves, white shirt, button up, gray pleated miniskirt, red school ribbon, dark navy knee socks, black leather loafers, ",
+          "desc": "長袖白ワイシャツ＋グレープリーツミニ＋紺ハイソックスの正統派スタイル。"
+        },
+        {
+          "name": "【JKセット】ベージュカーデ×赤リボン（白ワイシャツ×グレープリーツミニ×紺ハイソ）",
+          "value": "school uniform, beige cardigan, white shirt, red school ribbon, gray pleated miniskirt, dark navy knee socks, black leather loafers, ",
+          "desc": "大人気ベージュカーディガン＋赤リボン＋グレープリーツミニの王道JKコーデ。"
+        },
+        {
+          "name": "【JKセット】紺カーデ×赤ネクタイ（白ワイシャツ×グレープリーツミニ×白ハイソ）",
+          "value": "school uniform, navy cardigan, white shirt, red necktie, gray pleated miniskirt, white knee socks, black leather loafers, ",
+          "desc": "引き締め紺カーデ＋赤ネクタイ＋白ハイソックスの優等生・清楚バランス。"
+        },
+        {
+          "name": "【JKセット】白カーデ×紺リボン（白ワイシャツ×グレープリーツミニ×黒ニーソ）",
+          "value": "school uniform, white cardigan, white shirt, navy school ribbon, gray pleated miniskirt, black thighhighs, black leather loafers, ",
+          "desc": "ふんわり白カーデ＋紺リボン＋黒ニーソ（絶対領域）のフェミニンJK。"
+        },
+        {
+          "name": "【JKセット】グレーカーデ×ゆるネクタイ（白ワイシャツ×グレープリーツミニ×ルーズソックス）",
+          "value": "school uniform, gray cardigan, white shirt, loosened red necktie, gray pleated miniskirt, loose socks, brown leather loafers, ",
+          "desc": "グレーカーデ＋緩めたネクタイ＋白ルーズソックスの今どきギャル寄り着崩し。"
+        },
+        {
+          "name": "【JKセット】黒カーデ×チェックリボン（白ワイシャツ×グレープリーツミニ×黒タイツ）",
+          "value": "school uniform, black cardigan, white shirt, plaid school ribbon, gray pleated miniskirt, opaque black tights, black leather loafers, ",
+          "desc": "黒カーデ＋80D黒タイツで引き締める秋冬の大人っぽJKスタイル。"
+        },
+        {
+          "name": "【JKセット】紺ニットベスト×赤リボン（白ワイシャツ×グレープリーツミニ×紺ハイソ）",
+          "value": "school uniform, navy knit vest, sleeveless sweater, white shirt, red school ribbon, gray pleated miniskirt, dark navy knee socks, black leather loafers, ",
+          "desc": "春秋の定番。白ワイシャツの袖と紺ベストのコントラストが映えるスタイル。"
+        },
+        {
+          "name": "【JKセット】白ニットベスト×紺ネクタイ（白ワイシャツ×グレープリーツミニ×白アンクル）",
+          "value": "school uniform, white knit vest, sleeveless sweater, short sleeves, white shirt, navy necktie, gray pleated miniskirt, white ankle socks, brown leather loafers, ",
+          "desc": "爽やかな白ベスト×半袖白シャツ×グレープリーツミニの初夏コーデ。"
+        },
+        {
+          "name": "【JKセット】紺ブレザー王道（白ワイシャツ×グレープリーツミニ×赤リボン×80D黒タイツ）",
+          "value": "school uniform, navy blazer, white shirt, red school ribbon, gray pleated miniskirt, opaque black tights, black leather loafers, ",
+          "desc": "紺ブレザー＋白ワイシャツ＋グレープリーツミニ＋赤リボン＋黒タイツの冬王道。"
+        },
+        {
+          "name": "【JKセット】紺ブレザー×黒ニーソ（白ワイシャツ×グレープリーツミニ×赤ネクタイ）",
+          "value": "school uniform, navy blazer, white shirt, red necktie, gray pleated miniskirt, black thighhighs, zettai ryouiki, black leather loafers, ",
+          "desc": "ブレザー＋グレープリーツミニ＋黒オーバーニーで絶対領域を強調。"
+        },
+        {
+          "name": "【JKセット】着崩しワイシャツ1枚（第一ボタン開け×グレープリーツミニ×透け黒タイツ）",
+          "value": "school uniform, white shirt, partially unbuttoned shirt, rolled up sleeves, no ribbon, gray pleated miniskirt, sheer black pantyhose, black leather loafers, ",
+          "desc": "リボンなしで第一ボタンを外し、袖を捲った放課後の無防備・ラフな着崩し。"
+        }
+      ],
       "セーラー服詳細": [
         {
           "name": "夏服",

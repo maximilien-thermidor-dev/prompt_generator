@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-  <title>Prompt Generator v11（年齢層別コーデ＆性交拡張・全57種）</title>
+  <title>Prompt Generator v12（JK制服＆OLスーツ大量拡充・全81種）</title>
   <style>
     :root {
       --bg-color: #f1f5f9;
@@ -802,7 +802,7 @@
   <header class="app-header">
     <div class="app-title">
       <span>🎨 Prompt Generator</span>
-      <span class="version-badge">v11 年齢層別・性交拡充</span>
+      <span class="version-badge">v12 JK制服・OLスーツ拡充</span>
     </div>
     <div class="json-loader">
       <input type="text" id="json-url" value="prompts.json" placeholder="prompts.json">
@@ -823,7 +823,7 @@
     <main class="center-pane">
       <div class="center-toolbar">
         <div class="search-input-wrap">
-          <input type="text" id="search-input" placeholder="🔍 全2,030項目から横断検索（例：10代、30代、夕日、パン線、足コキ、正常位...）">
+          <input type="text" id="search-input" placeholder="🔍 全2,054項目から横断検索（例：JK、OL、スーツ、カーディガン、夕日、正常位...）">
           <button id="search-clear" class="search-clear-btn" onclick="clearSearch()">✕</button>
         </div>
         <span id="search-status" class="search-status">読込中...</span>
@@ -954,7 +954,8 @@
       { id: "cosplay", name: "🎭 コスプレ" },
       { id: "erotic", name: "🔥 エロ衣装" },
       { id: "subcul", name: "🖤 地雷・サブカル" },
-      { id: "uniform", name: "🏫 JK制服" }
+      { id: "uniform", name: "🏫 JK制服" },
+      { id: "office", name: "💼 OL・スーツ" }
     ];
 
     const COORD_PRESETS = [
@@ -1724,6 +1725,322 @@
           "long tailored vest", "black sleeveless gilet", "crisp white shirt", "wide black trousers", "leather loafers"
         ]
       }
+,
+      // ===== 🏫 JK制服 拡充プリセット（白ワイシャツ×グレープリーツミニ固定・12種） =====
+      {
+        id: "jk_summer_short_ankle",
+        age: ["teen"],
+        category: "uniform",
+        badge: "🏫 JK・夏シャツ",
+        name: "JK：王道夏服（半袖白ワイシャツ×グレープリーツミニ×赤リボン×白アンクル）",
+        desc: "半袖白ワイシャツ＋グレープリーツミニ＋赤スクールリボン＋白アンクルソックス×黒ローファー。",
+        tags: [
+          "black hair", "high ponytail", "scrunchie", "see-through bangs",
+          "natural makeup", "light blush",
+          "school uniform", "short sleeves", "white shirt", "button up", "red school ribbon", "gray pleated miniskirt", "white ankle socks", "black leather loafers"
+        ]
+      },
+      {
+        id: "jk_long_shirt_navy_socks",
+        age: ["teen"],
+        category: "uniform",
+        badge: "🏫 JK・長袖王道",
+        name: "JK：清楚王道（長袖白ワイシャツ×グレープリーツミニ×赤リボン×紺ハイソ）",
+        desc: "長袖白ワイシャツ1枚＋グレープリーツミニ＋赤リボン＋紺ハイソックスの正統派スタイル。",
+        tags: [
+          "black hair", "long straight hair", "blunt bangs",
+          "natural makeup", "light blush",
+          "school uniform", "long sleeves", "white shirt", "button up", "red school ribbon", "gray pleated miniskirt", "dark navy knee socks", "black leather loafers"
+        ]
+      },
+      {
+        id: "jk_beige_cardigan_ribbon",
+        age: ["teen"],
+        category: "uniform",
+        badge: "🏫 JK・ベージュカーデ",
+        name: "JK：ベージュカーデ×赤リボン（白ワイシャツ×グレープリーツミニ×紺ハイソ）",
+        desc: "王道人気のベージュカーディガン＋赤リボン＋グレープリーツミニ＋紺ハイソックス。",
+        tags: [
+          "brown hair", "medium hair", "half updo", "see-through bangs",
+          "natural makeup", "subtle blush", "glossy pink lips",
+          "school uniform", "beige cardigan", "white shirt", "red school ribbon", "gray pleated miniskirt", "dark navy knee socks", "black leather loafers"
+        ]
+      },
+      {
+        id: "jk_navy_cardigan_tie",
+        age: ["teen"],
+        category: "uniform",
+        badge: "🏫 JK・紺カーデ",
+        name: "JK：紺カーデ×赤ネクタイ（白ワイシャツ×グレープリーツミニ×白ハイソ）",
+        desc: "引き締め紺カーディガン＋赤ネクタイ＋グレープリーツミニ＋白ハイソックスの優等生コーデ。",
+        tags: [
+          "dark brown hair", "inward-curled bob", "see-through bangs",
+          "natural makeup", "light blush",
+          "school uniform", "navy cardigan", "white shirt", "red necktie", "gray pleated miniskirt", "white knee socks", "black leather loafers"
+        ]
+      },
+      {
+        id: "jk_white_cardigan_thighhighs",
+        age: ["teen"],
+        category: "uniform",
+        badge: "🏫 JK・白カーデ×ニーソ",
+        name: "JK：白カーデ×紺リボン（白ワイシャツ×グレープリーツミニ×黒ニーソ）",
+        desc: "ふんわり白カーディガン＋紺スクールリボン＋グレープリーツミニ＋黒オーバーニー（絶対領域）。",
+        tags: [
+          "brown hair", "long wavy hair", "half-up twin tails", "see-through bangs",
+          "aegyo sal", "peach blush", "glossy pink lips",
+          "school uniform", "white cardigan", "white shirt", "navy school ribbon", "gray pleated miniskirt", "black thighhighs", "zettai ryouiki", "black leather loafers"
+        ]
+      },
+      {
+        id: "jk_gray_cardigan_loose",
+        age: ["teen"],
+        category: "uniform",
+        badge: "🏫 JK・ルーズソックス",
+        name: "JK：グレーカーデ×ゆるネクタイ（白ワイシャツ×グレープリーツミニ×ルーズ）",
+        desc: "グレーカーデ＋緩めた赤ネクタイ＋白ルーズソックス×茶ローファーの今どきギャル寄り着崩し。",
+        tags: [
+          "light brown hair", "long layered hair", "loose waves", "face-framing side tendrils",
+          "aegyo sal", "glossy pink lips",
+          "school uniform", "gray cardigan", "white shirt", "loosened red necktie", "gray pleated miniskirt", "loose socks", "brown leather loafers"
+        ]
+      },
+      {
+        id: "jk_black_cardigan_tights",
+        age: ["teen"],
+        category: "uniform",
+        badge: "🏫 JK・黒カーデ×タイツ",
+        name: "JK：黒カーデ×チェックリボン（白ワイシャツ×グレープリーツミニ×80D黒タイツ）",
+        desc: "黒カーディガン＋チェック柄リボン＋グレープリーツミニ＋80D黒タイツの秋冬大人っぽJK。",
+        tags: [
+          "black hair", "shoulder-length hair", "hime cut", "see-through bangs",
+          "natural makeup", "subtle blush",
+          "school uniform", "black cardigan", "white shirt", "plaid school ribbon", "gray pleated miniskirt", "opaque black tights", "black leather loafers"
+        ]
+      },
+      {
+        id: "jk_navy_vest_ribbon",
+        age: ["teen"],
+        category: "uniform",
+        badge: "🏫 JK・紺ベスト",
+        name: "JK：紺ニットベスト×赤リボン（白ワイシャツ×グレープリーツミニ×紺ハイソ）",
+        desc: "春秋の大定番。長袖白ワイシャツ＋紺ニットベスト＋赤リボン＋グレープリーツミニ。",
+        tags: [
+          "black hair", "ponytail", "see-through bangs",
+          "natural makeup", "light blush",
+          "school uniform", "navy knit vest", "sleeveless sweater", "long sleeves", "white shirt", "red school ribbon", "gray pleated miniskirt", "dark navy knee socks", "black leather loafers"
+        ]
+      },
+      {
+        id: "jk_white_vest_summer",
+        age: ["teen"],
+        category: "uniform",
+        badge: "🏫 JK・白ベスト夏",
+        name: "JK：白ニットベスト×紺ネクタイ（半袖白ワイシャツ×グレープリーツミニ×白アンクル）",
+        desc: "爽やかな白ニットベスト＋半袖白ワイシャツ＋紺ネクタイ＋グレープリーツミニの初夏スタイル。",
+        tags: [
+          "dark brown hair", "bob cut", "hairclip", "see-through bangs",
+          "natural makeup", "light blush",
+          "school uniform", "white knit vest", "sleeveless sweater", "short sleeves", "white shirt", "navy necktie", "gray pleated miniskirt", "white ankle socks", "brown leather loafers"
+        ]
+      },
+      {
+        id: "jk_blazer_gray_pleats_tights",
+        age: ["teen"],
+        category: "uniform",
+        badge: "🏫 JK・紺ブレザー冬",
+        name: "JK：紺ブレザー王道冬（白ワイシャツ×グレープリーツミニ×赤リボン×80D黒タイツ）",
+        desc: "紺ブレザー＋白ワイシャツ＋赤リボン＋グレープリーツミニ＋80D黒タイツの王道冬制服。",
+        tags: [
+          "black hair", "long hair", "half updo", "see-through bangs",
+          "natural makeup", "light blush",
+          "school uniform", "navy blazer", "white shirt", "red school ribbon", "gray pleated miniskirt", "opaque black tights", "black leather loafers"
+        ]
+      },
+      {
+        id: "jk_blazer_gray_pleats_thighhighs",
+        age: ["teen"],
+        category: "uniform",
+        badge: "🏫 JK・ブレザー×ニーソ",
+        name: "JK：紺ブレザー×黒ニーソ（白ワイシャツ×グレープリーツミニ×赤ネクタイ）",
+        desc: "紺ブレザー＋白ワイシャツ＋赤ネクタイ＋グレープリーツミニ＋黒オーバーニーの絶対領域スタイル。",
+        tags: [
+          "dark brown hair", "twin tails", "see-through bangs",
+          "aegyo sal", "glossy pink lips",
+          "school uniform", "navy blazer", "white shirt", "red necktie", "gray pleated miniskirt", "black thighhighs", "zettai ryouiki", "black leather loafers"
+        ]
+      },
+      {
+        id: "jk_unbuttoned_after_school",
+        age: ["teen"],
+        category: "uniform",
+        badge: "🏫 JK・放課後着崩し",
+        name: "JK：着崩しワイシャツ1枚（第一ボタン開け×グレープリーツミニ×透け黒タイツ）",
+        desc: "リボンなしで第一ボタンを外し、袖を捲った放課後のラフ＆無防備な白ワイシャツスタイル。",
+        tags: [
+          "brown hair", "messy hair", "low ponytail", "see-through bangs",
+          "light blush", "parted lips",
+          "school uniform", "white shirt", "partially unbuttoned shirt", "rolled up sleeves", "gray pleated miniskirt", "sheer black pantyhose", "black leather loafers"
+        ]
+      },
+
+      // ===== 💼 OL・スーツ プリセット（全12種新設） =====
+      {
+        id: "ol_recruit_black",
+        age: ["jd20s"],
+        category: "office",
+        badge: "💼 OL・新卒リクルート",
+        name: "OL：王道黒リクルートスーツ（白シャツ×タイトスカ×肌色ストッキング）",
+        desc: "清潔感あふれる王道の黒スーツ＋白襟付きシャツ＋タイトスカート＋ベージュストッキング＋黒パンプス。",
+        tags: [
+          "black hair", "sleek low ponytail", "side-swept bangs",
+          "natural makeup", "natural pink lips",
+          "office lady", "black business suit", "tailored jacket", "crisp white collared shirt", "black tight pencil skirt", "sheer beige pantyhose", "black pumps"
+        ]
+      },
+      {
+        id: "ol_navy_glasses",
+        age: ["jd20s", "adult30s"],
+        category: "office",
+        badge: "💼 OL・知的ネイビー",
+        name: "OL：知的ネイビーキャリア（紺スーツ×とろみブラウス×30D透け黒×細眼鏡）",
+        desc: "ネイビースーツ＋白とろみブラウス＋30D透け黒ストッキング＋細フレーム眼鏡の知的美人OL。",
+        tags: [
+          "dark brown hair", "layered medium hair", "side-swept bangs",
+          "elegant makeup", "dusty rose lips", "thin-rimmed glasses",
+          "office lady", "navy business suit", "tailored blazer", "white chiffon blouse", "navy tight pencil skirt", "sheer black pantyhose", "black pumps"
+        ]
+      },
+      {
+        id: "ol_pinstripe_siren",
+        age: ["jd20s", "adult30s"],
+        category: "office",
+        badge: "💼 OL・ピンストライプ",
+        name: "OL：グレーピンストライプ（オフィスサイレン×スリットタイト×ハイヒール）",
+        desc: "細身のグレーピンストライプスーツ＋スリット入りタイトスカート＋黒ストッキング×ピンヒール。",
+        tags: [
+          "black hair", "sleek low ponytail", "center-parted",
+          "winged eyeliner", "red lips", "glasses",
+          "office lady", "gray pinstripe suit", "tailored jacket", "white dress shirt", "tight pencil skirt", "side slit", "sheer black pantyhose", "high heels"
+        ]
+      },
+      {
+        id: "ol_beige_collarless",
+        age: ["jd20s", "adult30s"],
+        category: "office",
+        badge: "💼 OL・ベージュ受付",
+        name: "OL：ベージュノーカラー（受付・営業向け×ボウタイブラウス×パール）",
+        desc: "柔らかく上品なベージュノーカラージャケット＋白ボウタイブラウス＋タイトスカート＋パンプス。",
+        tags: [
+          "brown hair", "inward-curled hair", "half updo", "side-swept bangs",
+          "elegant makeup", "luminous skin", "glossy pink lips",
+          "office lady", "beige collarless jacket", "white bow tie blouse", "beige tight pencil skirt", "sheer beige pantyhose", "beige pumps", "pearl earrings"
+        ]
+      },
+      {
+        id: "ol_pantsuit_handsome",
+        age: ["adult30s"],
+        category: "office",
+        badge: "💼 OL・パンツスーツ",
+        name: "OL：ハンサムパンツスーツ（チャコールJK×黒タートル×スラックス）",
+        desc: "直線シルエットで知性と自立心を演出するキャリアウーマンのパンツスーツスタイル。",
+        tags: [
+          "black hair", "sleek layered short hair", "no bangs",
+          "sharp eyebrows", "dusty rose lips",
+          "office lady", "charcoal gray pantsuit", "sharp tailored blazer", "black turtleneck sweater", "straight slacks", "pointed pumps"
+        ]
+      },
+      {
+        id: "ol_white_pr_suit",
+        age: ["jd20s", "adult30s"],
+        category: "office",
+        badge: "💼 OL・白スーツ広報",
+        name: "OL：白スーツ・華やか広報（白JK×くすみピンクとろみブラウス×タイトスカ）",
+        desc: "明るく華やかな白テーラードスーツ＋くすみピンクのサテンブラウス＋ベージュストッキング。",
+        tags: [
+          "dark brown hair", "long layered hair", "loose waves", "curtain bangs",
+          "elegant makeup", "luminous skin", "rose lips",
+          "office lady", "white business suit", "tailored jacket", "dusty pink silky blouse", "white pencil skirt", "sheer beige pantyhose", "high heels"
+        ]
+      },
+      {
+        id: "ol_shirt_only_idcard",
+        age: ["jd20s", "adult30s"],
+        category: "office",
+        badge: "💼 OL・ジャケット脱ぎ",
+        name: "OL：ジャケット脱ぎ王道（長袖白ワイシャツ×黒タイトスカ×黒ストッキング×ID）",
+        desc: "デスクワーク中の王道スタイル。シャツのラインとタイトスカートの曲線美＋首掛け社員証。",
+        tags: [
+          "black hair", "claw clip updo", "side-swept bangs",
+          "natural makeup", "glossy pink lips",
+          "office lady", "crisp white dress shirt", "tucked in", "black tight pencil skirt", "sheer black pantyhose", "black pumps", "lanyard", "id card"
+        ]
+      },
+      {
+        id: "ol_summer_short_blouse",
+        age: ["jd20s", "adult30s"],
+        category: "office",
+        badge: "💼 OL・夏半袖",
+        name: "OL：夏オフィス（半袖白ブラウス×グレータイトミニ×肌色ストッキング）",
+        desc: "爽やかな夏の半袖白ブラウス＋グレーのタイトスカート＋ベージュストッキング。",
+        tags: [
+          "brown hair", "high ponytail", "see-through bangs",
+          "natural makeup", "coral lip gloss",
+          "office lady", "short sleeves", "white collared blouse", "tucked in", "gray tight miniskirt", "sheer beige pantyhose", "black pumps"
+        ]
+      },
+      {
+        id: "ol_office_vest_uniform",
+        age: ["jd20s", "adult30s"],
+        category: "office",
+        badge: "💼 OL・事務服ベスト",
+        name: "OL：事務服ベスト制服（黒ベスト×白ブラウス×リボンタイ×黒タイトスカ）",
+        desc: "銀行や一般事務で定番のベスト＋リボンタイ＋タイトスカート＋黒ストッキングの制服OL。",
+        tags: [
+          "dark brown hair", "elegant low chignon bun", "side-swept bangs",
+          "natural makeup", "soft pink blush", "natural pink lips",
+          "office lady", "black office vest", "waistcoat", "white blouse", "neck ribbon", "black tight pencil skirt", "sheer black pantyhose", "black pumps"
+        ]
+      },
+      {
+        id: "ol_sexy_secretary",
+        age: ["adult30s"],
+        category: "office",
+        badge: "💼 OL・艶めき秘書",
+        name: "OL：艶めき秘書（黒スーツ×ボルドーサテン×深スリット×30D透け黒）",
+        desc: "黒スーツに艶やかなワインレッドのサテンブラウスと深めスリットを合わせた大人の色気OL。",
+        tags: [
+          "black hair", "long wavy hair", "voluminous swept-back bangs",
+          "elegant makeup", "red lips", "bedroom eyes",
+          "office lady", "black tailored suit", "wine red satin blouse", "tight pencil skirt", "high side slit", "sheer black pantyhose", "stiletto heels"
+        ]
+      },
+      {
+        id: "ol_overtime_unbuttoned",
+        age: ["jd20s", "adult30s"],
+        category: "office",
+        badge: "💼 OL・残業着崩し",
+        name: "OL：残業・着崩し（ボタン外し白シャツ×黒タイトスカ×乱れ髪）",
+        desc: "夜のオフィスでジャケットを脱ぎ、胸元ボタンを少し外して袖を捲った無防備な残業スタイル。",
+        tags: [
+          "dark brown hair", "messy hair", "hair tucked behind ear",
+          "light blush", "tired", "parted lips",
+          "office lady", "white dress shirt", "partially unbuttoned shirt", "rolled up sleeves", "cleavage peek", "black tight pencil skirt", "sheer black pantyhose"
+        ]
+      },
+      {
+        id: "ol_winter_coat_commute",
+        age: ["jd20s", "adult30s"],
+        category: "office",
+        badge: "💼 OL・冬通勤",
+        name: "OL：冬通勤（キャメルロングコート×スーツ×80D黒タイツ×パンプス）",
+        desc: "冬の通勤・外回りスタイル。前を開けたキャメルコートからスーツと80D黒タイツが覗く王道。",
+        tags: [
+          "dark brown hair", "layered medium hair", "side-swept bangs",
+          "elegant makeup", "dusty rose lips",
+          "office lady", "camel wool coat", "open coat", "business suit underneath", "white blouse", "black pencil skirt", "opaque black tights", "black pumps", "scarf"
+        ]
+      }
     ];
 
     // ==========================================
@@ -1988,7 +2305,7 @@
       const heading = document.createElement('div');
       heading.className = 'pane-heading';
       heading.innerHTML = `
-        <span>👗 年齢層別・春夏秋冬コーディネート・プリセット（全57種・一発着せ替え）</span>
+        <span>👗 年齢層別・JK制服＆OLスーツ・春夏秋冬プリセット（全81種・一発着せ替え）</span>
         ${activePresetId ? `<button class="btn-secondary" onclick="clearCoordPreset()">✕ プリセット解除</button>` : ''}
       `;
       container.appendChild(heading);
