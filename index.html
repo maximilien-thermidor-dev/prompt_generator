@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-  <title>Prompt Generator v10（衣装状態＆授乳系・左右分割＆全45種）</title>
+  <title>Prompt Generator v11（年齢層別コーデ＆性交拡張・全57種）</title>
   <style>
     :root {
       --bg-color: #f1f5f9;
@@ -802,7 +802,7 @@
   <header class="app-header">
     <div class="app-title">
       <span>🎨 Prompt Generator</span>
-      <span class="version-badge">v10 状態・授乳拡充</span>
+      <span class="version-badge">v11 年齢層別・性交拡充</span>
     </div>
     <div class="json-loader">
       <input type="text" id="json-url" value="prompts.json" placeholder="prompts.json">
@@ -823,7 +823,7 @@
     <main class="center-pane">
       <div class="center-toolbar">
         <div class="search-input-wrap">
-          <input type="text" id="search-input" placeholder="🔍 全2,013項目から横断検索（例：夕日、パン線、ブラずらし、正常位...）">
+          <input type="text" id="search-input" placeholder="🔍 全2,030項目から横断検索（例：10代、30代、夕日、パン線、足コキ、正常位...）">
           <button id="search-clear" class="search-clear-btn" onclick="clearSearch()">✕</button>
         </div>
         <span id="search-status" class="search-status">読込中...</span>
@@ -941,23 +941,27 @@
 
     // 2. コーディネート・プリセット定義（全37種：まつ毛強調タグ除外・春夏秋冬＋部屋着＋水着＋コスプレ）
     const COORD_TABS = [
-      { id: "all", name: "すべて (45)" },
-      { id: "spring", name: "🌸 春 (5)" },
-      { id: "summer", name: "🌻 夏 (5)" },
-      { id: "autumn", name: "🍁 秋 (5)" },
-      { id: "winter", name: "❄️ 冬 (5)" },
-      { id: "room", name: "🏠 部屋着 (3)" },
-      { id: "sport", name: "🏊 水着・スポーツ (3)" },
-      { id: "cosplay", name: "🎭 コスプレ (5)" },
-      { id: "erotic", name: "🔥 エロ衣装 (8)" },
-      { id: "subcul", name: "🖤 地雷・サブカル (3)" },
-      { id: "uniform", name: "🏫 JK制服 (3)" }
+      { id: "all", name: "すべて" },
+      { id: "teen", name: "👧 10代・JC/JK", isAge: true },
+      { id: "jd20s", name: "👩 20代・JD", isAge: true },
+      { id: "adult30s", name: "💄 30〜40代・大人", isAge: true },
+      { id: "spring", name: "🌸 春" },
+      { id: "summer", name: "🌻 夏" },
+      { id: "autumn", name: "🍁 秋" },
+      { id: "winter", name: "❄️ 冬" },
+      { id: "room", name: "🏠 部屋着" },
+      { id: "sport", name: "🏊 水着・スポーツ" },
+      { id: "cosplay", name: "🎭 コスプレ" },
+      { id: "erotic", name: "🔥 エロ衣装" },
+      { id: "subcul", name: "🖤 地雷・サブカル" },
+      { id: "uniform", name: "🏫 JK制服" }
     ];
 
     const COORD_PRESETS = [
       // ===== 🌸 春コーデ（5種） =====
       {
         id: "spring_french_girly",
+        age: ["teen", "jd20s"],
         category: "spring",
         badge: "🌸 春・フレガリ",
         name: "春：フレンチガーリー（ビッグ襟×黒カーデ×メリージェーン）",
@@ -970,6 +974,7 @@
       },
       {
         id: "spring_korean_street",
+        age: ["teen", "jd20s"],
         category: "spring",
         badge: "🌸 春・韓スト",
         name: "春：韓国ストリート（短丈ジップパーカー×ワイドカーゴ）",
@@ -982,6 +987,7 @@
       },
       {
         id: "spring_ballet_wish",
+        age: ["teen", "jd20s"],
         category: "spring",
         badge: "🌸 春・バレエコア",
         name: "春：バレエコア＆ウィッシュコア（オフショル×バルーンミニ）",
@@ -994,6 +1000,7 @@
       },
       {
         id: "spring_tanshoku_mori",
+        age: ["teen", "jd20s"],
         category: "spring",
         badge: "🌸 春・淡色森ガール",
         name: "春：淡色女子＆令和森ガール（レースブラウス×かぎ針ベスト）",
@@ -1006,6 +1013,7 @@
       },
       {
         id: "spring_denim_casual",
+        age: ["teen", "jd20s"],
         category: "spring",
         badge: "🌸 春・王道カジュアル",
         name: "春：王道デート（デニムジャケット×花柄ミニワンピ）",
@@ -1020,6 +1028,7 @@
       // ===== 🌻 夏コーデ（5種） =====
       {
         id: "summer_suna_kei",
+        age: ["jd20s"],
         category: "summer",
         badge: "🌻 夏・スナ系",
         name: "夏：スナ系大人甘め（パフ袖ブラウス×マーメイド）",
@@ -1032,6 +1041,7 @@
       },
       {
         id: "summer_blokecore",
+        age: ["teen", "jd20s"],
         category: "summer",
         badge: "🌻 夏・ブロークコア",
         name: "夏：ブロークコア（サッカーゲームシャツ×プリーツミニ）",
@@ -1044,6 +1054,7 @@
       },
       {
         id: "summer_y2k_gyaru",
+        age: ["teen", "jd20s"],
         category: "summer",
         badge: "🌻 夏・Y2Kギャル",
         name: "夏：Y2K＆令和ギャル（ちびT×デニムショーパン×厚底サンダル）",
@@ -1056,6 +1067,7 @@
       },
       {
         id: "summer_korean_onni",
+        age: ["jd20s", "adult30s"],
         category: "summer",
         badge: "🌻 夏・韓国オンニ",
         name: "夏：きれいめ韓国お姉さん（ノースリリブ×ハイウエストデニム）",
@@ -1068,6 +1080,7 @@
       },
       {
         id: "summer_white_sundress",
+        age: ["teen", "jd20s"],
         category: "summer",
         badge: "🌻 夏・清楚リゾート",
         name: "夏：清楚リゾート（白キャミワンピース×麦わら帽子）",
@@ -1082,6 +1095,7 @@
       // ===== 🍁 秋コーデ（5種） =====
       {
         id: "autumn_tweed_girly",
+        age: ["teen", "jd20s"],
         category: "autumn",
         badge: "🍁 秋・フレガリ量産",
         name: "秋：ツイードセットアップ（ノーカラーJK×ミニ×ベレー帽）",
@@ -1094,6 +1108,7 @@
       },
       {
         id: "autumn_kireime_trench",
+        age: ["jd20s", "adult30s"],
         category: "autumn",
         badge: "🍁 秋・きれいめ王道",
         name: "秋：きれいめカジュアル（ショートトレンチ×タートル×スラックス）",
@@ -1106,6 +1121,7 @@
       },
       {
         id: "autumn_leather_street",
+        age: ["teen", "jd20s"],
         category: "autumn",
         badge: "🍁 秋・韓スト辛口",
         name: "秋：韓国ストリート（黒レザーブルゾン×ラインスウェット）",
@@ -1118,6 +1134,7 @@
       },
       {
         id: "autumn_office_siren",
+        age: ["jd20s", "adult30s"],
         category: "autumn",
         badge: "🍁 秋・サイレン系",
         name: "秋：ギークシック／オフィスサイレン（細眼鏡×総レースタイツ）",
@@ -1130,6 +1147,7 @@
       },
       {
         id: "autumn_vintage_check",
+        age: ["teen", "jd20s"],
         category: "autumn",
         badge: "🍁 秋・古着シティガール",
         name: "秋：古着アメカジ（オーバーサイズチェックシャツ×デニムミニ）",
@@ -1144,6 +1162,7 @@
       // ===== ❄️ 冬コーデ（5種） =====
       {
         id: "winter_suna_boots",
+        age: ["jd20s"],
         category: "winter",
         badge: "❄️ 冬・真冬鉄則",
         name: "冬：スナ系デート（ファー襟コート×フェイクタイツ×ロングブーツ）",
@@ -1156,6 +1175,7 @@
       },
       {
         id: "winter_shaggy_boots",
+        age: ["teen", "jd20s"],
         category: "winter",
         badge: "❄️ 冬・淡色デート",
         name: "冬：淡色女子（シャギーニット×ショートブーツ×80D茶タイツ）",
@@ -1168,6 +1188,7 @@
       },
       {
         id: "winter_korean_down",
+        age: ["teen", "jd20s"],
         category: "winter",
         badge: "❄️ 冬・韓スト防寒",
         name: "冬：韓国カジュアル（ショートダウン×ワイドデニム×ムートン）",
@@ -1180,6 +1201,7 @@
       },
       {
         id: "winter_cape_girly",
+        age: ["teen", "jd20s"],
         category: "winter",
         badge: "❄️ 冬・甘クラシック",
         name: "冬：甘クラシックガーリー（白ケープコート×白タイツ×メリージェーン）",
@@ -1192,6 +1214,7 @@
       },
       {
         id: "winter_knit_onepiece",
+        age: ["jd20s", "adult30s"],
         category: "winter",
         badge: "❄️ 冬・モテニットワンピ",
         name: "冬：ボディライン強調（タートルニットワンピ×ロングブーツ）",
@@ -1206,6 +1229,7 @@
       // ===== 🏠 部屋着・リラックス（3種新設） =====
       {
         id: "room_fluffy_pajamas",
+        age: ["teen", "jd20s"],
         category: "room",
         badge: "🏠 部屋着・パジャマ",
         name: "部屋着：もこもこパステルパジャマ（ジェラピケ風）",
@@ -1218,6 +1242,7 @@
       },
       {
         id: "room_boyfriend_shirt",
+        age: ["jd20s", "adult30s"],
         category: "room",
         badge: "🏠 部屋着・彼シャツ",
         name: "部屋着：彼シャツ（オーバーサイズ白ワイシャツ1枚）",
@@ -1230,6 +1255,7 @@
       },
       {
         id: "room_cami_shorts",
+        age: ["teen", "jd20s"],
         category: "room",
         badge: "🏠 部屋着・夏ラフ",
         name: "部屋着：キャミソール＆ラインショーパン（無防備ラフ）",
@@ -1244,6 +1270,7 @@
       // ===== 🏊 水着・スポーツ（3種新設） =====
       {
         id: "sport_frill_bikini",
+        age: ["teen", "jd20s"],
         category: "sport",
         badge: "🏊 水着・リゾート",
         name: "水着：パステルフリルビキニ（ビーチ・プール）",
@@ -1256,6 +1283,7 @@
       },
       {
         id: "sport_competition_swim",
+        age: ["teen", "jd20s"],
         category: "sport",
         badge: "🏊 水着・競泳/スク水",
         name: "水着：光沢ハイレグ競泳水着（屋内プール）",
@@ -1268,6 +1296,7 @@
       },
       {
         id: "sport_pilates_athleisure",
+        age: ["jd20s", "adult30s"],
         category: "sport",
         badge: "🧘‍♀️ アスレジャー",
         name: "スポーツ：ピラティス・アスレジャー（ブラトップ×レギンス）",
@@ -1282,6 +1311,7 @@
       // ===== 🎭 コスプレ（5種新設） =====
       {
         id: "cosplay_maid_classic",
+        age: ["teen", "jd20s"],
         category: "cosplay",
         badge: "🎭 コスプレ・メイド",
         name: "コスプレ：ミニスカ・フレンチメイド（王道フルセット）",
@@ -1294,6 +1324,7 @@
       },
       {
         id: "cosplay_bunny_girl",
+        age: ["jd20s", "adult30s"],
         category: "cosplay",
         badge: "🎭 コスプレ・バニー",
         name: "コスプレ：王道バニーガール（黒レオタード×網タイツ）",
@@ -1306,6 +1337,7 @@
       },
       {
         id: "cosplay_pink_nurse",
+        age: ["jd20s", "adult30s"],
         category: "cosplay",
         badge: "🎭 コスプレ・ナース",
         name: "コスプレ：ミニスカナース（ピンク白衣×聴診器）",
@@ -1318,6 +1350,7 @@
       },
       {
         id: "cosplay_china_dress",
+        age: ["jd20s", "adult30s"],
         category: "cosplay",
         badge: "🎭 コスプレ・チャイナ",
         name: "コスプレ：王道ロングチャイナドレス（深スリット×お団子）",
@@ -1330,6 +1363,7 @@
       },
       {
         id: "cosplay_miko",
+        age: ["teen", "jd20s"],
         category: "cosplay",
         badge: "🎭 コスプレ・巫女",
         name: "コスプレ：正統派・巫女装束（白衣×緋袴×黒髪ロング）",
@@ -1344,6 +1378,7 @@
       // ===== 🔥 エロ衣装（8種新設） =====
       {
         id: "erotic_sheer_babydoll",
+        age: ["jd20s", "adult30s"],
         category: "erotic",
         badge: "🔥 透けベビードール",
         name: "エロ衣装：スケスケ白ベビードール（レース×ガーター）",
@@ -1356,6 +1391,7 @@
       },
       {
         id: "erotic_micro_bikini",
+        age: ["jd20s"],
         category: "erotic",
         badge: "🔥 極小マイクロ",
         name: "エロ衣装：極小マイクロビキニ（紐×高露出）",
@@ -1368,6 +1404,7 @@
       },
       {
         id: "erotic_naked_ribbon",
+        age: ["teen", "jd20s"],
         category: "erotic",
         badge: "🔥 裸リボン",
         name: "エロ衣装：裸リボン（赤いプレゼントリボン巻き）",
@@ -1380,6 +1417,7 @@
       },
       {
         id: "erotic_naked_scarf",
+        age: ["teen", "jd20s"],
         category: "erotic",
         badge: "🔥 裸マフラー",
         name: "エロ衣装：裸マフラー＆ニーソ（冬の無防備エロ）",
@@ -1392,6 +1430,7 @@
       },
       {
         id: "erotic_bodystocking",
+        age: ["jd20s", "adult30s"],
         category: "erotic",
         badge: "🔥 全身網タイツ",
         name: "エロ衣装：全身網タイツ（ボディストッキング×ハイヒール）",
@@ -1404,6 +1443,7 @@
       },
       {
         id: "erotic_bondage_latex",
+        age: ["jd20s", "adult30s"],
         category: "erotic",
         badge: "🔥 ボンデージ",
         name: "エロ衣装：黒エナメル・ボンデージ（ハーネス×首輪×ニーハイブーツ）",
@@ -1416,6 +1456,7 @@
       },
       {
         id: "erotic_open_lingerie",
+        age: ["jd20s", "adult30s"],
         category: "erotic",
         badge: "🔥 穴あき・オープン",
         name: "エロ衣装：オープンカップ＆穴あきショーツ（黒レース）",
@@ -1428,6 +1469,7 @@
       },
       {
         id: "erotic_heart_china",
+        age: ["jd20s", "adult30s"],
         category: "erotic",
         badge: "🔥 エロチャイナ",
         name: "エロ衣装：胸開きエロチャイナ（ハートくり抜き×深スリット）",
@@ -1442,6 +1484,7 @@
       // ===== 🖤 地雷・サブカル（3種） =====
       {
         id: "subcul_jirai",
+        age: ["teen", "jd20s"],
         category: "subcul",
         badge: "🖤 地雷系・王道",
         name: "地雷系（黒×ピンクフリル＋姫カットツイン×超厚底）",
@@ -1454,6 +1497,7 @@
       },
       {
         id: "subcul_tenshi",
+        age: ["teen", "jd20s"],
         category: "subcul",
         badge: "🩵 天使界隈",
         name: "天使界隈・水色界隈（ビッグジャージ×レッグカバー）",
@@ -1466,6 +1510,7 @@
       },
       {
         id: "subcul_taisho_roman",
+        age: ["jd20s"],
         category: "subcul",
         badge: "👘 和洋折衷",
         name: "和洋折衷・大正ロマン（アンティーク羽織×レース×袴ブーツ）",
@@ -1480,6 +1525,7 @@
       // ===== 🏫 JK制服（3種） =====
       {
         id: "uniform_summer",
+        age: ["teen"],
         category: "uniform",
         badge: "🏫 夏制服",
         name: "JK夏服（半袖白セーラー×プリーツミニ×白アンクル）",
@@ -1492,6 +1538,7 @@
       },
       {
         id: "uniform_spring_autumn",
+        age: ["teen"],
         category: "uniform",
         badge: "🏫 春秋制服",
         name: "JK春秋（ベージュカーデ×ゆる赤ネクタイ×紺ハイソ）",
@@ -1504,6 +1551,7 @@
       },
       {
         id: "uniform_winter",
+        age: ["teen"],
         category: "uniform",
         badge: "🏫 冬制服",
         name: "JK冬服（紺ブレザー×赤リボン×チェックミニ×80D黒タイツ）",
@@ -1512,6 +1560,168 @@
           "black hair", "medium hair", "half updo", "see-through bangs",
           "natural makeup", "light blush",
           "school uniform", "navy blazer", "white shirt", "button up", "red school ribbon", "plaid miniskirt", "opaque black tights", "black leather loafers", "scarf"
+        ]
+      }
+,
+      // ===== 👧 10代・JC/JK 追加プリセット（3種） =====
+      {
+        id: "teen_wishcore_summer",
+        age: ["teen"],
+        category: "summer",
+        badge: "👧 10代・ウィッシュコア",
+        name: "10代：ウィッシュコア（水色シアー×レースキャミ×星モチーフ）",
+        desc: "白×パステル水色×星・羽モチーフ。カチモリヘアとチュール重ね着で儚く盛るティーン最新トレンド。",
+        tags: [
+          "black hair", "spiky bun", "star hairpins", "see-through bangs",
+          "aegyo sal", "glossy pink lips",
+          "light blue sheer shirt", "white lace camisole", "denim miniskirt", "tulle overlay", "white lace socks", "silver sneakers"
+        ]
+      },
+      {
+        id: "teen_ryousan_live",
+        age: ["teen", "jd20s"],
+        category: "spring",
+        badge: "👧 10代・量産型",
+        name: "10代：量産型・推し活参戦服（ビッグ襟×サス付きミニ×厚底）",
+        desc: "白ビッグカラーフリルブラウス＋推し色リボン＋黒サス付きミニ＋白レース靴下×厚底ローファー。",
+        tags: [
+          "dark brown hair", "half-up twin tails", "large hair ribbon", "see-through bangs",
+          "aegyo sal", "peach blush", "glossy pink lips",
+          "white big collar frilled blouse", "pastel pink ribbon tie", "black suspender miniskirt", "white lace socks", "platform loafers"
+        ]
+      },
+      {
+        id: "teen_casual_mall",
+        age: ["teen"],
+        category: "spring",
+        badge: "👧 10代・王道カジュアル",
+        name: "10代：王道休日カジュアル（Gジャン×ロゴT×カーゴミニ）",
+        desc: "地元モールや映画デート向けのGU・WEGO定番コーデ。動きやすさと今っぽさを両立。",
+        tags: [
+          "dark brown hair", "half updo", "hairclip", "see-through bangs",
+          "natural makeup", "light blush", "natural pink lips",
+          "oversized denim jacket", "white logo t-shirt", "black cargo miniskirt", "striped crew socks", "white sneakers"
+        ]
+      },
+
+      // ===== 👩 20代・JD 追加プリセット（3種） =====
+      {
+        id: "jd_normcore_campus",
+        age: ["jd20s"],
+        category: "spring",
+        badge: "👩 20代・ノームコア",
+        name: "20代JD：王道ノームコア通学（無地スウェット×ワイドデニム）",
+        desc: "キャンパスシェア2位（24%層）。1限講義や通常通学のミニマルなワンツーコーデ＋伊達メガネ。",
+        tags: [
+          "dark brown hair", "claw clip updo", "see-through bangs",
+          "natural makeup", "glasses", "matte lips",
+          "plain oversized sweatshirt", "wide-leg blue jeans", "white ribbed crew socks", "sneakers", "canvas tote bag"
+        ]
+      },
+      {
+        id: "jd_trad_preppy",
+        age: ["jd20s"],
+        category: "autumn",
+        badge: "👩 20代・トラッド",
+        name: "20代JD：トラッド・プレッピー（紺ブレ×ストライプ×ローファー）",
+        desc: "金ボタン紺ブレザー＋ストライプシャツ＋チェックプリーツ＋紺ハイソックス×革ローファー。",
+        tags: [
+          "brown hair", "layered medium hair", "side-swept bangs",
+          "natural makeup", "dusty rose lips",
+          "navy blazer with gold buttons", "striped dress shirt", "plaid pleated skirt", "navy knee-high socks", "leather loafers"
+        ]
+      },
+      {
+        id: "jd_dark_academia",
+        age: ["jd20s"],
+        category: "autumn",
+        badge: "👩 20代・ダークアカデミア",
+        name: "20代JD：ダークアカデミア（ツイードJK×タートル×チェックロング）",
+        desc: "欧州古典書斎風の知的レイヤード。ブラウンツイード×80Dこげ茶タイツ×オックスフォード靴。",
+        tags: [
+          "black hair", "low ponytail", "center-parted",
+          "brown eyeshadow", "matte lips",
+          "brown tweed jacket", "dark turtleneck sweater", "plaid long skirt", "dark brown tights", "leather shoes"
+        ]
+      },
+
+      // ===== 💄 30〜40代・大人 プリセット（6種新設） =====
+      {
+        id: "adult_cute_bow",
+        age: ["adult30s"],
+        category: "spring",
+        badge: "💄 30〜40代・大人可愛い",
+        name: "30〜40代：大人可愛い（とろみボウタイ×フレアロング×低めシニヨン）",
+        desc: "甘さを上品なとろみ素材とミディ丈で抑えた愛され大人スタイル。ふんわり斜め流し＋低めシニヨン。",
+        tags: [
+          "dark brown hair", "elegant low chignon bun", "side-swept bangs",
+          "elegant makeup", "luminous skin", "dusty rose lips",
+          "elegant bow-tie chiffon blouse", "dusty rose blouse", "flared midi skirt", "sheer beige pantyhose", "pumps", "pearl earrings"
+        ]
+      },
+      {
+        id: "adult_clean_natural",
+        age: ["adult30s"],
+        category: "summer",
+        badge: "💄 30〜40代・清楚ナチュラル",
+        name: "30〜40代：清楚ナチュラル（白リネンシャツ×ワイドパンツ×丸みボブ）",
+        desc: "自然体で清潔感のあるヘルシー＆洗練カジュアル。耳掛けショートボブ＋水光ツヤ肌。",
+        tags: [
+          "dark brown hair", "rounded short bob", "ear tucked hair", "side-swept bangs",
+          "natural makeup", "dewy skin", "natural pink lips",
+          "crisp white linen shirt", "beige wide-leg trousers", "slim leather belt", "leather loafers", "thin gold chain necklace"
+        ]
+      },
+      {
+        id: "adult_feminine_satin",
+        age: ["adult30s"],
+        category: "autumn",
+        badge: "💄 30〜40代・艶フェミニン",
+        name: "30〜40代：華やかフェミニン（Vネックリブ×艶サテンロング）",
+        desc: "大人の色気と艶感を素材コントラストで引き出すフェミニン。かきあげ流し×くびれミディ。",
+        tags: [
+          "dark brown hair", "layered medium hair", "voluminous swept-back bangs",
+          "elegant makeup", "luminous skin", "rose lips",
+          "v-neck ribbed knit", "wine red sweater", "glossy satin midi skirt", "sheer black tights", "pointed ankle boots"
+        ]
+      },
+      {
+        id: "adult_soft_elegant",
+        age: ["adult30s"],
+        category: "winter",
+        badge: "💄 30〜40代・正統派美人",
+        name: "30〜40代：正統派ソフトエレガント（ノーカラーコート×タイトワンピ）",
+        desc: "品格と余裕を感じさせる上質な王道美人スタイル。キャメルコート＋パール＋シアーストッキング。",
+        tags: [
+          "black hair", "sleek straight medium hair", "side-swept bangs",
+          "elegant makeup", "arched eyebrows", "rose lips",
+          "tailored collarless wool coat", "camel coat", "knee-length sheath dress", "sheer pantyhose", "pumps", "pearl necklace"
+        ]
+      },
+      {
+        id: "adult_cool_career",
+        age: ["adult30s"],
+        category: "autumn",
+        badge: "💄 30〜40代・クール美人",
+        name: "30〜40代：クール・ハンサム（テーラードJK×黒タートル×タイトポニー）",
+        desc: "直線的シルエットで知性と自立心を演出するキャリア美人スタイル。前髪なしタイトローポニー。",
+        tags: [
+          "black hair", "sleek low ponytail", "center-parted", "no bangs",
+          "sharp eyebrows", "red lips",
+          "sharp tailored blazer", "charcoal gray jacket", "black turtleneck sweater", "wide-leg slacks", "pointed leather boots"
+        ]
+      },
+      {
+        id: "adult_mode_gilet",
+        age: ["adult30s"],
+        category: "spring",
+        badge: "💄 30〜40代・大人モード",
+        name: "30〜40代：大人モード（ロングジレ×モノトーン×ハンサムショート）",
+        desc: "骨格を活かしたエッジの効いたクリエイター系大人モード。ハンサムショート＋大ぶりシルバー。",
+        tags: [
+          "black hair", "sleek layered short hair", "no bangs",
+          "matte lips", "sharp eyebrows",
+          "long tailored vest", "black sleeveless gilet", "crisp white shirt", "wide black trousers", "leather loafers"
         ]
       }
     ];
@@ -1778,17 +1988,27 @@
       const heading = document.createElement('div');
       heading.className = 'pane-heading';
       heading.innerHTML = `
-        <span>👗 春夏秋冬コーディネート・プリセット（一発着せ替え）</span>
+        <span>👗 年齢層別・春夏秋冬コーディネート・プリセット（全57種・一発着せ替え）</span>
         ${activePresetId ? `<button class="btn-secondary" onclick="clearCoordPreset()">✕ プリセット解除</button>` : ''}
       `;
       container.appendChild(heading);
 
+      const filterPresets = (tabId) => {
+        if (tabId === 'all') return COORD_PRESETS;
+        const tabDef = COORD_TABS.find(t => t.id === tabId);
+        if (tabDef && tabDef.isAge) {
+          return COORD_PRESETS.filter(p => Array.isArray(p.age) && p.age.includes(tabId));
+        }
+        return COORD_PRESETS.filter(p => p.category === tabId);
+      };
+
       const tabsEl = document.createElement('div');
       tabsEl.className = 'preset-tabs';
       COORD_TABS.forEach(tab => {
+        const count = filterPresets(tab.id).length;
         const btn = document.createElement('span');
         btn.className = `preset-tab ${tab.id === currentPresetTab ? 'active' : ''}`;
-        btn.textContent = tab.name;
+        btn.textContent = `${tab.name} (${count})`;
         btn.addEventListener('click', () => {
           currentPresetTab = tab.id;
           renderCenterPane();
@@ -1799,9 +2019,7 @@
 
       const gridEl = document.createElement('div');
       gridEl.className = 'preset-grid';
-      const filtered = currentPresetTab === 'all'
-        ? COORD_PRESETS
-        : COORD_PRESETS.filter(p => p.category === currentPresetTab);
+      const filtered = filterPresets(currentPresetTab);
 
       filtered.forEach(preset => {
         const isSelected = preset.id === activePresetId;
