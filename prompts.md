@@ -404,7 +404,7 @@
       ]
     }
   },
-  "3. 動作・ポーズ": {
+  "3. 基本ポーズ・日常・グラビア": {
     "基本姿勢（立ち・座り・寝転び）": {
       "立ち・動き": [
         {
@@ -1134,8 +1134,10 @@
           "value": "seductive pose, "
         }
       ]
-    },
-    "【自分でする】能動・セルフアクション": {
+    }
+  },
+  "4. 脱衣・セルフ＆受動アクション": {
+    "【自分でする】能動・セルフ＆脱衣": {
       "自分の胸・乳首を触る": [
         {
           "name": "自分で胸を揉む（片手）",
@@ -1451,11 +1453,6 @@
           "desc": "ストッキングやタイツを太もも〜膝へと脱ぎ下ろす動作。"
         },
         {
-          "name": "靴下・ニーソの履き口を掴んで脱ぎ下ろす",
-          "value": "pulling down thighhighs, taking off socks, ",
-          "desc": "座って靴下やニーハイを足先に向かって脱ぐ動作。"
-        },
-        {
           "name": "水着・ビキニの紐を解く（首・腰）",
           "value": "untying bikini, pulling bikini string, taking off swimsuit, ",
           "desc": "ビキニの首元やサイドの紐を引っ張って解く挑発的動作。"
@@ -1660,7 +1657,7 @@
       ]
     }
   },
-  "4. セックス・奉仕": {
+  "5. セックス・奉仕": {
     "フェラ・口奉仕（オーラル）": {
       "基本・体勢": [
         {
@@ -2525,7 +2522,7 @@
       ]
     }
   },
-  "5. 性癖・プレイ": {
+  "6. 性癖・プレイ": {
     "フェチ・透け・ライン（服装＆身体）": {
       "ブラ透け・乳首浮き・上半身フェチ": [
         {
@@ -3201,7 +3198,7 @@
       ]
     }
   },
-  "6. 体の造形": {
+  "7. 体の造形": {
     "おっぱい": {
       "サイズ（カップ目安）": [
         {
@@ -3652,263 +3649,276 @@
       ]
     }
   },
-  "7. 頭部（髪・瞳・表情）": {
-    "髪型": {
-      "【セット】髪型プリセット（王道・清楚・トレンド）": [
+  "8. 髪型・ヘアスタイル": {
+    "【JKリアル定番15選】比率ベース黄金セット": {
+      "Tier 1：教室の主役・超定番（計52%）": [
         {
-          "name": "【セット】王道黒髪ロングストレート（ぱっつん・清楚）",
-          "value": "black hair, long hair, straight hair, blunt bangs, sleek hair, ",
-          "desc": "最も王道な黒髪ストレートロング。清楚・JK・和装に万能。"
+          "name": "P01：王道清楚セミロング（片耳かけ・12%）",
+          "value": "chest-length semi-long black hair, low layers, hair tucked behind one ear, see-through bangs, sheer side bangs, silky hair, ",
+          "desc": "最頻値（12%）。胸上セミロング×王道シースルー×片耳かけストレートの清楚王道。"
         },
         {
-          "name": "【セット】艶やかダークブラウン・ロングゆる巻き（お姉さん）",
-          "value": "dark brown hair, long hair, loose waves, swept bangs, face-framing side tendrils, ",
-          "desc": "柔らかく大人っぽいお姉さん系ロングウェーブ。"
+          "name": "P02：切りっぱなし外ハネボブ（11%）",
+          "value": "shoulder-length blunt bob, tassel bob, flipped ends, see-through blunt bangs, thin face-framing strands, dark blue-black hair, semi-wet hair, ",
+          "desc": "人気2位（11%）。あご下〜肩上の切りっぱなし外ハネボブ×軽めオイル束感。"
         },
         {
-          "name": "【セット】透明感シースルー・内巻きワンカールボブ",
-          "value": "brown hair, bob cut, inward-curled bob, see-through bangs, ",
-          "desc": "可愛さと清楚さを両立する定番ワンカールボブ。"
+          "name": "P03：韓国風くびれミディ（10%）",
+          "value": "collarbone-length layered medium hair, flipped ends, korean style hair, wispy see-through bangs, face-framing layers, dark blue-black hair, ",
+          "desc": "人気3位（10%）。鎖骨ミディアム×くびれレイヤー×顔周りレイヤーの小顔スタイル。"
         },
         {
-          "name": "【セット】軽やか外ハネ切りっぱなしボブ（今どき）",
-          "value": "dark brown hair, blunt bob, chin-length bob, flipped ends, see-through bangs, ",
-          "desc": "今どきのこなれ感が出る切りっぱなし外ハネボブ。"
+          "name": "P04：王道スクール・ハーフアップ（10%）",
+          "value": "chest-length semi-long black hair, half updo, black hair tie, diagonally swept see-through bangs, sheer side bangs, smooth hair, ",
+          "desc": "人気4位（10%）。胸上セミロング×シースルー流し×黒ゴムの定番ハーフアップ。"
         },
         {
-          "name": "【セット】韓国風くびれミディ（小顔・おくれ毛）",
-          "value": "brown hair, layered medium hair, flipped ends, korean style hair, see-through bangs, face-framing side tendrils, ",
-          "desc": "顔周りにレイヤーが入った小顔効果抜群の韓国ミディアム。"
-        },
-        {
-          "name": "【セット】女神巻きロング（ヨシンモリ・華やか）",
-          "value": "dark brown hair, long layered hair, voluminous waves, curtain bangs, ",
-          "desc": "大きなS字カールが華やかな韓国美人系ロング。"
-        },
-        {
-          "name": "【セット】清楚ハーフアップ（お嬢様・リボン映え）",
-          "value": "black hair, medium hair, half updo, straight hair, see-through bangs, ",
-          "desc": "お嬢様感・優等生感のある上品なハーフアップ。"
-        },
-        {
-          "name": "【セット】爽やかハイポニーテール（うなじ見せ）",
-          "value": "black hair, high ponytail, see-through bangs, stray hairs on neck, ",
-          "desc": "うなじが映える元気でスポーティな高めポニーテール。"
-        },
-        {
-          "name": "【セット】ゆるふわローポニー（大人可愛い・おくれ毛）",
-          "value": "brown hair, low ponytail, loose waves, face-framing side tendrils, swept bangs, ",
-          "desc": "落ち着いた優しさと色気のある低めポニーテール。"
-        },
-        {
-          "name": "【セット】元気ショートボブ（耳掛け・ボーイッシュ可愛い）",
-          "value": "dark brown hair, short hair, ear tucked hair, parted bangs, light airy hair, ",
-          "desc": "首筋がすっきり見える爽やかな耳掛けショート。"
-        },
-        {
-          "name": "【セット】大人ワンレン・かきあげロング（クール・色気）",
-          "value": "black hair, long hair, swept-back hair, center-parted, no bangs, mature look, ",
-          "desc": "前髪なしの大人っぽいワンレンロング。OLやクール系に最適。"
-        },
-        {
-          "name": "【セット】丸みマッシュショート（中性・小顔可愛い）",
-          "value": "dark brown hair, short hair, mushroom cut, rounded bob, see-through bangs, ",
-          "desc": "丸みのある柔らかなシルエットの小顔ショート。"
-        },
-        {
-          "name": "【セット】ウルフ・ハッシュカット（こなれ・サブカル）",
-          "value": "black hair, wolf cut, hush cut, medium hair, layered hair, wispy bangs, ",
-          "desc": "襟足長めで軽やかな今どきのウルフカット。"
-        },
-        {
-          "name": "【セット】艶やかストレートミディ（清楚・お嬢様）",
-          "value": "dark brown hair, medium hair, straight hair, parted bangs, neat hair, ",
-          "desc": "肩下の落ち着いた王道ストレートミディアム。"
+          "name": "P05：美髪ストレートロング（9%）",
+          "value": "long straight jet-black hair, sleek hair, blunt bangs at eyelash line, thin straight face-framing strands, shiny hair, ",
+          "desc": "人気5位（9%）。縮毛矯正風の面が整った黒髪ロング×目元ギリぱっつん×細め触覚。"
         }
       ],
-      "【セット】髪型プリセット（ガーリー・地雷・無防備）": [
+      "Tier 2：必ず複数人いる定番（計33%）": [
         {
-          "name": "【セット】王道ツインテール（高め・アイドル/小悪魔）",
-          "value": "brown hair, high twin tails, wavy hair, see-through bangs, ",
-          "desc": "アイドルや小悪魔系にぴったりなボリュームツインテール。"
+          "name": "P06：活発ポニーテール（ミドル〜高め・8%）",
+          "value": "high ponytail, mid ponytail, black hair, black hair tie, wispy bangs, light curled tendrils, ",
+          "desc": "定番（8%）。ミドル〜高めの元気なポニーテール×ゆるカール触覚。"
         },
         {
-          "name": "【セット】地雷系・姫カットツインテール（黒髪ぱっつん）",
-          "value": "black hair, twin tails, hime cut, blunt bangs, ",
-          "desc": "地雷系・サブカル・ゴス系に鉄板の姫カットツインテ。"
+          "name": "P07：まるっと内巻きショートボブ（7%）",
+          "value": "chin-length rounded bob, inward-curled bob, see-through blunt bangs, soft side bangs, natural black hair, ",
+          "desc": "定番（7%）。あごラインの内巻きワンカールボブ×清潔感・時短スタイル。"
         },
         {
-          "name": "【セット】量産型ハーフツイン（ゆる巻き・ガーリー）",
-          "value": "dark brown hair, half-up twin tails, curly hair, see-through bangs, ",
-          "desc": "甘めガーリー・フレンチガーリーに合うハーフツイン。"
+          "name": "P08：大人クール・センターパートロング（7%）",
+          "value": "long dark brown hair, low layers, center-parted bangs, no bangs, fuller cheekbone-length side bangs, sleek hair, ",
+          "desc": "定番（7%）。前髪なしの大人っぽいセンターパートロング（ローポニーにも適合）。"
         },
         {
-          "name": "【セット】ゆるお団子ヘア（カチモリ・部屋着リラックス）",
-          "value": "brown hair, messy bun, spiky bun, stray hairs, see-through bangs, ",
-          "desc": "おくれ毛が色っぽいリラックス・部屋着向けお団子。"
+          "name": "P09：バンスクリップ日常まとめ髪（6%）",
+          "value": "semi-long dark ash-black hair, claw clip updo, black hair claw, 2-way wispy bangs, face-framing layers, ",
+          "desc": "定番（6%）。韓国風バンスクリップでラフにまとめた日常アップスタイル。"
         },
         {
-          "name": "【セット】お風呂上がり濡れ髪アップ（うなじ・色気）",
-          "value": "black hair, wet hair, messy hair up, stray wet strands on neck, ",
-          "desc": "湯上がりの湿った質感とうなじの色気が出るアップスタイル。"
+          "name": "P10：最旬カチモリ・ハーフアップ（5%）",
+          "value": "medium dark blue-black hair, half-up kachimori bun, spiky bun, wispy see-through bangs, face-framing layers, semi-wet hair, ",
+          "desc": "2026年トレンド（5%）。毛先をあえてピンと残すカチモリお団子ハーフアップ。"
+        }
+      ],
+      "Tier 3：個性を際立たせるアクセント枠（計15%）": [
+        {
+          "name": "P11：ガーリー・アイドル系ロング（4%）",
+          "value": "long dark brown hair, twisted half-twin tails, small ribbon clips, thick full blunt bangs, curled jaw-length tendrils, generous okurege, ",
+          "desc": "個性枠（4%）。厚めフルバング×ゆるカール触覚×ねじりハーフツインの甘めスタイル。"
         },
         {
-          "name": "【セット】寝起き・無防備ベッドヘア（乱れミディアム）",
-          "value": "dark brown hair, medium hair, bedhead, messy hair, parted bangs, ",
-          "desc": "朝起きたての無防備でゆるい寝癖ヘア。"
+          "name": "P12：爽やかショート（ハンサム／マッシュ・4%）",
+          "value": "sleek short hair, tapered nape, diagonally swept see-through bangs, hair tucked behind one ear, natural black hair, ",
+          "desc": "個性枠（4%）。運動部・クール系・中性可愛い系の耳掛けショート。"
         },
         {
-          "name": "【セット】汗ばんだ張り付き乱れ髪（事後・運動後）",
-          "value": "black hair, sweaty hair, messy hair, hair strands stuck to cheeks, wet bangs, ",
-          "desc": "頬や額に髪が張り付いた艶っぽく生々しい乱れ髪。"
+          "name": "P13：スクールお団子／ゆるおさげ（3%）",
+          "value": "semi-long black hair, messy high bun, see-through bangs, delicate wispy tendrils, ",
+          "desc": "個性枠（3%）。高めくしゅっとお団子（または低めゆるおさげ）のスクールアレンジ。"
         },
         {
-          "name": "【セット】清楚おさげ三つ編み（ツインブレイド）",
-          "value": "black hair, twin braids, blunt bangs, neat hair, ",
-          "desc": "優等生・森ガール・田舎の美少女感のある三つ編み。"
+          "name": "P14：韓国風ハッシュカット・軽めウルフ（2%）",
+          "value": "collarbone-length soft wolf cut, hush cut, high face-framing layers, wide blunt bangs, dark muted ash-brown hair, semi-wet hair, ",
+          "desc": "個性枠（2%）。顔周り高レイヤー×襟足軽めの今どきウルフカット。"
         },
         {
-          "name": "【セット】ゆるサイド三つ編み（お姉さん・お母さん系）",
+          "name": "P15：黒髪姫カット・モードロング（2%）",
+          "value": "very long straight jet-black hair, thick blunt bangs, hime cut, sharp cheek-length sidelocks, mirror-like shine, ",
+          "desc": "個性枠（2%）。ぱっつん×頬〜顎の水平姫カットが映えるモード・サブカル枠。"
+        }
+      ]
+    },
+    "【その他・テーマ別セット】大人・ギャル・地雷・無防備": {
+      "お姉さん・大人・ギャル・地雷": [
+        {
+          "name": "【大人】女神巻きロング（ヨシンモリ・華やか）",
+          "value": "dark brown hair, long layered hair, voluminous waves, curtain bangs, ",
+          "desc": "大きなS字カールが華やかな韓国美人・お姉さん系ロング。"
+        },
+        {
+          "name": "【大人】かきあげワンレンロング（クール・OL）",
+          "value": "black hair, long hair, swept-back hair, center-parted, no bangs, mature look, ",
+          "desc": "前髪なしで根元を立ち上げた色気・キャリア系ロング。"
+        },
+        {
+          "name": "【大人】低めシニヨン・上品アップ（30〜40代・OL）",
+          "value": "dark brown hair, elegant low chignon bun, side-swept bangs, neat hair, ",
+          "desc": "襟足で品よくまとめた大人のオフィス・フォーマル定番。"
+        },
+        {
+          "name": "【大人】ゆるサイド三つ編み（お母さん・人妻系）",
           "value": "brown hair, side braid, loose braid, swept bangs, gentle look, ",
           "desc": "包容力のあるお姉さん・人妻キャラ定番の片側三つ編み。"
         },
         {
-          "name": "【セット】Y2Kハイトーン巻き髪（ギャル・派手可愛い）",
+          "name": "【ギャル】Y2Kハイトーン巻き髪ロング",
           "value": "blonde hair, long layered hair, loose waves, face-framing side tendrils, ",
           "desc": "明るい金髪ベースに大きな巻き髪を合わせた令和ギャルスタイル。"
         },
         {
-          "name": "【セット】低めゆるツインテール（儚げ・妹系）",
-          "value": "brown hair, low twin tails, loose waves, see-through bangs, ",
-          "desc": "耳より下で結んだ控えめで可愛い低めツインテ。"
+          "name": "【地雷】姫カット黒髪ツインテール",
+          "value": "black hair, twin tails, hime cut, blunt bangs, ",
+          "desc": "地雷系・サブカル・ゴス系に鉄板の姫カットツインテ。"
         },
         {
-          "name": "【セット】中華シニヨン・ダブルお団子（チャイナ・ポップ）",
+          "name": "【中華・ポップ】ダブルお団子（中華シニヨン）",
           "value": "black hair, double bun, twin buns, blunt bangs, ",
-          "desc": "左右に丸いお団子を作った可愛いスタイル。チャイナ服にも。"
-        },
-        {
-          "name": "【セット】片側寄せ・サイド流しまとめ髪（艶・お姉さん）",
-          "value": "dark brown hair, long wavy hair, hair over one shoulder, side-swept bangs, ",
-          "desc": "長い髪を片方の肩に流した色気のあるスタイル。"
-        },
-        {
-          "name": "【セット】お姫様縦ロール（ゴス・お嬢様）",
-          "value": "blonde hair, twin drills, drill hair, blunt bangs, ",
-          "desc": "華やかな縦ロールのお嬢様・ゴシック向けヘア。"
+          "desc": "左右に丸いお団子を作ったチャイナ・ポップ系スタイル。"
         }
       ],
-      "髪の長さ": [
+      "無防備・湯上がり・事後ヘア": [
         {
-          "name": "ベリーショート（ピクシー）",
+          "name": "【無防備】お風呂上がり濡れ髪アップ（うなじ）",
+          "value": "black hair, wet hair, messy hair up, stray wet strands on neck, ",
+          "desc": "湯上がりの湿った質感とうなじの色気が出るアップスタイル。"
+        },
+        {
+          "name": "【無防備】寝起きベッドヘア（乱れミディアム）",
+          "value": "dark brown hair, medium hair, bedhead, messy hair, parted bangs, ",
+          "desc": "朝起きたての無防備でゆるい寝癖ヘア。"
+        },
+        {
+          "name": "【事後】汗ばんだ張り付き乱れ髪（艶・生々しさ）",
+          "value": "black hair, sweaty hair, messy hair, hair strands stuck to cheeks, wet bangs, ",
+          "desc": "頬や額に髪が張り付いた艶っぽく生々しい乱れ髪。"
+        }
+      ]
+    },
+    "パーツ別カスタム（長さ・前髪・顔周り・まとめ方）": {
+      "髪の長さ（レングス・7段階）": [
+        {
+          "name": "ベリーショート（耳出し）",
           "value": "pixie cut, very short hair, "
         },
         {
-          "name": "ショート",
+          "name": "ショート（耳下〜襟足・7%）",
           "value": "short hair, "
         },
         {
-          "name": "ボブ（あごライン）",
-          "value": "bob cut, chin-length hair, "
+          "name": "ショートボブ／ミニボブ（あご・10%）",
+          "value": "chin-length bob, short bob, "
         },
         {
-          "name": "肩にかかる長さ（ロブ）",
-          "value": "shoulder-length hair, "
+          "name": "ボブ（あご下〜肩上・17%）",
+          "value": "bob cut, shoulder-length bob, "
         },
         {
-          "name": "ミディアム（鎖骨〜胸上）",
-          "value": "medium hair, "
+          "name": "ロブ／ミディアム（鎖骨・18%）",
+          "value": "medium hair, collarbone-length hair, "
         },
         {
-          "name": "ロング（胸下〜腰）",
+          "name": "セミロング（胸上・最頻値25%）",
+          "value": "semi-long hair, chest-length hair, "
+        },
+        {
+          "name": "ロング（胸下〜みぞおち・18%）",
           "value": "long hair, "
         },
         {
-          "name": "スーパーロング（腰下〜太もも）",
+          "name": "スーパーロング（腰手前・5%）",
           "value": "very long hair, waist length hair, "
         }
       ],
-      "前髪・顔周り": [
+      "前髪（バング）": [
         {
-          "name": "シースルーバング（透け前髪）",
+          "name": "王道シースルーバング（30%）",
           "value": "see-through bangs, "
         },
         {
-          "name": "ぱっつん（重め・一直線）",
-          "value": "blunt bangs, "
+          "name": "極薄シースルー／2WAYバング（14%）",
+          "value": "wispy see-through bangs, 2-way bangs, "
         },
         {
-          "name": "流し前髪（斜め）",
-          "value": "swept bangs, side-swept bangs, "
+          "name": "ナチュラル束感・シースルー流し（18%）",
+          "value": "side-swept see-through bangs, wispy bangs, "
         },
         {
-          "name": "センター分け（真ん中）",
-          "value": "center-parted, parted bangs, "
+          "name": "目元ギリぱっつん／厚めフルバング（12%）",
+          "value": "blunt bangs, full bangs, "
         },
         {
-          "name": "カーテンバング（韓国風・頬に沿う）",
-          "value": "curtain bangs, "
+          "name": "センターパート（前髪なし・14%）",
+          "value": "center-parted, no bangs, "
         },
         {
-          "name": "かきあげ・おでこ出し（前髪なし）",
-          "value": "forehead, hair slicked back, no bangs, "
+          "name": "かきあげ・おでこ出し（大人・クール）",
+          "value": "voluminous swept-back bangs, forehead, no bangs, "
         },
         {
-          "name": "姫カット（頬ラインぱっつん）",
-          "value": "hime cut, "
+          "name": "カーテンバング／ケニンプモリ（韓国風・6%）",
+          "value": "curtain bangs, long side-swept bangs, "
         },
         {
-          "name": "おくれ毛・触覚強調",
+          "name": "ワイドバング（モード・4%）",
+          "value": "wide blunt bangs, "
+        },
+        {
+          "name": "オン眉（短め前髪・2%）",
+          "value": "short bangs, micro bangs, "
+        },
+        {
+          "name": "うざバング／片目隠し（メカクレ）",
+          "value": "hair over one eye, long eye-grazing bangs, "
+        }
+      ],
+      "サイドバング・顔周り・おくれ毛": [
+        {
+          "name": "シースルーサイドバング（自然つなぎ・35%）",
+          "value": "sheer side bangs, soft side bangs, "
+        },
+        {
+          "name": "顔周りレイヤー（フェイスレイヤー・25%）",
+          "value": "face-framing layers, "
+        },
+        {
+          "name": "触覚ヘア（細めストレート／ゆるカール・18%）",
           "value": "face-framing side tendrils, sidelocks, "
         },
         {
-          "name": "片目を隠す（メカクレ）",
-          "value": "hair over one eye, "
+          "name": "おくれ毛なし・すっきり耳かけ（10%）",
+          "value": "hair tucked behind ear, neat hair, no stray strands, "
         },
         {
-          "name": "眉間前髪（クロス・繊細）",
-          "value": "hairs between eyes, crossed bangs, "
+          "name": "おくれ毛多め（ガーリー・色気・8%）",
+          "value": "generous okurege, stray hairs on neck, "
         },
         {
-          "name": "オン眉（短め前髪）",
-          "value": "short bangs, micro bangs, "
+          "name": "姫カット（ステップカット・4%）",
+          "value": "hime cut, "
+        },
+        {
+          "name": "アホ毛",
+          "value": "ahoge, "
         }
       ],
-      "まとめ髪・アップアレンジ": [
+      "まとめ方・アレンジ": [
         {
-          "name": "ポニーテール（標準）",
-          "value": "ponytail, "
+          "name": "ダウンスタイル・ストレート（48%）",
+          "value": "straight hair, hair down, "
         },
         {
-          "name": "ハイポニーテール（高め）",
-          "value": "high ponytail, "
+          "name": "内巻きワンカール（ボブ・ミディ）",
+          "value": "inward-curled hair, "
         },
         {
-          "name": "ローポニーテール（低め）",
-          "value": "low ponytail, "
+          "name": "外ハネワンカール（ボブ・くびれ）",
+          "value": "flipped ends, outward-curled ends, "
         },
         {
-          "name": "サイドポニー（片側）",
-          "value": "side ponytail, "
+          "name": "ゆるウェーブ・波巻き",
+          "value": "wavy hair, loose waves, "
         },
         {
-          "name": "ショートポニー（ちょこんと結び）",
-          "value": "short ponytail, "
+          "name": "しっかり巻き髪・縦ロール",
+          "value": "curly hair, ringlets, "
         },
         {
-          "name": "編み込みポニーテール",
-          "value": "braided ponytail, "
-        },
-        {
-          "name": "ツインテール（高め・王道）",
-          "value": "high twin tails, twin tails, "
-        },
-        {
-          "name": "低めツインテール",
-          "value": "low twin tails, "
-        },
-        {
-          "name": "ハーフアップ（清楚）",
+          "name": "ハーフアップ（清楚・18%）",
           "value": "half updo, "
         },
         {
@@ -3916,105 +3926,135 @@
           "value": "half-up twin tails, "
         },
         {
-          "name": "サイドアップ（片側）",
-          "value": "side up, "
+          "name": "ポニーテール（ミドル〜高め・16%）",
+          "value": "high ponytail, ponytail, "
         },
         {
-          "name": "ツーサイドアップ",
-          "value": "two side up, "
+          "name": "ローポニーテール（低め・大人）",
+          "value": "low ponytail, "
         },
         {
-          "name": "お団子（シングル・高め）",
-          "value": "hair bun, top knot, "
+          "name": "サイドポニー（片側）",
+          "value": "side ponytail, "
         },
         {
-          "name": "ゆるお団子（カチモリ・毛先遊び）",
-          "value": "messy bun, spiky bun, "
-        },
-        {
-          "name": "ダブルお団子（ツイン団子）",
-          "value": "double hair buns, twin buns, "
-        },
-        {
-          "name": "バンスクリップ留め（韓国風まとめ）",
+          "name": "バンスクリップまとめ髪（韓国風）",
           "value": "claw clip updo, hair clip updo, "
         },
         {
-          "name": "三つ編み（1本・後ろ）",
-          "value": "single braid, braid, "
+          "name": "お団子（高め・メッシーバン）",
+          "value": "hair bun, messy bun, "
         },
         {
-          "name": "おさげ三つ編み（2本）",
+          "name": "カチモリお団子（毛先遊び）",
+          "value": "spiky bun, kachimori bun, "
+        },
+        {
+          "name": "低めシニヨン（上品・大人）",
+          "value": "low chignon bun, "
+        },
+        {
+          "name": "ツインテール（高め・低め）",
+          "value": "twin tails, "
+        },
+        {
+          "name": "三つ編み・おさげ（2本）",
           "value": "twin braids, braids, "
         },
         {
-          "name": "サイド三つ編み（片側）",
-          "value": "side braid, "
-        },
-        {
-          "name": "フィッシュボーン・凝った編み込み",
-          "value": "french braid, fishtail braid, "
+          "name": "三つ編み・編みおろし（1本／サイド）",
+          "value": "single braid, side braid, "
         },
         {
           "name": "うなじ見せアップヘア（全般）",
           "value": "hair up, nape visible, "
         }
-      ],
-      "ダウンスタイル・カット・カール": [
+      ]
+    },
+    "髪色・質感": {
+      "髪色（リアル暗髪〜ハイトーン）": [
         {
-          "name": "ストレートヘア（さらさら）",
-          "value": "straight hair, sleek hair, "
+          "name": "純黒髪（地毛ブラック・50%）",
+          "value": "jet-black hair, black hair, "
         },
         {
-          "name": "ゆるウェーブ・波巻き",
-          "value": "wavy hair, loose waves, "
+          "name": "ブルーブラック／アッシュブラック（20%）",
+          "value": "dark blue-black hair, ash black hair, "
         },
         {
-          "name": "しっかりカール（巻き髪）",
-          "value": "curly hair, ringlets, "
+          "name": "地毛風ダークブラウン（18%）",
+          "value": "dark brown hair, "
         },
         {
-          "name": "内巻きワンカール",
-          "value": "inward-curled hair, curl inside hair, "
+          "name": "栗色（ブラウン）",
+          "value": "brown hair, "
         },
         {
-          "name": "外ハネ・外巻きカール",
-          "value": "flipped ends, curl outward hair, "
+          "name": "暗めグレージュ／アッシュブラウン（8%）",
+          "value": "ash brown hair, dark greige hair, "
         },
         {
-          "name": "切りっぱなしボブ（タッセルボブ）",
-          "value": "blunt bob, blunt ends, "
+          "name": "ミルクティーベージュ",
+          "value": "milk tea beige hair, light brown hair, "
         },
         {
-          "name": "くびれミディ（韓国風ひし形）",
-          "value": "layered medium hair, flipped ends, korean style hair, "
+          "name": "ピンクブラウン（甘め）",
+          "value": "pinkish brown hair, rose brown hair, "
         },
         {
-          "name": "ヨシンモリ（女神巻き・大きなS字）",
-          "value": "long layered hair, voluminous waves, "
+          "name": "金髪（ブロンド）",
+          "value": "blonde hair, "
         },
         {
-          "name": "ウルフ・ハッシュカット",
-          "value": "wolf cut, hush cut, layered hair, "
+          "name": "銀髪・白髪（プラチナ）",
+          "value": "silver hair, white hair, "
         },
         {
-          "name": "片側寄せ（片肩に流す）",
-          "value": "hair over one shoulder, "
+          "name": "ピンク",
+          "value": "pink hair, "
         },
         {
-          "name": "ドリルヘア（縦ロール）",
-          "value": "drill hair, twin drills, "
+          "name": "水色・青",
+          "value": "blue hair, "
         },
         {
-          "name": "耳掛け",
-          "value": "hair tucked behind ear, "
+          "name": "紫",
+          "value": "purple hair, "
         },
         {
-          "name": "アホ毛",
-          "value": "ahoge, "
+          "name": "赤",
+          "value": "red hair, "
+        },
+        {
+          "name": "インナーカラー（差し色）",
+          "value": "inner color hair, two-tone hair, "
+        },
+        {
+          "name": "毛先グラデーション染め",
+          "value": "gradient hair, ombre hair, "
         }
       ],
-      "髪の状態・質感": [
+      "髪の質感・状態": [
+        {
+          "name": "さらさらナチュラル艶髪（45%）",
+          "value": "shiny hair, silky hair, "
+        },
+        {
+          "name": "軽いオイル束感（セミウェット・25%）",
+          "value": "semi-wet hair, oiled hair strands, "
+        },
+        {
+          "name": "縮毛矯正風ストレート（20%）",
+          "value": "ultra-sleek straight hair, frizz-free hair, "
+        },
+        {
+          "name": "自然なラフ・風になびく髪（10%）",
+          "value": "windblown hair, hair fluttering, "
+        },
+        {
+          "name": "ふんわりエアリー質感",
+          "value": "fluffy hair, airy hair, "
+        },
         {
           "name": "濡れ髪（お風呂・雨）",
           "value": "wet hair, "
@@ -4030,87 +4070,11 @@
         {
           "name": "汗で頬に張り付く髪",
           "value": "sweaty hair, hair strands stuck to face, "
-        },
-        {
-          "name": "風になびく髪",
-          "value": "windblown hair, hair fluttering, "
-        },
-        {
-          "name": "ふんわりエアリー質感",
-          "value": "fluffy hair, airy hair, "
-        },
-        {
-          "name": "天使の輪・ツヤ髪",
-          "value": "shiny hair, glossy hair, "
-        }
-      ],
-      "髪色・デザインカラー": [
-        {
-          "name": "黒",
-          "value": "black hair, "
-        },
-        {
-          "name": "栗",
-          "value": "brown hair, "
-        },
-        {
-          "name": "焦茶",
-          "value": "dark brown hair, "
-        },
-        {
-          "name": "金",
-          "value": "blonde hair, "
-        },
-        {
-          "name": "銀",
-          "value": "silver hair, "
-        },
-        {
-          "name": "薄",
-          "value": "pink hair, "
-        },
-        {
-          "name": "水",
-          "value": "blue hair, "
-        },
-        {
-          "name": "紫",
-          "value": "purple hair, "
-        },
-        {
-          "name": "赤",
-          "value": "red hair, "
-        },
-        {
-          "name": "アッシュブラウン（透明感）",
-          "value": "ash brown hair, "
-        },
-        {
-          "name": "ミルクティーベージュ",
-          "value": "milk tea beige hair, light brown hair, "
-        },
-        {
-          "name": "ピンクブラウン（甘め）",
-          "value": "pinkish brown hair, rose brown hair, "
-        },
-        {
-          "name": "プラチナブロンド・白髪",
-          "value": "white hair, platinum blonde hair, "
-        },
-        {
-          "name": "インナーカラー（耳元差し色）",
-          "value": "inner color hair, two-tone hair, peekaboo highlights, "
-        },
-        {
-          "name": "毛先グラデーション染め",
-          "value": "gradient hair, ombre hair, colored tips, "
-        },
-        {
-          "name": "ハイライト・メッシュ入り",
-          "value": "streaked hair, hair highlights, "
         }
       ]
-    },
+    }
+  },
+  "9. 瞳・口元・顔立ち・メイク": {
     "瞳": {
       "瞳の色・特殊カラー": [
         {
@@ -4427,654 +4391,6 @@
         }
       ]
     },
-    "顔の表情": {
-      "顔文字風": [
-        {
-          "name": "+_+",
-          "value": "+_+, "
-        },
-        {
-          "name": ";_;",
-          "value": ";_;, "
-        },
-        {
-          "name": "o_o",
-          "value": "o_o, "
-        },
-        {
-          "name": ":>",
-          "value": ":>, "
-        },
-        {
-          "name": ";>",
-          "value": ";>, "
-        },
-        {
-          "name": ":<",
-          "value": ":<, "
-        },
-        {
-          "name": ":o",
-          "value": ":o, "
-        },
-        {
-          "name": ":)",
-          "value": ":), "
-        },
-        {
-          "name": ":(",
-          "value": ":(, "
-        },
-        {
-          "name": ":p",
-          "value": ":p, "
-        },
-        {
-          "name": ":q",
-          "value": ":q, "
-        },
-        {
-          "name": ";q",
-          "value": ";q, "
-        },
-        {
-          "name": "@_@",
-          "value": "@_@, "
-        },
-        {
-          "name": ":t",
-          "value": ":t, "
-        }
-      ],
-      "スマイル・喜び系": [
-        {
-          "name": "微笑み",
-          "value": "light smile, "
-        },
-        {
-          "name": "笑顔",
-          "value": "smile, "
-        },
-        {
-          "name": "にやり",
-          "value": "grin, "
-        },
-        {
-          "name": "にやにや",
-          "value": "smirk, "
-        },
-        {
-          "name": "笑う",
-          "value": "laughing, "
-        },
-        {
-          "name": "大笑い",
-          "value": "burst out laughing, "
-        },
-        {
-          "name": "どや顔",
-          "value": "smug, "
-        },
-        {
-          "name": "いたずらな笑み",
-          "value": "naughty smile, "
-        },
-        {
-          "name": "いたずらっぽい",
-          "value": "mischievous smile, "
-        },
-        {
-          "name": "うれし涙",
-          "value": "happy tears, "
-        },
-        {
-          "name": "ハッピー",
-          "value": "happy, "
-        }
-      ],
-      "不機嫌・怒り系": [
-        {
-          "name": "怒り",
-          "value": "angry, "
-        },
-        {
-          "name": "激怒",
-          "value": "furious, "
-        },
-        {
-          "name": "不機嫌",
-          "value": "displeased, "
-        },
-        {
-          "name": "しかめっ面",
-          "value": "scowl, "
-        },
-        {
-          "name": "ふくれっ面",
-          "value": "pout, "
-        },
-        {
-          "name": "イライラ",
-          "value": "annoyed, "
-        },
-        {
-          "name": "目元に影",
-          "value": "shaded face, "
-        },
-        {
-          "name": "睨む",
-          "value": "glaring, "
-        }
-      ],
-      "悲しみ・泣き系": [
-        {
-          "name": "涙目",
-          "value": "tears, "
-        },
-        {
-          "name": "悲しい",
-          "value": "sad, "
-        },
-        {
-          "name": "泣く",
-          "value": "crying, "
-        },
-        {
-          "name": "すすり泣き",
-          "value": "sobbing, "
-        },
-        {
-          "name": "絶望",
-          "value": "despair, "
-        },
-        {
-          "name": "がっかりする",
-          "value": "disappointed, "
-        },
-        {
-          "name": "涙ぐむ",
-          "value": "teary-eyed, "
-        },
-        {
-          "name": "顔を覆って泣く",
-          "value": "crying with face in hands, "
-        }
-      ],
-      "照れ・恥ずかしさ系": [
-        {
-          "name": "見開く",
-          "value": "wide-eyed, "
-        },
-        {
-          "name": "照れる",
-          "value": "shy, "
-        },
-        {
-          "name": "赤面",
-          "value": "blush, "
-        },
-        {
-          "name": "はにかむ",
-          "value": "bashful, "
-        },
-        {
-          "name": "恥ずかしい",
-          "value": "embarrassed, "
-        },
-        {
-          "name": "顔全体が赤い",
-          "value": "full-face blush, "
-        },
-        {
-          "name": "あわあわする",
-          "value": "wavy mouth, "
-        },
-        {
-          "name": "動揺する",
-          "value": "flustered, "
-        }
-      ],
-      "驚き・恐怖系": [
-        {
-          "name": "ビクッとした顔",
-          "value": "wince, "
-        },
-        {
-          "name": "ばれて焦る",
-          "value": "caught, "
-        },
-        {
-          "name": "驚く",
-          "value": "surprised, "
-        },
-        {
-          "name": "見開いて丸い口",
-          "value": "wide-eyed, :o, "
-        },
-        {
-          "name": "ショック",
-          "value": "shocked, "
-        },
-        {
-          "name": "唖然とする",
-          "value": "dumbfounded, "
-        },
-        {
-          "name": "パニック",
-          "value": "panicking, "
-        },
-        {
-          "name": "怖がる",
-          "value": "scared, "
-        },
-        {
-          "name": "恐怖",
-          "value": "horrified, "
-        }
-      ],
-      "嫌悪・軽蔑系": [
-        {
-          "name": "嫌悪感",
-          "value": "disgust, "
-        },
-        {
-          "name": "軽蔑",
-          "value": "disdain, "
-        },
-        {
-          "name": "見下す",
-          "value": "looking down on, "
-        },
-        {
-          "name": "呆れる",
-          "value": "exasperated, "
-        }
-      ],
-      "苦痛・我慢系": [
-        {
-          "name": "苦痛",
-          "value": "painful, "
-        },
-        {
-          "name": "我慢する",
-          "value": "enduring, "
-        },
-        {
-          "name": "息を切らす",
-          "value": "panting, "
-        },
-        {
-          "name": "恍惚",
-          "value": "ecstasy, "
-        }
-      ],
-      "その他・状態": [
-        {
-          "name": "退屈",
-          "value": "bored, "
-        },
-        {
-          "name": "無表情",
-          "value": "expressionless, "
-        },
-        {
-          "name": "眠そう",
-          "value": "sleepy, "
-        },
-        {
-          "name": "疲れた",
-          "value": "tired, "
-        },
-        {
-          "name": "考え中",
-          "value": "thinking, "
-        },
-        {
-          "name": "ウィンク",
-          "value": "wink, "
-        }
-      ],
-      "エロ": [
-        {
-          "name": "メスガキ",
-          "value": "mesugaki, "
-        },
-        {
-          "name": "アヘ顔",
-          "value": "ahegao, "
-        },
-        {
-          "name": "最高潮",
-          "value": "climax, "
-        },
-        {
-          "name": "焦点の合わない瞳",
-          "value": "vacant eyes, blank stare, hollow eyes, blurry eyes, "
-        },
-        {
-          "name": "震え・痙攣",
-          "value": "trembling, shuddering, trembling body, "
-        },
-        {
-          "name": "オーガズム",
-          "value": "orgasm, "
-        },
-        {
-          "name": "潮吹き",
-          "value": "squirting, "
-        },
-        {
-          "name": "挑発的な表情",
-          "value": "provocative eyes, seductive smirking, bedroom eyes, "
-        },
-        {
-          "name": "恍惚・とろけた表情",
-          "value": "ecstasy, trance, melting expression, "
-        },
-        {
-          "name": "情欲に満ちた顔",
-          "value": "lustful eyes, hungry gaze, "
-        },
-        {
-          "name": "苦痛と快楽の混濁",
-          "value": "pained but pleased, mixed feelings, distorted expression, "
-        }
-      ],
-      "甘え・デレ・恋心系": [
-        {
-          "name": "上目遣いで甘える",
-          "value": "upturned eyes, puppy eyes, looking up at viewer, blush, ",
-          "desc": "庇護欲をそそる王道の甘え表情。"
-        },
-        {
-          "name": "うっとり・とろけた笑顔",
-          "value": "loving expression, dreamy smile, half-closed eyes, blush, ",
-          "desc": "相手を見つめて幸せそうに緩んだ顔。"
-        },
-        {
-          "name": "うるうる瞳でおねだり",
-          "value": "watery eyes, pleading eyes, parted lips, blush, ",
-          "desc": "少し潤んだ瞳で期待する表情。"
-        },
-        {
-          "name": "キス待ち顔（目を閉じて唇を寄せる）",
-          "value": "closed eyes, puckered lips, waiting for kiss, blush, ",
-          "desc": "目を閉じて少し口を尖らせた無防備な顔。"
-        },
-        {
-          "name": "恋する乙女の眼差し（デレ顔）",
-          "value": "fond smile, affectionate gaze, soft blush, ",
-          "desc": "好意がダダ漏れな優しい表情。"
-        },
-        {
-          "name": "期待に胸を膨らませる顔",
-          "value": "sparkling eyes, eager expression, slight smile, ",
-          "desc": "ワクワクと目を輝かせた表情。"
-        },
-        {
-          "name": "甘えながら頬を膨らませる",
-          "value": "cute pout, puffed cheeks, upturned eyes, blush, ",
-          "desc": "可愛く拗ねて甘えてくる表情。"
-        }
-      ],
-      "小悪魔・からかい・Sっ気系": [
-        {
-          "name": "ニヤニヤ見下し（からかい）",
-          "value": "teasing smile, smug, looking down at viewer, half-closed eyes, ",
-          "desc": "相手をからかって楽しむ小悪魔スマイル。"
-        },
-        {
-          "name": "片眉を上げてニヤリ",
-          "value": "raised eyebrow, smirk, confident expression, ",
-          "desc": "余裕たっぷりの大人びた挑発顔。"
-        },
-        {
-          "name": "舌をチロッと出して挑発",
-          "value": "tongue out, teasing, wink, playful expression, ",
-          "desc": "あざとく舌を出して誘う仕草。"
-        },
-        {
-          "name": "勝ち誇ったドヤ顔",
-          "value": "triumphant smile, smug, narrowed eyes, ",
-          "desc": "イタズラが成功したような得意気な顔。"
-        },
-        {
-          "name": "悪戯っぽいウインク",
-          "value": "wink, mischievous smile, light blush, ",
-          "desc": "可愛い小悪魔系の定番ウインク。"
-        },
-        {
-          "name": "冷たい蔑み＋薄い笑み（Sっ気）",
-          "value": "condescending gaze, cold smirk, looking down on viewer, ",
-          "desc": "少し冷ややかでゾクッとする見下し表情。"
-        }
-      ],
-      "羞恥・我慢・葛藤系（ドラマ・エロ特化）": [
-        {
-          "name": "恥ずかしさに必死で耐える",
-          "value": "trying not to blush, embarrassed, averted eyes, biting lip, ",
-          "desc": "平静を装おうとして顔が真っ赤な状態。"
-        },
-        {
-          "name": "声を出さないように我慢",
-          "value": "holding back voice, clenched lips, enduring, blush, sweat, ",
-          "desc": "声が出そうなのを必死に堪えている表情。"
-        },
-        {
-          "name": "嫌がりつつも赤面（ツンデレ・葛藤）",
-          "value": "reluctant expression, frowning, heavy blush, looking away, ",
-          "desc": "口では嫌と言いつつ耳まで赤い表情。"
-        },
-        {
-          "name": "涙目で睨みつける",
-          "value": "glaring with tears, teary-eyed, angry blush, ",
-          "desc": "悔しさと恥ずかしさで涙目になりながら睨む顔。"
-        },
-        {
-          "name": "顔を背けて真っ赤になる",
-          "value": "looking away, full-face blush, shy, flustered, ",
-          "desc": "直視できずに視線を逸らした恥じらい顔。"
-        },
-        {
-          "name": "恥じらいの伏し目",
-          "value": "downcast eyes, shy smile, soft blush, ",
-          "desc": "目を伏せて静かに照れる上品な恥じらい。"
-        },
-        {
-          "name": "動揺して言葉が出ない（あわあわ）",
-          "value": "flustered, wide-eyed, stammering expression, heavy blush, ",
-          "desc": "想定外の展開にパニック気味の可愛い反応。"
-        }
-      ],
-      "無防備・ボーッと・事後系": [
-        {
-          "name": "ぼんやり・虚ろな表情",
-          "value": "dazed, spaced out, parted lips, unfocused eyes, ",
-          "desc": "力が抜けて意識が飛んでいるような顔。"
-        },
-        {
-          "name": "余韻に浸る（事後・とろけ）",
-          "value": "afterglow, exhausted smile, flushed face, messy hair, panting, ",
-          "desc": "行為後の火照りと脱力感が残る表情。"
-        },
-        {
-          "name": "寝起き・とろーんとした眠気顔",
-          "value": "sleepy eyes, drowsy, half-closed eyes, bedhead, ",
-          "desc": "朝起きたばかりの無防備でゆるい表情。"
-        },
-        {
-          "name": "ぐったり脱力・息切れ",
-          "value": "exhausted, heavy breathing, panting, sweat, flushed skin, ",
-          "desc": "体力を消耗して息を整えている状態。"
-        },
-        {
-          "name": "口元がゆるんだ無防備顔",
-          "value": "slack-jawed, relaxed expression, slightly open mouth, ",
-          "desc": "ガードが完全に下がった無防備な顔。"
-        }
-      ],
-      "病み・ヤンデレ・虚無系": [
-        {
-          "name": "ハイライトのない瞳（虚無・病み）",
-          "value": "empty eyes, no eye highlights, expressionless, ",
-          "desc": "瞳の光が消えたダーク・病み系の定番。"
-        },
-        {
-          "name": "ヤンデレの狂気スマイル",
-          "value": "yandere, crazed smile, dilated pupils, blush, ",
-          "desc": "執着と狂気が滲むゾクッとする笑顔。"
-        },
-        {
-          "name": "顔の上半分に影（不穏・圧）",
-          "value": "shaded face, shadow over eyes, ominous expression, ",
-          "desc": "目元が影で隠れた不穏・ミステリアスな演出。"
-        },
-        {
-          "name": "冷たく無関心なジト目",
-          "value": "cold stare, jitome, unimpressed, expressionless, ",
-          "desc": "感情の温度が低いクール・冷徹な眼差し。"
-        }
-      ],
-      "行為中・快楽・絶頂（エロ特化・拡充）": [
-        {
-          "name": "うっとり喘ぎ顔（基本・半開き口）",
-          "value": "panting, parted lips, half-closed eyes, heavy blush, flushed face, ",
-          "desc": "行為中の王道。息が荒くなり目が潤んでとろけ始めた表情。"
-        },
-        {
-          "name": "快楽に耐える・唇噛みしめ",
-          "value": "biting lower lip, enduring pleasure, furrowed eyebrows, heavy blush, sweat, ",
-          "desc": "声が出そうなのを必死に堪えて下唇を噛む色っぽい表情。"
-        },
-        {
-          "name": "目をギュッと瞑って感じる（没入）",
-          "value": "tightly closed eyes, furrowed brows, open mouth, panting, blush, ",
-          "desc": "快感に集中して目を強く閉じ、眉間にシワを寄せるリアルな反応。"
-        },
-        {
-          "name": "視線を合わせながら感じる（カメラ目線）",
-          "value": "looking at viewer, watery eyes, half-closed eyes, parted lips, heavy blush, ",
-          "desc": "相手の目を見つめながら快楽を受け入れている親密な表情。"
-        },
-        {
-          "name": "上目遣いで懇願・おねだり顔",
-          "value": "looking up at viewer, upturned eyes, watery eyes, pleading eyes, open mouth, blush, ",
-          "desc": "潤んだ瞳で「もっと」と訴えかけるような甘え・おねだり顔。"
-        },
-        {
-          "name": "快感で眉が下がる・切ないとろけ顔",
-          "value": "sad eyebrows, watery eyes, parted lips, flushed face, melting expression, ",
-          "desc": "気持ちよすぎて少し泣きそう・切なげにとろけた表情。"
-        },
-        {
-          "name": "頭が真っ白・焦点の合わない放心顔",
-          "value": "blank stare, unfocused eyes, open mouth, drooling, heavy blush, dazed, ",
-          "desc": "強い快感で思考が飛び、口元が緩んだ無防備な表情。"
-        },
-        {
-          "name": "絶頂・イク瞬間（のけぞり・痙攣）",
-          "value": "orgasm, climax, arching back, wide open mouth, tightly closed eyes, tears, trembling, ",
-          "desc": "頂点に達して息を呑み、涙が滲んで体が震える瞬間。"
-        },
-        {
-          "name": "白目・アヘ顔（強い絶頂・オーバー）",
-          "value": "ahegao, rolling eyes, long tongue out, drooling, heavy blush, sweat, ",
-          "desc": "理性が完全に飛んだ激しい絶頂の漫画的・強調表現。"
-        },
-        {
-          "name": "ハート目・快楽堕ちスマイル",
-          "value": "heart-shaped pupils, flushed face, drooling, ecstatic smile, melting expression, ",
-          "desc": "快楽に溺れて幸せそうに微笑む快楽堕ち表情。"
-        },
-        {
-          "name": "涙目・泣きながら感じる（強い刺激）",
-          "value": "crying, tears streaming, open mouth, heavy blush, pained but pleased, ",
-          "desc": "激しすぎる刺激や奥突きで涙を流しながら感じている表情。"
-        },
-        {
-          "name": "恥ずかしさで顔を背けながら感じる",
-          "value": "looking away, full-face blush, biting lip, watery eyes, embarrassed, ",
-          "desc": "見られる恥ずかしさと快感が混ざった、顔を背けた恥じらい反応。"
-        },
-        {
-          "name": "声我慢（口元を手で押さえる・必死）",
-          "value": "hand over own mouth, holding back voice, teary eyes, heavy blush, sweat, ",
-          "desc": "声を出せない状況で必死に口を押さえて耐えるスリル表情。"
-        },
-        {
-          "name": "余裕の誘惑・主導権スマイル（騎乗位・Sっ気）",
-          "value": "seductive smile, smirk, half-closed eyes, looking down at viewer, blush, ",
-          "desc": "自分が主導権を握って相手を責めながら楽しむ余裕の表情。"
-        },
-        {
-          "name": "事後の余韻・ぐったり脱力（ピロートーク）",
-          "value": "afterglow, exhausted smile, half-closed eyes, flushed face, messy hair, sweat, ",
-          "desc": "行為後の火照りと幸福感・脱力感が残る穏やかな表情。"
-        }
-      ],
-      "行為中・驚き・戸惑い・拒絶（ハプニング・強制系）": [
-        {
-          "name": "突然の挿入・刺激にびっくり（目を見開く）",
-          "value": "surprised, wide-eyed, gasping, open mouth, heavy blush, ",
-          "desc": "予想外のタイミングや深い刺激にハッと目を見開いて息を呑む瞬間。"
-        },
-        {
-          "name": "予想外の大きさ・深さに驚愕（ビクッ）",
-          "value": "shocked, wide-eyed, trembling, sweat, blush, parted lips, ",
-          "desc": "想像以上の刺激やサイズに驚いて体が強張る表情。"
-        },
-        {
-          "name": "「えっ…？」戸惑い・混乱（状況が追いつかない）",
-          "value": "confused, flustered, wide-eyed, furrowed brows, blush, ",
-          "desc": "何が起きているか分からず動揺している戸惑い顔。"
-        },
-        {
-          "name": "嫌がる・拒絶（眉を寄せて顔を背ける）",
-          "value": "reluctant, looking away, frowning, furrowed eyebrows, heavy blush, ",
-          "desc": "受け入れたくない気持ちを滲ませて視線を逸らす拒絶表現。"
-        },
-        {
-          "name": "明確な拒絶・睨みつけ（嫌悪＋怒り）",
-          "value": "glaring, disgust, angry, furrowed brows, clenching teeth, ",
-          "desc": "強い拒否感と怒り・嫌悪を込めて相手を睨みつける表情。"
-        },
-        {
-          "name": "涙目で睨む（悔しさ・屈辱・反発）",
-          "value": "glaring with tears, teary-eyed, angry blush, biting lip, ",
-          "desc": "涙を浮かべながらも必死に反発して睨み返すドラマティックな顔。"
-        },
-        {
-          "name": "「やめて…」怯え・恐怖（涙目・震え）",
-          "value": "scared, frightened, trembling, teary eyes, pale face, constricted pupils, ",
-          "desc": "強い恐怖や威圧感に怯えて震えている表情。"
-        },
-        {
-          "name": "必死に拒否・口元を固く結ぶ（抵抗）",
-          "value": "clenched teeth, tightly closed mouth, frowning, sweat, struggling, ",
-          "desc": "絶対に屈しないように歯を食いしばって耐える抵抗顔。"
-        },
-        {
-          "name": "拒絶しつつも快感に負ける（葛藤・くっ殺）",
-          "value": "reluctant, pained but pleased, heavy blush, watery eyes, biting lower lip, sweat, ",
-          "desc": "頭では拒絶しているのに体が反応してしまい葛藤している表情。"
-        },
-        {
-          "name": "軽蔑・冷めた目で見る（ジト目・蔑み）",
-          "value": "disdain, cold stare, jitome, unimpressed, disgusted expression, ",
-          "desc": "相手を冷たく見下しながら拒絶・軽蔑する表情。"
-        },
-        {
-          "name": "絶望・諦め（ハイライトなし・無気力）",
-          "value": "despair, empty eyes, no eye highlights, tears, lifeless expression, ",
-          "desc": "抵抗を諦めて瞳から光が消えた虚無・絶望顔。"
-        },
-        {
-          "name": "バレそう・見られて焦る（パニック・赤面）",
-          "value": "caught, panicking, wide-eyed, full-face blush, sweat, looking to the side, ",
-          "desc": "誰かに見られそう・見つかった瞬間の焦りとパニック顔。"
-        }
-      ]
-    },
     "輪郭・メイク・肌質感（トレンド）": {
       "【セット】メイクプリセット（系統別一発完成）": [
         {
@@ -5260,8 +4576,696 @@
       ]
     }
   },
-  "8. 衣類の有無": {
-    "衣類の有無": {
+  "10. 顔の表情": {
+    "日常・感情・性格系": {
+      "スマイル・喜び系": [
+        {
+          "name": "微笑み",
+          "value": "light smile, "
+        },
+        {
+          "name": "笑顔",
+          "value": "smile, "
+        },
+        {
+          "name": "にやり",
+          "value": "grin, "
+        },
+        {
+          "name": "にやにや",
+          "value": "smirk, "
+        },
+        {
+          "name": "笑う",
+          "value": "laughing, "
+        },
+        {
+          "name": "大笑い",
+          "value": "burst out laughing, "
+        },
+        {
+          "name": "どや顔",
+          "value": "smug, "
+        },
+        {
+          "name": "いたずらな笑み",
+          "value": "naughty smile, "
+        },
+        {
+          "name": "いたずらっぽい",
+          "value": "mischievous smile, "
+        },
+        {
+          "name": "うれし涙",
+          "value": "happy tears, "
+        },
+        {
+          "name": "ハッピー",
+          "value": "happy, "
+        }
+      ],
+      "甘え・デレ・恋心系": [
+        {
+          "name": "上目遣いで甘える",
+          "value": "upturned eyes, puppy eyes, looking up at viewer, blush, ",
+          "desc": "庇護欲をそそる王道の甘え表情。"
+        },
+        {
+          "name": "うっとり・とろけた笑顔",
+          "value": "loving expression, dreamy smile, half-closed eyes, blush, ",
+          "desc": "相手を見つめて幸せそうに緩んだ顔。"
+        },
+        {
+          "name": "うるうる瞳でおねだり",
+          "value": "watery eyes, pleading eyes, parted lips, blush, ",
+          "desc": "少し潤んだ瞳で期待する表情。"
+        },
+        {
+          "name": "キス待ち顔（目を閉じて唇を寄せる）",
+          "value": "closed eyes, puckered lips, waiting for kiss, blush, ",
+          "desc": "目を閉じて少し口を尖らせた無防備な顔。"
+        },
+        {
+          "name": "恋する乙女の眼差し（デレ顔）",
+          "value": "fond smile, affectionate gaze, soft blush, ",
+          "desc": "好意がダダ漏れな優しい表情。"
+        },
+        {
+          "name": "期待に胸を膨らませる顔",
+          "value": "sparkling eyes, eager expression, slight smile, ",
+          "desc": "ワクワクと目を輝かせた表情。"
+        },
+        {
+          "name": "甘えながら頬を膨らませる",
+          "value": "cute pout, puffed cheeks, upturned eyes, blush, ",
+          "desc": "可愛く拗ねて甘えてくる表情。"
+        }
+      ],
+      "照れ・恥ずかしさ系": [
+        {
+          "name": "見開く",
+          "value": "wide-eyed, "
+        },
+        {
+          "name": "照れる",
+          "value": "shy, "
+        },
+        {
+          "name": "赤面",
+          "value": "blush, "
+        },
+        {
+          "name": "はにかむ",
+          "value": "bashful, "
+        },
+        {
+          "name": "恥ずかしい",
+          "value": "embarrassed, "
+        },
+        {
+          "name": "顔全体が赤い",
+          "value": "full-face blush, "
+        },
+        {
+          "name": "あわあわする",
+          "value": "wavy mouth, "
+        },
+        {
+          "name": "動揺する",
+          "value": "flustered, "
+        }
+      ],
+      "強がり・余裕ぶる・ツンデレ系（新設）": [
+        {
+          "name": "強がり・平気なフリ（顔は真っ赤・眉が揺れる）",
+          "value": "acting tough, trying to look calm, heavy blush, slightly furrowed brows, averting eyes, ",
+          "desc": "「べ、別に感じてないし…」と強がりつつ顔が真っ赤な状態。"
+        },
+        {
+          "name": "強がりスマイル（余裕ぶって震える・汗）",
+          "value": "forced confident smile, nervous smirk, sweatdrop, heavy blush, trembling, ",
+          "desc": "余裕ぶってニヤッと笑おうとしているが汗と赤面でバレている表情。"
+        },
+        {
+          "name": "ツンデレ照れ隠し（頬を膨らませて睨む）",
+          "value": "tsundere, pout, glaring shyly, heavy blush, looking away, ",
+          "desc": "照れを隠すためにプイッと不機嫌そうに睨む可愛い反応。"
+        },
+        {
+          "name": "負けず嫌い・意地っ張り（唇を噛んで睨み返す）",
+          "value": "defiant glare, biting lower lip, heavy blush, stubborn expression, ",
+          "desc": "絶対に負けを認めたくない意地っ張りな強がり顔。"
+        },
+        {
+          "name": "余裕ぶった挑発（内心ドキドキ・赤面）",
+          "value": "smug, teasing smile, heavy blush, sweat, trying to hide nervousness, ",
+          "desc": "強気にリードしようとしているが内心焦っている表情。"
+        }
+      ],
+      "寝ぼけ・無自覚・うとうと系（新設）": [
+        {
+          "name": "寝ぼけ顔（半目・ぼーっと焦点が合わない）",
+          "value": "half-asleep, sleepy eyes, dazed, parted lips, bedhead, unfocused eyes, ",
+          "desc": "まだ意識がはっきりせず、何が起きているか曖昧な寝ぼけ顔。"
+        },
+        {
+          "name": "うとうと無防備（まぶたが重そう・口元ゆるみ）",
+          "value": "drowsy, heavy eyelids, half-closed eyes, relaxed mouth, sleepy, ",
+          "desc": "眠気に勝てずガードが完全に下がっている無防備な状態。"
+        },
+        {
+          "name": "寝ぼけながら感じる（無自覚・うっすら赤面）",
+          "value": "half-asleep, sleepy blush, parted lips, furrowed brows, drowsy pleasure, ",
+          "desc": "夢うつつの中で刺激を受け、無自覚に反応している表情。"
+        },
+        {
+          "name": "「ん…？」寝起きに気づく瞬間（ぼんやり見上げ）",
+          "value": "just woke up, rubbing eyes, sleepy confusion, looking up, bedhead, ",
+          "desc": "目をこすりながらぼんやり状況に気づき始めた瞬間。"
+        },
+        {
+          "name": "無自覚・きょとん顔（純粋・天然）",
+          "value": "innocent expression, tilted head, wide-eyed, clueless, slight blush, ",
+          "desc": "自分がエッチな状況にいることに気づいていない天然・無自覚顔。"
+        }
+      ],
+      "小悪魔・からかい・Sっ気系": [
+        {
+          "name": "ニヤニヤ見下し（からかい）",
+          "value": "teasing smile, smug, looking down at viewer, half-closed eyes, ",
+          "desc": "相手をからかって楽しむ小悪魔スマイル。"
+        },
+        {
+          "name": "片眉を上げてニヤリ",
+          "value": "raised eyebrow, smirk, confident expression, ",
+          "desc": "余裕たっぷりの大人びた挑発顔。"
+        },
+        {
+          "name": "舌をチロッと出して挑発",
+          "value": "tongue out, teasing, wink, playful expression, ",
+          "desc": "あざとく舌を出して誘う仕草。"
+        },
+        {
+          "name": "勝ち誇ったドヤ顔",
+          "value": "triumphant smile, smug, narrowed eyes, ",
+          "desc": "イタズラが成功したような得意気な顔。"
+        },
+        {
+          "name": "悪戯っぽいウインク",
+          "value": "wink, mischievous smile, light blush, ",
+          "desc": "可愛い小悪魔系の定番ウインク。"
+        },
+        {
+          "name": "冷たい蔑み＋薄い笑み（Sっ気）",
+          "value": "condescending gaze, cold smirk, looking down on viewer, ",
+          "desc": "少し冷ややかでゾクッとする見下し表情。"
+        }
+      ],
+      "不機嫌・怒り・嫌悪系": [
+        {
+          "name": "怒り",
+          "value": "angry, "
+        },
+        {
+          "name": "激怒",
+          "value": "furious, "
+        },
+        {
+          "name": "不機嫌",
+          "value": "displeased, "
+        },
+        {
+          "name": "しかめっ面",
+          "value": "scowl, "
+        },
+        {
+          "name": "ふくれっ面",
+          "value": "pout, "
+        },
+        {
+          "name": "イライラ",
+          "value": "annoyed, "
+        },
+        {
+          "name": "目元に影",
+          "value": "shaded face, "
+        },
+        {
+          "name": "睨む",
+          "value": "glaring, "
+        },
+        {
+          "name": "嫌悪感",
+          "value": "disgust, "
+        },
+        {
+          "name": "軽蔑",
+          "value": "disdain, "
+        },
+        {
+          "name": "見下す",
+          "value": "looking down on, "
+        },
+        {
+          "name": "呆れる",
+          "value": "exasperated, "
+        }
+      ],
+      "悲しみ・泣き・驚き・恐怖系": [
+        {
+          "name": "涙目",
+          "value": "tears, "
+        },
+        {
+          "name": "悲しい",
+          "value": "sad, "
+        },
+        {
+          "name": "泣く",
+          "value": "crying, "
+        },
+        {
+          "name": "すすり泣き",
+          "value": "sobbing, "
+        },
+        {
+          "name": "絶望",
+          "value": "despair, "
+        },
+        {
+          "name": "がっかりする",
+          "value": "disappointed, "
+        },
+        {
+          "name": "涙ぐむ",
+          "value": "teary-eyed, "
+        },
+        {
+          "name": "顔を覆って泣く",
+          "value": "crying with face in hands, "
+        },
+        {
+          "name": "ビクッとした顔",
+          "value": "wince, "
+        },
+        {
+          "name": "ばれて焦る",
+          "value": "caught, "
+        },
+        {
+          "name": "驚く",
+          "value": "surprised, "
+        },
+        {
+          "name": "見開いて丸い口",
+          "value": "wide-eyed, :o, "
+        },
+        {
+          "name": "ショック",
+          "value": "shocked, "
+        },
+        {
+          "name": "唖然とする",
+          "value": "dumbfounded, "
+        },
+        {
+          "name": "パニック",
+          "value": "panicking, "
+        },
+        {
+          "name": "怖がる",
+          "value": "scared, "
+        },
+        {
+          "name": "恐怖",
+          "value": "horrified, "
+        }
+      ],
+      "その他・顔文字風": [
+        {
+          "name": "退屈",
+          "value": "bored, "
+        },
+        {
+          "name": "無表情",
+          "value": "expressionless, "
+        },
+        {
+          "name": "眠そう",
+          "value": "sleepy, "
+        },
+        {
+          "name": "疲れた",
+          "value": "tired, "
+        },
+        {
+          "name": "考え中",
+          "value": "thinking, "
+        },
+        {
+          "name": "ウィンク",
+          "value": "wink, "
+        },
+        {
+          "name": "+_+",
+          "value": "+_+, "
+        },
+        {
+          "name": ";_;",
+          "value": ";_;, "
+        },
+        {
+          "name": "o_o",
+          "value": "o_o, "
+        },
+        {
+          "name": ":>",
+          "value": ":>, "
+        },
+        {
+          "name": ";>",
+          "value": ";>, "
+        },
+        {
+          "name": ":<",
+          "value": ":<, "
+        },
+        {
+          "name": ":o",
+          "value": ":o, "
+        },
+        {
+          "name": ":)",
+          "value": ":), "
+        },
+        {
+          "name": ":(",
+          "value": ":(, "
+        },
+        {
+          "name": ":p",
+          "value": ":p, "
+        },
+        {
+          "name": ":q",
+          "value": ":q, "
+        },
+        {
+          "name": ";q",
+          "value": ";q, "
+        },
+        {
+          "name": "@_@",
+          "value": "@_@, "
+        },
+        {
+          "name": ":t",
+          "value": ":t, "
+        }
+      ]
+    },
+    "行為中・快楽・羞恥・拒絶・特殊系": {
+      "行為中・快楽・絶頂（エロ特化）": [
+        {
+          "name": "うっとり喘ぎ顔（基本・半開き口）",
+          "value": "panting, parted lips, half-closed eyes, heavy blush, flushed face, ",
+          "desc": "行為中の王道。息が荒くなり目が潤んでとろけ始めた表情。"
+        },
+        {
+          "name": "快楽に耐える・唇噛みしめ",
+          "value": "biting lower lip, enduring pleasure, furrowed eyebrows, heavy blush, sweat, ",
+          "desc": "声が出そうなのを必死に堪えて下唇を噛む色っぽい表情。"
+        },
+        {
+          "name": "目をギュッと瞑って感じる（没入）",
+          "value": "tightly closed eyes, furrowed brows, open mouth, panting, blush, ",
+          "desc": "快感に集中して目を強く閉じ、眉間にシワを寄せるリアルな反応。"
+        },
+        {
+          "name": "視線を合わせながら感じる（カメラ目線）",
+          "value": "looking at viewer, watery eyes, half-closed eyes, parted lips, heavy blush, ",
+          "desc": "相手の目を見つめながら快楽を受け入れている親密な表情。"
+        },
+        {
+          "name": "上目遣いで懇願・おねだり顔",
+          "value": "looking up at viewer, upturned eyes, watery eyes, pleading eyes, open mouth, blush, ",
+          "desc": "潤んだ瞳で「もっと」と訴えかけるような甘え・おねだり顔。"
+        },
+        {
+          "name": "快感で眉が下がる・切ないとろけ顔",
+          "value": "sad eyebrows, watery eyes, parted lips, flushed face, melting expression, ",
+          "desc": "気持ちよすぎて少し泣きそう・切なげにとろけた表情。"
+        },
+        {
+          "name": "頭が真っ白・焦点の合わない放心顔",
+          "value": "blank stare, unfocused eyes, open mouth, drooling, heavy blush, dazed, ",
+          "desc": "強い快感で思考が飛び、口元が緩んだ無防備な表情。"
+        },
+        {
+          "name": "絶頂・イク瞬間（のけぞり・痙攣）",
+          "value": "orgasm, climax, arching back, wide open mouth, tightly closed eyes, tears, trembling, ",
+          "desc": "頂点に達して息を呑み、涙が滲んで体が震える瞬間。"
+        },
+        {
+          "name": "白目・アヘ顔（強い絶頂・オーバー）",
+          "value": "ahegao, rolling eyes, long tongue out, drooling, heavy blush, sweat, ",
+          "desc": "理性が完全に飛んだ激しい絶頂の漫画的・強調表現。"
+        },
+        {
+          "name": "ハート目・快楽堕ちスマイル",
+          "value": "heart-shaped pupils, flushed face, drooling, ecstatic smile, melting expression, ",
+          "desc": "快楽に溺れて幸せそうに微笑む快楽堕ち表情。"
+        },
+        {
+          "name": "涙目・泣きながら感じる（強い刺激）",
+          "value": "crying, tears streaming, open mouth, heavy blush, pained but pleased, ",
+          "desc": "激しすぎる刺激や奥突きで涙を流しながら感じている表情。"
+        },
+        {
+          "name": "恥ずかしさで顔を背けながら感じる",
+          "value": "looking away, full-face blush, biting lip, watery eyes, embarrassed, ",
+          "desc": "見られる恥ずかしさと快感が混ざった、顔を背けた恥じらい反応。"
+        },
+        {
+          "name": "声我慢（口元を手で押さえる・必死）",
+          "value": "hand over own mouth, holding back voice, teary eyes, heavy blush, sweat, ",
+          "desc": "声を出せない状況で必死に口を押さえて耐えるスリル表情。"
+        },
+        {
+          "name": "余裕の誘惑・主導権スマイル（騎乗位・Sっ気）",
+          "value": "seductive smile, smirk, half-closed eyes, looking down at viewer, blush, ",
+          "desc": "自分が主導権を握って相手を責めながら楽しむ余裕の表情。"
+        },
+        {
+          "name": "事後の余韻・ぐったり脱力（ピロートーク）",
+          "value": "afterglow, exhausted smile, half-closed eyes, flushed face, messy hair, sweat, ",
+          "desc": "行為後の火照りと幸福感・脱力感が残る穏やかな表情。"
+        }
+      ],
+      "行為中・驚き・戸惑い・拒絶（ハプニング・強制系）": [
+        {
+          "name": "突然の挿入・刺激にびっくり（目を見開く）",
+          "value": "surprised, wide-eyed, gasping, open mouth, heavy blush, ",
+          "desc": "予想外のタイミングや深い刺激にハッと目を見開いて息を呑む瞬間。"
+        },
+        {
+          "name": "予想外の大きさ・深さに驚愕（ビクッ）",
+          "value": "shocked, wide-eyed, trembling, sweat, blush, parted lips, ",
+          "desc": "想像以上の刺激やサイズに驚いて体が強張る表情。"
+        },
+        {
+          "name": "「えっ…？」戸惑い・混乱（状況が追いつかない）",
+          "value": "confused, flustered, wide-eyed, furrowed brows, blush, ",
+          "desc": "何が起きているか分からず動揺している戸惑い顔。"
+        },
+        {
+          "name": "嫌がる・拒絶（眉を寄せて顔を背ける）",
+          "value": "reluctant, looking away, frowning, furrowed eyebrows, heavy blush, ",
+          "desc": "受け入れたくない気持ちを滲ませて視線を逸らす拒絶表現。"
+        },
+        {
+          "name": "明確な拒絶・睨みつけ（嫌悪＋怒り）",
+          "value": "glaring, disgust, angry, furrowed brows, clenching teeth, ",
+          "desc": "強い拒否感と怒り・嫌悪を込めて相手を睨みつける表情。"
+        },
+        {
+          "name": "涙目で睨む（悔しさ・屈辱・反発）",
+          "value": "glaring with tears, teary-eyed, angry blush, biting lip, ",
+          "desc": "涙を浮かべながらも必死に反発して睨み返すドラマティックな顔。"
+        },
+        {
+          "name": "「やめて…」怯え・恐怖（涙目・震え）",
+          "value": "scared, frightened, trembling, teary eyes, pale face, constricted pupils, ",
+          "desc": "強い恐怖や威圧感に怯えて震えている表情。"
+        },
+        {
+          "name": "必死に拒否・口元を固く結ぶ（抵抗）",
+          "value": "clenched teeth, tightly closed mouth, frowning, sweat, struggling, ",
+          "desc": "絶対に屈しないように歯を食いしばって耐える抵抗顔。"
+        },
+        {
+          "name": "拒絶しつつも快感に負ける（葛藤・くっ殺）",
+          "value": "reluctant, pained but pleased, heavy blush, watery eyes, biting lower lip, sweat, ",
+          "desc": "頭では拒絶しているのに体が反応してしまい葛藤している表情。"
+        },
+        {
+          "name": "軽蔑・冷めた目で見る（ジト目・蔑み）",
+          "value": "disdain, cold stare, jitome, unimpressed, disgusted expression, ",
+          "desc": "相手を冷たく見下しながら拒絶・軽蔑する表情。"
+        },
+        {
+          "name": "絶望・諦め（ハイライトなし・無気力）",
+          "value": "despair, empty eyes, no eye highlights, tears, lifeless expression, ",
+          "desc": "抵抗を諦めて瞳から光が消えた虚無・絶望顔。"
+        },
+        {
+          "name": "バレそう・見られて焦る（パニック・赤面）",
+          "value": "caught, panicking, wide-eyed, full-face blush, sweat, looking to the side, ",
+          "desc": "誰かに見られそう・見つかった瞬間の焦りとパニック顔。"
+        }
+      ],
+      "羞恥・我慢・葛藤・苦痛系": [
+        {
+          "name": "恥ずかしさに必死で耐える",
+          "value": "trying not to blush, embarrassed, averted eyes, biting lip, ",
+          "desc": "平静を装おうとして顔が真っ赤な状態。"
+        },
+        {
+          "name": "嫌がりつつも赤面（ツンデレ・葛藤）",
+          "value": "reluctant expression, frowning, heavy blush, looking away, ",
+          "desc": "口では嫌と言いつつ耳まで赤い表情。"
+        },
+        {
+          "name": "顔を背けて真っ赤になる",
+          "value": "looking away, full-face blush, shy, flustered, ",
+          "desc": "直視できずに視線を逸らした恥じらい顔。"
+        },
+        {
+          "name": "恥じらいの伏し目",
+          "value": "downcast eyes, shy smile, soft blush, ",
+          "desc": "目を伏せて静かに照れる上品な恥じらい。"
+        },
+        {
+          "name": "動揺して言葉が出ない（あわあわ）",
+          "value": "flustered, wide-eyed, stammering expression, heavy blush, ",
+          "desc": "想定外の展開にパニック気味の可愛い反応。"
+        },
+        {
+          "name": "苦痛",
+          "value": "painful, "
+        },
+        {
+          "name": "我慢する",
+          "value": "enduring, "
+        },
+        {
+          "name": "息を切らす",
+          "value": "panting, "
+        },
+        {
+          "name": "恍惚",
+          "value": "ecstasy, "
+        }
+      ],
+      "無防備・ボーッと・事後系": [
+        {
+          "name": "ぼんやり・虚ろな表情",
+          "value": "dazed, spaced out, parted lips, unfocused eyes, ",
+          "desc": "力が抜けて意識が飛んでいるような顔。"
+        },
+        {
+          "name": "余韻に浸る（事後・とろけ）",
+          "value": "afterglow, exhausted smile, flushed face, messy hair, panting, ",
+          "desc": "行為後の火照りと脱力感が残る表情。"
+        },
+        {
+          "name": "寝起き・とろーんとした眠気顔",
+          "value": "sleepy eyes, drowsy, half-closed eyes, bedhead, ",
+          "desc": "朝起きたばかりの無防備でゆるい表情。"
+        },
+        {
+          "name": "ぐったり脱力・息切れ",
+          "value": "exhausted, heavy breathing, panting, sweat, flushed skin, ",
+          "desc": "体力を消耗して息を整えている状態。"
+        },
+        {
+          "name": "口元がゆるんだ無防備顔",
+          "value": "slack-jawed, relaxed expression, slightly open mouth, ",
+          "desc": "ガードが完全に下がった無防備な顔。"
+        }
+      ],
+      "エロ（単体キーワード）": [
+        {
+          "name": "メスガキ",
+          "value": "mesugaki, "
+        },
+        {
+          "name": "アヘ顔",
+          "value": "ahegao, "
+        },
+        {
+          "name": "最高潮",
+          "value": "climax, "
+        },
+        {
+          "name": "焦点の合わない瞳",
+          "value": "vacant eyes, blank stare, hollow eyes, blurry eyes, "
+        },
+        {
+          "name": "震え・痙攣",
+          "value": "trembling, shuddering, trembling body, "
+        },
+        {
+          "name": "オーガズム",
+          "value": "orgasm, "
+        },
+        {
+          "name": "潮吹き",
+          "value": "squirting, "
+        },
+        {
+          "name": "挑発的な表情",
+          "value": "provocative eyes, seductive smirking, bedroom eyes, "
+        },
+        {
+          "name": "恍惚・とろけた表情",
+          "value": "ecstasy, trance, melting expression, "
+        },
+        {
+          "name": "情欲に満ちた顔",
+          "value": "lustful eyes, hungry gaze, "
+        },
+        {
+          "name": "苦痛と快楽の混濁",
+          "value": "pained but pleased, mixed feelings, distorted expression, "
+        }
+      ],
+      "病み・ヤンデレ・虚無系": [
+        {
+          "name": "ハイライトのない瞳（虚無・病み）",
+          "value": "empty eyes, no eye highlights, expressionless, ",
+          "desc": "瞳の光が消えたダーク・病み系の定番。"
+        },
+        {
+          "name": "ヤンデレの狂気スマイル",
+          "value": "yandere, crazed smile, dilated pupils, blush, ",
+          "desc": "執着と狂気が滲むゾクッとする笑顔。"
+        },
+        {
+          "name": "顔の上半分に影（不穏・圧）",
+          "value": "shaded face, shadow over eyes, ominous expression, ",
+          "desc": "目元が影で隠れた不穏・ミステリアスな演出。"
+        },
+        {
+          "name": "冷たく無関心なジト目",
+          "value": "cold stare, jitome, unimpressed, expressionless, ",
+          "desc": "感情の温度が低いクール・冷徹な眼差し。"
+        }
+      ]
+    }
+  },
+  "11. 衣類の有無・乱れ・半脱ぎ": {
+    "衣類の有無（基本）": {
       "全裸": [
         {
           "name": "全裸",
@@ -5315,9 +5319,268 @@
           "desc": "服と下着は全部脱いで靴下・ニーハイだけ履いたまま。"
         }
       ]
+    },
+    "着衣・下着の乱れ・静止状態": {
+      "パンティ・タイツの静止状態（半脱ぎ・引っかかり・ずれ）": [
+        {
+          "name": "パンティが横にずれたまま（ずらし状態）",
+          "value": "panties aside, shifted panties, ",
+          "desc": "クロッチ部分が横にずらされたまま維持されている状態。"
+        },
+        {
+          "name": "パンティが太ももまで下がったまま",
+          "value": "panties around thighs, ",
+          "desc": "太もものあたりで止まっている半脱ぎ状態。"
+        },
+        {
+          "name": "パンティが膝まで下がったまま",
+          "value": "panties around knees, ",
+          "desc": "膝の高さまでずり下げたまま静止している状態。"
+        },
+        {
+          "name": "パンティが足首まで下がったまま",
+          "value": "panties around ankles, ",
+          "desc": "両足首のところまで完全に下げ切った状態。"
+        },
+        {
+          "name": "片足にだけパンティが引っかかっている",
+          "value": "panties on one leg, panties around one leg, ",
+          "desc": "片脚だけ抜いて、もう片方の脚にパンティが引っかかったままの状態。"
+        },
+        {
+          "name": "片足の足首にパンティが絡まっている",
+          "value": "panties around one ankle, ",
+          "desc": "片方の足首にだけパンティがぶら下がっている生々しい状態。"
+        },
+        {
+          "name": "パンティの前側だけ下がった半脱ぎ",
+          "value": "panties pulled down, half-removed panties, ",
+          "desc": "フロント部分だけ腰の下まで下がった状態。"
+        },
+        {
+          "name": "パンティのゴムが大きく上に見えている",
+          "value": "exposed panties waistband, high-waist panty peek, sagging pants, ",
+          "desc": "ボトムスが下がって下着のゴムベルトが大きく露出。"
+        },
+        {
+          "name": "パンティが股・お尻に食い込んだまま",
+          "value": "wedgie, panties riding up, tight panties, ",
+          "desc": "お尻や秘部に布地が食い込んで固定された状態。"
+        },
+        {
+          "name": "脱いだパンティが床・ベッドに落ちている",
+          "value": "removed panties, panties on floor, ",
+          "desc": "完全に脱ぎ捨てられて近くに落ちている状態。"
+        },
+        {
+          "name": "パンスト・タイツが太もも/膝まで下がったまま",
+          "value": "pantyhose around thighs, pulled down pantyhose, ",
+          "desc": "ストッキングやタイツが途中まで下ろされたままの状態。"
+        },
+        {
+          "name": "パンスト・タイツの股部分だけ破れている（クロッチ破れ）",
+          "value": "torn pantyhose, ripped crotch, crotchless pantyhose, ",
+          "desc": "履いたままのタイツの秘部周辺だけ破れて露出している状態。"
+        }
+      ],
+      "スカート・ズボンの静止状態（たくし上げ維持・半脱ぎ）": [
+        {
+          "name": "スカートが腰までたくし上がったまま",
+          "value": "lifted skirt, skirt hiked up, skirt lift, ",
+          "desc": "スカートがめくれ上がって腰に溜まったままの状態。"
+        },
+        {
+          "name": "スカートが後ろだけめくれ上がったまま",
+          "value": "lifted skirt from behind, ass visible, ",
+          "desc": "後ろ側だけ捲れてお尻や下着が丸見えの状態。"
+        },
+        {
+          "name": "スカートが太もも・膝までずり落ちたまま",
+          "value": "skirt around thighs, dropped skirt, ",
+          "desc": "ウエストから落ちて太もも〜膝に引っかかっている状態。"
+        },
+        {
+          "name": "スカートが足首まで落ちたまま",
+          "value": "skirt around ankles, ",
+          "desc": "足元まで完全にずり落ちた状態。"
+        },
+        {
+          "name": "ズボン・ショーパンが腰・太ももまで下がったまま",
+          "value": "pants around thighs, pants around hips, partially dropped trousers, ",
+          "desc": "ズボンやショートパンツが太ももあたりで止まった半脱ぎ。"
+        },
+        {
+          "name": "ズボン・ショーパンが膝まで下がったまま",
+          "value": "pants around knees, ",
+          "desc": "膝の高さまで下ろしたままの状態。"
+        },
+        {
+          "name": "ズボン・ショーパンが足首まで下がったまま",
+          "value": "pants around ankles, ",
+          "desc": "足首まで完全に下ろしたままの状態。"
+        },
+        {
+          "name": "片足だけズボン・ショーパンが引っかかっている",
+          "value": "pants on one leg, ",
+          "desc": "片脚だけ抜いてもう片方の脚に引っかかった状態。"
+        },
+        {
+          "name": "ズボンのチャック・ボタンが開いたまま",
+          "value": "unbuttoned pants, unzipped fly, open fly, ",
+          "desc": "フロントのファスナーやボタンが開けっ放しの状態。"
+        }
+      ],
+      "ブラ・上半身下着の静止状態（ずれ・外れ・露出）": [
+        {
+          "name": "ブラが胸の上にずり上がったまま（胸露出）",
+          "value": "lifted bra, bra above breasts, breasts out, ",
+          "desc": "ブラを上に捲り上げて胸の上に乗せたままの状態。"
+        },
+        {
+          "name": "ブラが胸の下にずり落ちたまま（カップ下ずらし）",
+          "value": "pulled down bra, bra under breasts, breasts out, ",
+          "desc": "カップを下にずらして胸の下に引っ掛けたままの状態。"
+        },
+        {
+          "name": "片方のカップだけずれて片乳露出",
+          "value": "one breast out, bra aside, ",
+          "desc": "片側のカップだけずれて片方の胸が露出した状態。"
+        },
+        {
+          "name": "ブラのホックが外れてゆるんだ状態",
+          "value": "unhooked bra, loose bra, ",
+          "desc": "後ろのホックが外れてブラが浮いている無防備な状態。"
+        },
+        {
+          "name": "ブラの片方の肩紐が落ちたまま",
+          "value": "bra strap slip, off-shoulder bra strap, ",
+          "desc": "片側の肩紐が腕にずり落ちたままの状態。"
+        },
+        {
+          "name": "ブラが完全に露出している状態",
+          "value": "exposed bra, visible underwear, unbuttoned with bra showing, ",
+          "desc": "上着が開いて下着が隠さず露出している状態。"
+        },
+        {
+          "name": "下着の紐・リボンがほどけかけ",
+          "value": "loose straps, untying ribbon lingerie, about to slip off, ",
+          "desc": "セクシーな紐やリボンがほどけかかっているスリリングな状態。"
+        }
+      ],
+      "トップス・シャツ・上着の静止状態（たくし上げ・はだけ・片袖）": [
+        {
+          "name": "トップス・シャツが胸の上までたくし上がったまま",
+          "value": "lifted shirt, shirt hiked up, clothes lift, breasts out, ",
+          "desc": "シャツやニットが胸の上まで捲れ上がったままの状態。"
+        },
+        {
+          "name": "シャツの裾がめくれてお腹・下着が見えている",
+          "value": "lifted shirt, midriff, stomach visible, ",
+          "desc": "裾が上がってお腹や下着のラインが覗いたままの状態。"
+        },
+        {
+          "name": "シャツのボタンが途中まで外れてはだけた状態",
+          "value": "partially unbuttoned shirt, open collar, cleavage peek, ",
+          "desc": "胸元のボタンが複数外れて谷間や下着が覗く状態。"
+        },
+        {
+          "name": "ボタンが全部外れて前が全開のシャツ",
+          "value": "fully unbuttoned shirt, open shirt, exposed chest, ",
+          "desc": "フロントのボタンがすべて外され、インナーや素肌が丸見え。"
+        },
+        {
+          "name": "片方の肩がすっぽり落ちた服",
+          "value": "off-shoulder clothes, dropped shoulder, asymmetrical top, ",
+          "desc": "片側の肩と鎖骨が無防備に露出している状態。"
+        },
+        {
+          "name": "上着・シャツが片袖だけ抜けてずり落ちた状態",
+          "value": "one sleeve off, jacket off shoulders, partially undressed, ",
+          "desc": "片腕だけ袖を抜いてだらしなくはだけた半脱ぎ状態。"
+        },
+        {
+          "name": "ジャケット・カーデが肘に引っかかった半脱ぎ",
+          "value": "jacket around elbows, partially removed jacket, ",
+          "desc": "両肩からずり落ちて肘のあたりに引っかかったままの状態。"
+        },
+        {
+          "name": "制服・スーツの着崩し（ネクタイ緩め・シャツ出し）",
+          "value": "untucked shirt, loosened necktie, messy uniform, ",
+          "desc": "シャツの裾が出てネクタイやリボンが緩んだままの状態。"
+        },
+        {
+          "name": "襟元が大きく広がっただらしない着こなし",
+          "value": "wide neckline, sagging collar, slouchy clothes, ",
+          "desc": "首元が大きく開き、デコルテから胸元が無防備に覗く状態。"
+        },
+        {
+          "name": "丈が短すぎてお腹・下着が見える状態",
+          "value": "too short clothes, riding up clothes, midriff and panties visible, ",
+          "desc": "サイズが合わず丈が上がりすぎてしまっている状態。"
+        }
+      ],
+      "靴下・靴・小物の乱れ状態": [
+        {
+          "name": "片方だけ靴下・ニーソがずり落ちている",
+          "value": "sagging socks, one sock down, loose thighhighs, ",
+          "desc": "片脚の靴下だけずり下がった無防備・だらしなさ。"
+        },
+        {
+          "name": "片方だけ靴下を脱いだ状態",
+          "value": "one sock, single sock, mismatched legwear, ",
+          "desc": "片足は素足、もう片足だけ靴下を履いたままの状態。"
+        },
+        {
+          "name": "靴を脱いで足元に散らばっている",
+          "value": "shoes removed, shoes on floor, ",
+          "desc": "靴を脱ぎ捨てたままの状態。"
+        },
+        {
+          "name": "片方だけ靴が脱げている",
+          "value": "single shoe, one shoe off, ",
+          "desc": "片方の靴だけ脱げてしまったハプニング・事後感。"
+        },
+        {
+          "name": "メガネが鼻先までずり落ちている",
+          "value": "glasses slipping down, crooked glasses, ",
+          "desc": "眼鏡が傾いたりずり落ちたりしたままの状態。"
+        }
+      ],
+      "生地・服のダメージ・濡れ・汚れ状態": [
+        {
+          "name": "濡れて肌にぴったり張り付く服",
+          "value": "wet clothes, clinging clothes, translucent fabric, ",
+          "desc": "雨や水で濡れて体のラインや下着がくっきり浮き出る状態。"
+        },
+        {
+          "name": "部分的に破れた服（裂け目・スリット）",
+          "value": "torn clothes, ripped fabric, clothes damage, ",
+          "desc": "引っかかったり裂けたりして服が破れ、肌が覗いている状態。"
+        },
+        {
+          "name": "服が大きく破けてボロボロ",
+          "value": "shredded clothes, heavily torn clothes, ",
+          "desc": "広範囲に引き裂かれた過激なダメージ状態。"
+        },
+        {
+          "name": "汗でじっとり湿った服（張り付き）",
+          "value": "sweaty clothes, sweat stains, clinging fabric, ",
+          "desc": "汗が染み込んで肌に張り付いた生々しい状態。"
+        },
+        {
+          "name": "服に精液・愛液が付着した状態",
+          "value": "cum on clothes, stained clothes, messy clothes, ",
+          "desc": "衣類に体液が飛び散ったり染みたりした事後状態。"
+        },
+        {
+          "name": "前後が逆・乱れた着こなし",
+          "value": "messy clothes, backward clothes, disheveled outfit, ",
+          "desc": "あわてて着たような、どこかアンバランスで乱れた姿。"
+        }
+      ]
     }
   },
-  "9. 服装": {
+  "12. 年齢別コーデ・制服・OL・男性": {
     "【10代・JC/JK】休日私服コーデ（全12系統）": {
       "カジュアル・韓国ストリート・スポーティー": [
         {
@@ -5660,6 +5923,256 @@
         }
       ]
     },
+    "JK制服セット": {
+      "【セット】白シャツ×グレープリーツミニ（王道JKプリセット）": [
+        {
+          "name": "【JKセット】王道夏服（半袖白ワイシャツ×グレープリーツミニ×白アンクル）",
+          "value": "school uniform, short sleeves, white shirt, button up, gray pleated miniskirt, red school ribbon, white ankle socks, black leather loafers, ",
+          "desc": "白ワイシャツ＋グレープリーツミニ＋赤リボン＋白アンクルの鉄板夏スタイル。"
+        },
+        {
+          "name": "【JKセット】清楚王道（長袖白ワイシャツ×グレープリーツミニ×紺ハイソ）",
+          "value": "school uniform, long sleeves, white shirt, button up, gray pleated miniskirt, red school ribbon, dark navy knee socks, black leather loafers, ",
+          "desc": "長袖白ワイシャツ＋グレープリーツミニ＋紺ハイソックスの正統派スタイル。"
+        },
+        {
+          "name": "【JKセット】ベージュカーデ×赤リボン（白ワイシャツ×グレープリーツミニ×紺ハイソ）",
+          "value": "school uniform, beige cardigan, white shirt, red school ribbon, gray pleated miniskirt, dark navy knee socks, black leather loafers, ",
+          "desc": "大人気ベージュカーディガン＋赤リボン＋グレープリーツミニの王道JKコーデ。"
+        },
+        {
+          "name": "【JKセット】紺カーデ×赤ネクタイ（白ワイシャツ×グレープリーツミニ×白ハイソ）",
+          "value": "school uniform, navy cardigan, white shirt, red necktie, gray pleated miniskirt, white knee socks, black leather loafers, ",
+          "desc": "引き締め紺カーデ＋赤ネクタイ＋白ハイソックスの優等生・清楚バランス。"
+        },
+        {
+          "name": "【JKセット】白カーデ×紺リボン（白ワイシャツ×グレープリーツミニ×黒ニーソ）",
+          "value": "school uniform, white cardigan, white shirt, navy school ribbon, gray pleated miniskirt, black thighhighs, black leather loafers, ",
+          "desc": "ふんわり白カーデ＋紺リボン＋黒ニーソ（絶対領域）のフェミニンJK。"
+        },
+        {
+          "name": "【JKセット】グレーカーデ×ゆるネクタイ（白ワイシャツ×グレープリーツミニ×ルーズソックス）",
+          "value": "school uniform, gray cardigan, white shirt, loosened red necktie, gray pleated miniskirt, loose socks, brown leather loafers, ",
+          "desc": "グレーカーデ＋緩めたネクタイ＋白ルーズソックスの今どきギャル寄り着崩し。"
+        },
+        {
+          "name": "【JKセット】黒カーデ×チェックリボン（白ワイシャツ×グレープリーツミニ×黒タイツ）",
+          "value": "school uniform, black cardigan, white shirt, plaid school ribbon, gray pleated miniskirt, opaque black tights, black leather loafers, ",
+          "desc": "黒カーデ＋80D黒タイツで引き締める秋冬の大人っぽJKスタイル。"
+        },
+        {
+          "name": "【JKセット】紺ニットベスト×赤リボン（白ワイシャツ×グレープリーツミニ×紺ハイソ）",
+          "value": "school uniform, navy knit vest, sleeveless sweater, white shirt, red school ribbon, gray pleated miniskirt, dark navy knee socks, black leather loafers, ",
+          "desc": "春秋の定番。白ワイシャツの袖と紺ベストのコントラストが映えるスタイル。"
+        },
+        {
+          "name": "【JKセット】白ニットベスト×紺ネクタイ（白ワイシャツ×グレープリーツミニ×白アンクル）",
+          "value": "school uniform, white knit vest, sleeveless sweater, short sleeves, white shirt, navy necktie, gray pleated miniskirt, white ankle socks, brown leather loafers, ",
+          "desc": "爽やかな白ベスト×半袖白シャツ×グレープリーツミニの初夏コーデ。"
+        },
+        {
+          "name": "【JKセット】紺ブレザー王道（白ワイシャツ×グレープリーツミニ×赤リボン×80D黒タイツ）",
+          "value": "school uniform, navy blazer, white shirt, red school ribbon, gray pleated miniskirt, opaque black tights, black leather loafers, ",
+          "desc": "紺ブレザー＋白ワイシャツ＋グレープリーツミニ＋赤リボン＋黒タイツの冬王道。"
+        },
+        {
+          "name": "【JKセット】紺ブレザー×黒ニーソ（白ワイシャツ×グレープリーツミニ×赤ネクタイ）",
+          "value": "school uniform, navy blazer, white shirt, red necktie, gray pleated miniskirt, black thighhighs, zettai ryouiki, black leather loafers, ",
+          "desc": "ブレザー＋グレープリーツミニ＋黒オーバーニーで絶対領域を強調。"
+        },
+        {
+          "name": "【JKセット】着崩しワイシャツ1枚（第一ボタン開け×グレープリーツミニ×透け黒タイツ）",
+          "value": "school uniform, white shirt, partially unbuttoned shirt, rolled up sleeves, no ribbon, gray pleated miniskirt, sheer black pantyhose, black leather loafers, ",
+          "desc": "リボンなしで第一ボタンを外し、袖を捲った放課後の無防備・ラフな着崩し。"
+        }
+      ],
+      "セーラー服詳細": [
+        {
+          "name": "夏服",
+          "value": "summer serafuku, "
+        },
+        {
+          "name": "冬服",
+          "value": "winter serafuku, "
+        }
+      ],
+      "ブレザー詳細": [
+        {
+          "name": "学校エンブレム",
+          "value": "school crest on blazer, "
+        },
+        {
+          "name": "長袖白ワイシャツ",
+          "value": "long sleeves, white shirt, button up, "
+        },
+        {
+          "name": "半袖白ワイシャツ",
+          "value": "short sleeves, white shirt, button up, "
+        },
+        {
+          "name": "Vネックセーター",
+          "value": "navy v-neck sweater, school sweater, "
+        },
+        {
+          "name": "カーディガン",
+          "value": "beige cardigan, knitwear, buttons, "
+        },
+        {
+          "name": "ニットベスト",
+          "value": "knit vest, sleeveless sweater, v-neck, "
+        },
+        {
+          "name": "スクールリボン",
+          "value": "red school ribbon, red bow tie, "
+        },
+        {
+          "name": "スクールネクタイ",
+          "value": "red necktie, red striped tie, "
+        },
+        {
+          "name": "チェックスカート",
+          "value": "plaid mini skirt, checkered skirt, "
+        },
+        {
+          "name": "プリーツスカート",
+          "value": "plaid mini skirt, dark gray skirt, "
+        }
+      ],
+      "体操服詳細": [
+        {
+          "name": "学校指定ジャージ（上）",
+          "value": "school tracksuit jacket, zip-up, "
+        },
+        {
+          "name": "ジャージの裾捲り",
+          "value": "tracksuit pants, rolled up sleeves, "
+        },
+        {
+          "name": "体操着（Tシャツ）",
+          "value": "gym shirt, school t-shirt, "
+        },
+        {
+          "name": "ハーフパンツ",
+          "value": "gym shorts, half pants, "
+        },
+        {
+          "name": "ブルマ（レトロ）",
+          "value": "buruma, gym bloomers, vintage gym shorts, "
+        }
+      ]
+    },
+    "男性の服装（シンプル）": {
+      "男性：全裸・半裸・下着のみ": [
+        {
+          "name": "男性：全裸（何もない）",
+          "value": "nude male, naked male, ",
+          "desc": "男性側が完全に全裸の状態。"
+        },
+        {
+          "name": "男性：上半身裸（ズボン・パンツあり）",
+          "value": "shirtless male, bare chest male, wearing pants, ",
+          "desc": "上だけ脱いで下半身はズボンやパンツを履いている状態。"
+        },
+        {
+          "name": "男性：上半身着衣・下半身裸（ボトムレス）",
+          "value": "male wearing shirt, bottomless male, ",
+          "desc": "シャツやスーツ上着は着たまま下半身だけ脱いでいる状態。"
+        },
+        {
+          "name": "男性：ズボン・パンツを下げた半脱ぎ（着衣セックス用）",
+          "value": "male pants around ankles, male pants pulled down, clothed male, ",
+          "desc": "服を着たままズボンと下着だけ膝〜足首まで下げた状態。"
+        },
+        {
+          "name": "男性：チャックだけ開けて露出（着衣）",
+          "value": "male unzipped pants, penis out of fly, clothed male, ",
+          "desc": "スーツやズボンの前チャックだけ開けて出した状態。"
+        },
+        {
+          "name": "男性：下着のみ（ボクサーパンツ・トランクス）",
+          "value": "male in underwear, boxer briefs, shirtless male, ",
+          "desc": "下着1枚だけの状態。"
+        }
+      ],
+      "男性：スーツ・ビジネス（オフィス・大人）": [
+        {
+          "name": "男性：黒・紺ビジネススーツ（フル着用）",
+          "value": "male in suit, black business suit, necktie, ",
+          "desc": "ジャケット・ネクタイまでしっかり着たスーツ姿。"
+        },
+        {
+          "name": "男性：スーツ（ネクタイ緩め・着崩し）",
+          "value": "male in suit, loosened necktie, unbuttoned collar, ",
+          "desc": "ネクタイを緩めて少し着崩した仕事終わり・残業風。"
+        },
+        {
+          "name": "男性：ワイシャツ＆スラックス（ジャケット脱ぎ）",
+          "value": "male in white dress shirt, necktie, dress pants, ",
+          "desc": "ジャケットを脱いでYシャツとスラックスになった姿。"
+        },
+        {
+          "name": "男性：白衣・ドクター（病院・保健室）",
+          "value": "male doctor, white lab coat, dress shirt, ",
+          "desc": "医者・保健医・研究者シチュエーション向け。"
+        }
+      ],
+      "男性：学生服（学園シチュエーション）": [
+        {
+          "name": "男性：学ラン（黒詰襟）",
+          "value": "male school uniform, gakuran, ",
+          "desc": "王道の黒学ランを着た男子学生。"
+        },
+        {
+          "name": "男性：ブレザー制服（ネクタイ）",
+          "value": "male school uniform, navy blazer, necktie, ",
+          "desc": "ブレザー制服を着た男子高校生。"
+        },
+        {
+          "name": "男性：夏制服（白ワイシャツ×学生ズボン）",
+          "value": "male school uniform, short sleeve white shirt, school pants, ",
+          "desc": "夏の半袖白シャツ＋学生ズボンの男子学生。"
+        },
+        {
+          "name": "男性：体操服・部活ジャージ",
+          "value": "male tracksuit, gym uniform, athletic wear, ",
+          "desc": "部活や体育館倉庫シーン向けのジャージ・体操服姿。"
+        }
+      ],
+      "男性：水着・お風呂・私服": [
+        {
+          "name": "男性：水着（サーフパンツ・海パン）",
+          "value": "male swimsuit, swim trunks, shirtless male, ",
+          "desc": "海・プール向けのトランクス型水着。"
+        },
+        {
+          "name": "男性：競泳パンツ（ブーメラン・スパッツ）",
+          "value": "male speedo, tight swim briefs, shirtless male, ",
+          "desc": "屋内プール・水泳部向けのタイトな競泳水着。"
+        },
+        {
+          "name": "男性：バスローブ・腰タオル（お風呂・ホテル）",
+          "value": "male wearing bathrobe, towel around waist, shirtless male, ",
+          "desc": "お風呂上がりやラブホテル・温泉シーン向け。"
+        },
+        {
+          "name": "男性：浴衣・甚平（温泉・夏祭り）",
+          "value": "male wearing yukata, japanese clothes, ",
+          "desc": "旅館や夏祭りシチュエーション向けの和装。"
+        },
+        {
+          "name": "男性：普段着（Tシャツ・ジーンズ）",
+          "value": "male casual clothes, t-shirt, jeans, ",
+          "desc": "シンプルな日常の私服。"
+        },
+        {
+          "name": "男性：パーカー・部屋着（スウェット）",
+          "value": "male in hoodie, sweatpants, casual loungewear, ",
+          "desc": "自室やお泊まりシーン向けのリラックス部屋着。"
+        }
+      ]
+    }
+  },
+  "13. 服装パーツ（上下・靴下・靴）": {
     "トレンド私服（系統別アイテム）": {
       "ガーリー・スナ系・バレエコア": [
         {
@@ -5817,144 +6330,6 @@
         {
           "name": "かぎ針編みベスト＋小花柄ワンピ（森ガール）",
           "value": "crochet vest, floral maxi dress, cottagecore, "
-        }
-      ]
-    },
-    "JKセット": {
-      "【セット】白シャツ×グレープリーツミニ（王道JKプリセット）": [
-        {
-          "name": "【JKセット】王道夏服（半袖白ワイシャツ×グレープリーツミニ×白アンクル）",
-          "value": "school uniform, short sleeves, white shirt, button up, gray pleated miniskirt, red school ribbon, white ankle socks, black leather loafers, ",
-          "desc": "白ワイシャツ＋グレープリーツミニ＋赤リボン＋白アンクルの鉄板夏スタイル。"
-        },
-        {
-          "name": "【JKセット】清楚王道（長袖白ワイシャツ×グレープリーツミニ×紺ハイソ）",
-          "value": "school uniform, long sleeves, white shirt, button up, gray pleated miniskirt, red school ribbon, dark navy knee socks, black leather loafers, ",
-          "desc": "長袖白ワイシャツ＋グレープリーツミニ＋紺ハイソックスの正統派スタイル。"
-        },
-        {
-          "name": "【JKセット】ベージュカーデ×赤リボン（白ワイシャツ×グレープリーツミニ×紺ハイソ）",
-          "value": "school uniform, beige cardigan, white shirt, red school ribbon, gray pleated miniskirt, dark navy knee socks, black leather loafers, ",
-          "desc": "大人気ベージュカーディガン＋赤リボン＋グレープリーツミニの王道JKコーデ。"
-        },
-        {
-          "name": "【JKセット】紺カーデ×赤ネクタイ（白ワイシャツ×グレープリーツミニ×白ハイソ）",
-          "value": "school uniform, navy cardigan, white shirt, red necktie, gray pleated miniskirt, white knee socks, black leather loafers, ",
-          "desc": "引き締め紺カーデ＋赤ネクタイ＋白ハイソックスの優等生・清楚バランス。"
-        },
-        {
-          "name": "【JKセット】白カーデ×紺リボン（白ワイシャツ×グレープリーツミニ×黒ニーソ）",
-          "value": "school uniform, white cardigan, white shirt, navy school ribbon, gray pleated miniskirt, black thighhighs, black leather loafers, ",
-          "desc": "ふんわり白カーデ＋紺リボン＋黒ニーソ（絶対領域）のフェミニンJK。"
-        },
-        {
-          "name": "【JKセット】グレーカーデ×ゆるネクタイ（白ワイシャツ×グレープリーツミニ×ルーズソックス）",
-          "value": "school uniform, gray cardigan, white shirt, loosened red necktie, gray pleated miniskirt, loose socks, brown leather loafers, ",
-          "desc": "グレーカーデ＋緩めたネクタイ＋白ルーズソックスの今どきギャル寄り着崩し。"
-        },
-        {
-          "name": "【JKセット】黒カーデ×チェックリボン（白ワイシャツ×グレープリーツミニ×黒タイツ）",
-          "value": "school uniform, black cardigan, white shirt, plaid school ribbon, gray pleated miniskirt, opaque black tights, black leather loafers, ",
-          "desc": "黒カーデ＋80D黒タイツで引き締める秋冬の大人っぽJKスタイル。"
-        },
-        {
-          "name": "【JKセット】紺ニットベスト×赤リボン（白ワイシャツ×グレープリーツミニ×紺ハイソ）",
-          "value": "school uniform, navy knit vest, sleeveless sweater, white shirt, red school ribbon, gray pleated miniskirt, dark navy knee socks, black leather loafers, ",
-          "desc": "春秋の定番。白ワイシャツの袖と紺ベストのコントラストが映えるスタイル。"
-        },
-        {
-          "name": "【JKセット】白ニットベスト×紺ネクタイ（白ワイシャツ×グレープリーツミニ×白アンクル）",
-          "value": "school uniform, white knit vest, sleeveless sweater, short sleeves, white shirt, navy necktie, gray pleated miniskirt, white ankle socks, brown leather loafers, ",
-          "desc": "爽やかな白ベスト×半袖白シャツ×グレープリーツミニの初夏コーデ。"
-        },
-        {
-          "name": "【JKセット】紺ブレザー王道（白ワイシャツ×グレープリーツミニ×赤リボン×80D黒タイツ）",
-          "value": "school uniform, navy blazer, white shirt, red school ribbon, gray pleated miniskirt, opaque black tights, black leather loafers, ",
-          "desc": "紺ブレザー＋白ワイシャツ＋グレープリーツミニ＋赤リボン＋黒タイツの冬王道。"
-        },
-        {
-          "name": "【JKセット】紺ブレザー×黒ニーソ（白ワイシャツ×グレープリーツミニ×赤ネクタイ）",
-          "value": "school uniform, navy blazer, white shirt, red necktie, gray pleated miniskirt, black thighhighs, zettai ryouiki, black leather loafers, ",
-          "desc": "ブレザー＋グレープリーツミニ＋黒オーバーニーで絶対領域を強調。"
-        },
-        {
-          "name": "【JKセット】着崩しワイシャツ1枚（第一ボタン開け×グレープリーツミニ×透け黒タイツ）",
-          "value": "school uniform, white shirt, partially unbuttoned shirt, rolled up sleeves, no ribbon, gray pleated miniskirt, sheer black pantyhose, black leather loafers, ",
-          "desc": "リボンなしで第一ボタンを外し、袖を捲った放課後の無防備・ラフな着崩し。"
-        }
-      ],
-      "セーラー服詳細": [
-        {
-          "name": "夏服",
-          "value": "summer serafuku, "
-        },
-        {
-          "name": "冬服",
-          "value": "winter serafuku, "
-        }
-      ],
-      "ブレザー詳細": [
-        {
-          "name": "学校エンブレム",
-          "value": "school crest on blazer, "
-        },
-        {
-          "name": "長袖白ワイシャツ",
-          "value": "long sleeves, white shirt, button up, "
-        },
-        {
-          "name": "半袖白ワイシャツ",
-          "value": "short sleeves, white shirt, button up, "
-        },
-        {
-          "name": "Vネックセーター",
-          "value": "navy v-neck sweater, school sweater, "
-        },
-        {
-          "name": "カーディガン",
-          "value": "beige cardigan, knitwear, buttons, "
-        },
-        {
-          "name": "ニットベスト",
-          "value": "knit vest, sleeveless sweater, v-neck, "
-        },
-        {
-          "name": "スクールリボン",
-          "value": "red school ribbon, red bow tie, "
-        },
-        {
-          "name": "スクールネクタイ",
-          "value": "red necktie, red striped tie, "
-        },
-        {
-          "name": "チェックスカート",
-          "value": "plaid mini skirt, checkered skirt, "
-        },
-        {
-          "name": "プリーツスカート",
-          "value": "plaid mini skirt, dark gray skirt, "
-        }
-      ],
-      "体操服詳細": [
-        {
-          "name": "学校指定ジャージ（上）",
-          "value": "school tracksuit jacket, zip-up, "
-        },
-        {
-          "name": "ジャージの裾捲り",
-          "value": "tracksuit pants, rolled up sleeves, "
-        },
-        {
-          "name": "体操着（Tシャツ）",
-          "value": "gym shirt, school t-shirt, "
-        },
-        {
-          "name": "ハーフパンツ",
-          "value": "gym shorts, half pants, "
-        },
-        {
-          "name": "ブルマ（レトロ）",
-          "value": "buruma, gym bloomers, vintage gym shorts, "
         }
       ]
     },
@@ -6786,7 +7161,9 @@
           "value": "tabi, "
         }
       ]
-    },
+    }
+  },
+  "14. コスプレ・エロ衣装・水着": {
     "コスプレ": {
       "メイド": [
         {
@@ -6821,10 +7198,6 @@
           "name": "【セット】王道バニーガール",
           "value": "bunny girl, playboy bunny, black leotard, fake rabbit ears, bunny tail, bowtie, wrist cuffs, fishnets, high heels, ",
           "desc": "光沢レオタード＋うさ耳＋網タイツの完全セット。"
-        },
-        {
-          "name": "【単品】うさ耳カチューシャ",
-          "value": "fake rabbit ears, bunny ear headband, "
         },
         {
           "name": "【単品】ハイレグバニーレオタード",
@@ -6892,10 +7265,6 @@
         {
           "name": "【単品】タイトミニスカート（紺・黒）",
           "value": "tight miniskirt, navy skirt, "
-        },
-        {
-          "name": "【単品】手錠（小物・腰付け）",
-          "value": "handcuffs, "
         }
       ],
       "チャイナドレス・中華": [
@@ -7220,10 +7589,6 @@
           "value": "slingshot swimsuit, "
         },
         {
-          "name": "【単品】マイクロビキニ（単品）",
-          "value": "micro bikini, "
-        },
-        {
           "name": "【単品】ハイレグV字レオタード",
           "value": "highleg leotard, shiny leotard, "
         }
@@ -7390,6 +7755,108 @@
         }
       ]
     },
+    "水着": {
+      "色": [
+        {
+          "name": "白",
+          "value": "white "
+        },
+        {
+          "name": "黒",
+          "value": "black "
+        },
+        {
+          "name": "ピンク",
+          "value": "pink "
+        },
+        {
+          "name": "青",
+          "value": "blue "
+        },
+        {
+          "name": "紺",
+          "value": "navy "
+        },
+        {
+          "name": "緑",
+          "value": "green "
+        },
+        {
+          "name": "紫",
+          "value": "purple "
+        },
+        {
+          "name": "金",
+          "value": "gold "
+        }
+      ],
+      "形": [
+        {
+          "name": "水着",
+          "value": "swimsuit, "
+        },
+        {
+          "name": "水玉模様",
+          "value": "polka dot bikini, "
+        },
+        {
+          "name": "ストライプ",
+          "value": "stripe bikini, "
+        },
+        {
+          "name": "チェック柄",
+          "value": "checkered bikini, "
+        },
+        {
+          "name": "スクール水着",
+          "value": "school swimsuit, "
+        },
+        {
+          "name": "競泳水着",
+          "value": "competition swimsuit, "
+        },
+        {
+          "name": "セーラー水着",
+          "value": "sailor swimsuit, "
+        },
+        {
+          "name": "シンプルビキニ",
+          "value": "bikini, "
+        },
+        {
+          "name": "紐ビキニ",
+          "value": "side-tie bikini, "
+        },
+        {
+          "name": "フリルビキニ",
+          "value": "frilled bikini, "
+        },
+        {
+          "name": "スポーツビキニ",
+          "value": "sports bikini, "
+        },
+        {
+          "name": "ハイレグ水着",
+          "value": "highleg swimsuit, "
+        },
+        {
+          "name": "トングビキニ",
+          "value": "thong bikini, "
+        },
+        {
+          "name": "マイクロビキニ",
+          "value": "micro bikini, "
+        },
+        {
+          "name": "パレオ",
+          "value": "sarong, "
+        },
+        {
+          "name": "ラッシュガード",
+          "value": "rash guard, "
+        }
+      ]
+    },
     "ファンタジー": {
       "魔法使い": [
         {
@@ -7509,375 +7976,10 @@
         {
           "name": "海賊の服",
           "value": "pirate clothes, "
-        },
-        {
-          "name": "ブーツ",
-          "value": "boots, "
         }
       ]
     },
-    "水着": {
-      "色": [
-        {
-          "name": "白",
-          "value": "white "
-        },
-        {
-          "name": "黒",
-          "value": "black "
-        },
-        {
-          "name": "ピンク",
-          "value": "pink "
-        },
-        {
-          "name": "青",
-          "value": "blue "
-        },
-        {
-          "name": "紺",
-          "value": "navy "
-        },
-        {
-          "name": "緑",
-          "value": "green "
-        },
-        {
-          "name": "紫",
-          "value": "purple "
-        },
-        {
-          "name": "金",
-          "value": "gold "
-        }
-      ],
-      "形": [
-        {
-          "name": "水着",
-          "value": "swimsuit, "
-        },
-        {
-          "name": "水玉模様",
-          "value": "polka dot bikini, "
-        },
-        {
-          "name": "ストライプ",
-          "value": "stripe bikini, "
-        },
-        {
-          "name": "チェック柄",
-          "value": "checkered bikini, "
-        },
-        {
-          "name": "スクール水着",
-          "value": "school swimsuit, "
-        },
-        {
-          "name": "競泳水着",
-          "value": "competition swimsuit, "
-        },
-        {
-          "name": "セーラー水着",
-          "value": "sailor swimsuit, "
-        },
-        {
-          "name": "シンプルビキニ",
-          "value": "bikini, "
-        },
-        {
-          "name": "紐ビキニ",
-          "value": "side-tie bikini, "
-        },
-        {
-          "name": "フリルビキニ",
-          "value": "frilled bikini, "
-        },
-        {
-          "name": "スポーツビキニ",
-          "value": "sports bikini, "
-        },
-        {
-          "name": "ハイレグ水着",
-          "value": "highleg swimsuit, "
-        },
-        {
-          "name": "トングビキニ",
-          "value": "thong bikini, "
-        },
-        {
-          "name": "マイクロビキニ",
-          "value": "micro bikini, "
-        },
-        {
-          "name": "パレオ",
-          "value": "sarong, "
-        },
-        {
-          "name": "ラッシュガード",
-          "value": "rash guard, "
-        }
-      ]
-    },
-    "着衣・下着の乱れ状態": {
-      "パンティ・タイツの静止状態（半脱ぎ・引っかかり・ずれ）": [
-        {
-          "name": "パンティが横にずれたまま（ずらし状態）",
-          "value": "panties aside, shifted panties, ",
-          "desc": "クロッチ部分が横にずらされたまま維持されている状態。"
-        },
-        {
-          "name": "パンティが太ももまで下がったまま",
-          "value": "panties around thighs, ",
-          "desc": "太もものあたりで止まっている半脱ぎ状態。"
-        },
-        {
-          "name": "パンティが膝まで下がったまま",
-          "value": "panties around knees, ",
-          "desc": "膝の高さまでずり下げたまま静止している状態。"
-        },
-        {
-          "name": "パンティが足首まで下がったまま",
-          "value": "panties around ankles, ",
-          "desc": "両足首のところまで完全に下げ切った状態。"
-        },
-        {
-          "name": "片足にだけパンティが引っかかっている",
-          "value": "panties on one leg, panties around one leg, ",
-          "desc": "片脚だけ抜いて、もう片方の脚にパンティが引っかかったままの状態。"
-        },
-        {
-          "name": "片足の足首にパンティが絡まっている",
-          "value": "panties around one ankle, ",
-          "desc": "片方の足首にだけパンティがぶら下がっている生々しい状態。"
-        },
-        {
-          "name": "パンティの前側だけ下がった半脱ぎ",
-          "value": "panties pulled down, half-removed panties, ",
-          "desc": "フロント部分だけ腰の下まで下がった状態。"
-        },
-        {
-          "name": "パンティのゴムが大きく上に見えている",
-          "value": "exposed panties waistband, high-waist panty peek, sagging pants, ",
-          "desc": "ボトムスが下がって下着のゴムベルトが大きく露出。"
-        },
-        {
-          "name": "パンティが股・お尻に食い込んだまま",
-          "value": "wedgie, panties riding up, tight panties, ",
-          "desc": "お尻や秘部に布地が食い込んで固定された状態。"
-        },
-        {
-          "name": "脱いだパンティが床・ベッドに落ちている",
-          "value": "removed panties, panties on floor, ",
-          "desc": "完全に脱ぎ捨てられて近くに落ちている状態。"
-        },
-        {
-          "name": "パンスト・タイツが太もも/膝まで下がったまま",
-          "value": "pantyhose around thighs, pulled down pantyhose, ",
-          "desc": "ストッキングやタイツが途中まで下ろされたままの状態。"
-        },
-        {
-          "name": "パンスト・タイツの股部分だけ破れている（クロッチ破れ）",
-          "value": "torn pantyhose, ripped crotch, crotchless pantyhose, ",
-          "desc": "履いたままのタイツの秘部周辺だけ破れて露出している状態。"
-        }
-      ],
-      "スカート・ズボンの静止状態（たくし上げ維持・半脱ぎ）": [
-        {
-          "name": "スカートが腰までたくし上がったまま",
-          "value": "lifted skirt, skirt hiked up, skirt lift, ",
-          "desc": "スカートがめくれ上がって腰に溜まったままの状態。"
-        },
-        {
-          "name": "スカートが後ろだけめくれ上がったまま",
-          "value": "lifted skirt from behind, ass visible, ",
-          "desc": "後ろ側だけ捲れてお尻や下着が丸見えの状態。"
-        },
-        {
-          "name": "スカートが太もも・膝までずり落ちたまま",
-          "value": "skirt around thighs, dropped skirt, ",
-          "desc": "ウエストから落ちて太もも〜膝に引っかかっている状態。"
-        },
-        {
-          "name": "スカートが足首まで落ちたまま",
-          "value": "skirt around ankles, ",
-          "desc": "足元まで完全にずり落ちた状態。"
-        },
-        {
-          "name": "ズボン・ショーパンが腰・太ももまで下がったまま",
-          "value": "pants around thighs, pants around hips, partially dropped trousers, ",
-          "desc": "ズボンやショートパンツが太ももあたりで止まった半脱ぎ。"
-        },
-        {
-          "name": "ズボン・ショーパンが膝まで下がったまま",
-          "value": "pants around knees, ",
-          "desc": "膝の高さまで下ろしたままの状態。"
-        },
-        {
-          "name": "ズボン・ショーパンが足首まで下がったまま",
-          "value": "pants around ankles, ",
-          "desc": "足首まで完全に下ろしたままの状態。"
-        },
-        {
-          "name": "片足だけズボン・ショーパンが引っかかっている",
-          "value": "pants on one leg, ",
-          "desc": "片脚だけ抜いてもう片方の脚に引っかかった状態。"
-        },
-        {
-          "name": "ズボンのチャック・ボタンが開いたまま",
-          "value": "unbuttoned pants, unzipped fly, open fly, ",
-          "desc": "フロントのファスナーやボタンが開けっ放しの状態。"
-        }
-      ],
-      "ブラ・上半身下着の静止状態（ずれ・外れ・露出）": [
-        {
-          "name": "ブラが胸の上にずり上がったまま（胸露出）",
-          "value": "lifted bra, bra above breasts, breasts out, ",
-          "desc": "ブラを上に捲り上げて胸の上に乗せたままの状態。"
-        },
-        {
-          "name": "ブラが胸の下にずり落ちたまま（カップ下ずらし）",
-          "value": "pulled down bra, bra under breasts, breasts out, ",
-          "desc": "カップを下にずらして胸の下に引っ掛けたままの状態。"
-        },
-        {
-          "name": "片方のカップだけずれて片乳露出",
-          "value": "one breast out, bra aside, ",
-          "desc": "片側のカップだけずれて片方の胸が露出した状態。"
-        },
-        {
-          "name": "ブラのホックが外れてゆるんだ状態",
-          "value": "unhooked bra, loose bra, ",
-          "desc": "後ろのホックが外れてブラが浮いている無防備な状態。"
-        },
-        {
-          "name": "ブラの片方の肩紐が落ちたまま",
-          "value": "bra strap slip, off-shoulder bra strap, ",
-          "desc": "片側の肩紐が腕にずり落ちたままの状態。"
-        },
-        {
-          "name": "ブラが完全に露出している状態",
-          "value": "exposed bra, visible underwear, unbuttoned with bra showing, ",
-          "desc": "上着が開いて下着が隠さず露出している状態。"
-        },
-        {
-          "name": "下着の紐・リボンがほどけかけ",
-          "value": "loose straps, untying ribbon lingerie, about to slip off, ",
-          "desc": "セクシーな紐やリボンがほどけかかっているスリリングな状態。"
-        }
-      ],
-      "トップス・シャツ・上着の静止状態（たくし上げ・はだけ・片袖）": [
-        {
-          "name": "トップス・シャツが胸の上までたくし上がったまま",
-          "value": "lifted shirt, shirt hiked up, clothes lift, breasts out, ",
-          "desc": "シャツやニットが胸の上まで捲れ上がったままの状態。"
-        },
-        {
-          "name": "シャツの裾がめくれてお腹・下着が見えている",
-          "value": "lifted shirt, midriff, stomach visible, ",
-          "desc": "裾が上がってお腹や下着のラインが覗いたままの状態。"
-        },
-        {
-          "name": "シャツのボタンが途中まで外れてはだけた状態",
-          "value": "partially unbuttoned shirt, open collar, cleavage peek, ",
-          "desc": "胸元のボタンが複数外れて谷間や下着が覗く状態。"
-        },
-        {
-          "name": "ボタンが全部外れて前が全開のシャツ",
-          "value": "fully unbuttoned shirt, open shirt, exposed chest, ",
-          "desc": "フロントのボタンがすべて外され、インナーや素肌が丸見え。"
-        },
-        {
-          "name": "片方の肩がすっぽり落ちた服",
-          "value": "off-shoulder clothes, dropped shoulder, asymmetrical top, ",
-          "desc": "片側の肩と鎖骨が無防備に露出している状態。"
-        },
-        {
-          "name": "上着・シャツが片袖だけ抜けてずり落ちた状態",
-          "value": "one sleeve off, jacket off shoulders, partially undressed, ",
-          "desc": "片腕だけ袖を抜いてだらしなくはだけた半脱ぎ状態。"
-        },
-        {
-          "name": "ジャケット・カーデが肘に引っかかった半脱ぎ",
-          "value": "jacket around elbows, partially removed jacket, ",
-          "desc": "両肩からずり落ちて肘のあたりに引っかかったままの状態。"
-        },
-        {
-          "name": "制服・スーツの着崩し（ネクタイ緩め・シャツ出し）",
-          "value": "untucked shirt, loosened necktie, messy uniform, ",
-          "desc": "シャツの裾が出てネクタイやリボンが緩んだままの状態。"
-        },
-        {
-          "name": "襟元が大きく広がっただらしない着こなし",
-          "value": "wide neckline, sagging collar, slouchy clothes, ",
-          "desc": "首元が大きく開き、デコルテから胸元が無防備に覗く状態。"
-        },
-        {
-          "name": "丈が短すぎてお腹・下着が見える状態",
-          "value": "too short clothes, riding up clothes, midriff and panties visible, ",
-          "desc": "サイズが合わず丈が上がりすぎてしまっている状態。"
-        }
-      ],
-      "靴下・靴・小物の乱れ状態": [
-        {
-          "name": "片方だけ靴下・ニーソがずり落ちている",
-          "value": "sagging socks, one sock down, loose thighhighs, ",
-          "desc": "片脚の靴下だけずり下がった無防備・だらしなさ。"
-        },
-        {
-          "name": "片方だけ靴下を脱いだ状態",
-          "value": "one sock, single sock, mismatched legwear, ",
-          "desc": "片足は素足、もう片足だけ靴下を履いたままの状態。"
-        },
-        {
-          "name": "靴を脱いで足元に散らばっている",
-          "value": "shoes removed, shoes on floor, ",
-          "desc": "靴を脱ぎ捨てたままの状態。"
-        },
-        {
-          "name": "片方だけ靴が脱げている",
-          "value": "single shoe, one shoe off, ",
-          "desc": "片方の靴だけ脱げてしまったハプニング・事後感。"
-        },
-        {
-          "name": "メガネが鼻先までずり落ちている",
-          "value": "glasses slipping down, crooked glasses, ",
-          "desc": "眼鏡が傾いたりずり落ちたりしたままの状態。"
-        }
-      ],
-      "生地・服のダメージ・濡れ・汚れ状態": [
-        {
-          "name": "濡れて肌にぴったり張り付く服",
-          "value": "wet clothes, clinging clothes, translucent fabric, ",
-          "desc": "雨や水で濡れて体のラインや下着がくっきり浮き出る状態。"
-        },
-        {
-          "name": "部分的に破れた服（裂け目・スリット）",
-          "value": "torn clothes, ripped fabric, clothes damage, ",
-          "desc": "引っかかったり裂けたりして服が破れ、肌が覗いている状態。"
-        },
-        {
-          "name": "服が大きく破けてボロボロ",
-          "value": "shredded clothes, heavily torn clothes, ",
-          "desc": "広範囲に引き裂かれた過激なダメージ状態。"
-        },
-        {
-          "name": "汗でじっとり湿った服（張り付き）",
-          "value": "sweaty clothes, sweat stains, clinging fabric, ",
-          "desc": "汗が染み込んで肌に張り付いた生々しい状態。"
-        },
-        {
-          "name": "服に精液・愛液が付着した状態",
-          "value": "cum on clothes, stained clothes, messy clothes, ",
-          "desc": "衣類に体液が飛び散ったり染みたりした事後状態。"
-        },
-        {
-          "name": "前後が逆・乱れた着こなし",
-          "value": "messy clothes, backward clothes, disheveled outfit, ",
-          "desc": "あわてて着たような、どこかアンバランスで乱れた姿。"
-        }
-      ]
-    },
-    "授乳服・マタニティ・エプロン": {
+    "授乳服・マタニティ": {
       "授乳服・ママファッション": [
         {
           "name": "【セット】授乳口付きカシュクールワンピ",
@@ -7898,119 +8000,9 @@
           "value": "maternity long dress, loose fitting dress, "
         }
       ]
-    },
-    "男性の服装（シンプル）": {
-      "男性：全裸・半裸・下着のみ": [
-        {
-          "name": "男性：全裸（何もない）",
-          "value": "nude male, naked male, ",
-          "desc": "男性側が完全に全裸の状態。"
-        },
-        {
-          "name": "男性：上半身裸（ズボン・パンツあり）",
-          "value": "shirtless male, bare chest male, wearing pants, ",
-          "desc": "上だけ脱いで下半身はズボンやパンツを履いている状態。"
-        },
-        {
-          "name": "男性：上半身着衣・下半身裸（ボトムレス）",
-          "value": "male wearing shirt, bottomless male, ",
-          "desc": "シャツやスーツ上着は着たまま下半身だけ脱いでいる状態。"
-        },
-        {
-          "name": "男性：ズボン・パンツを下げた半脱ぎ（着衣セックス用）",
-          "value": "male pants around ankles, male pants pulled down, clothed male, ",
-          "desc": "服を着たままズボンと下着だけ膝〜足首まで下げた状態。"
-        },
-        {
-          "name": "男性：チャックだけ開けて露出（着衣）",
-          "value": "male unzipped pants, penis out of fly, clothed male, ",
-          "desc": "スーツやズボンの前チャックだけ開けて出した状態。"
-        },
-        {
-          "name": "男性：下着のみ（ボクサーパンツ・トランクス）",
-          "value": "male in underwear, boxer briefs, shirtless male, ",
-          "desc": "下着1枚だけの状態。"
-        }
-      ],
-      "男性：スーツ・ビジネス（オフィス・大人）": [
-        {
-          "name": "男性：黒・紺ビジネススーツ（フル着用）",
-          "value": "male in suit, black business suit, necktie, ",
-          "desc": "ジャケット・ネクタイまでしっかり着たスーツ姿。"
-        },
-        {
-          "name": "男性：スーツ（ネクタイ緩め・着崩し）",
-          "value": "male in suit, loosened necktie, unbuttoned collar, ",
-          "desc": "ネクタイを緩めて少し着崩した仕事終わり・残業風。"
-        },
-        {
-          "name": "男性：ワイシャツ＆スラックス（ジャケット脱ぎ）",
-          "value": "male in white dress shirt, necktie, dress pants, ",
-          "desc": "ジャケットを脱いでYシャツとスラックスになった姿。"
-        },
-        {
-          "name": "男性：白衣・ドクター（病院・保健室）",
-          "value": "male doctor, white lab coat, dress shirt, ",
-          "desc": "医者・保健医・研究者シチュエーション向け。"
-        }
-      ],
-      "男性：学生服（学園シチュエーション）": [
-        {
-          "name": "男性：学ラン（黒詰襟）",
-          "value": "male school uniform, gakuran, ",
-          "desc": "王道の黒学ランを着た男子学生。"
-        },
-        {
-          "name": "男性：ブレザー制服（ネクタイ）",
-          "value": "male school uniform, navy blazer, necktie, ",
-          "desc": "ブレザー制服を着た男子高校生。"
-        },
-        {
-          "name": "男性：夏制服（白ワイシャツ×学生ズボン）",
-          "value": "male school uniform, short sleeve white shirt, school pants, ",
-          "desc": "夏の半袖白シャツ＋学生ズボンの男子学生。"
-        },
-        {
-          "name": "男性：体操服・部活ジャージ",
-          "value": "male tracksuit, gym uniform, athletic wear, ",
-          "desc": "部活や体育館倉庫シーン向けのジャージ・体操服姿。"
-        }
-      ],
-      "男性：水着・お風呂・私服": [
-        {
-          "name": "男性：水着（サーフパンツ・海パン）",
-          "value": "male swimsuit, swim trunks, shirtless male, ",
-          "desc": "海・プール向けのトランクス型水着。"
-        },
-        {
-          "name": "男性：競泳パンツ（ブーメラン・スパッツ）",
-          "value": "male speedo, tight swim briefs, shirtless male, ",
-          "desc": "屋内プール・水泳部向けのタイトな競泳水着。"
-        },
-        {
-          "name": "男性：バスローブ・腰タオル（お風呂・ホテル）",
-          "value": "male wearing bathrobe, towel around waist, shirtless male, ",
-          "desc": "お風呂上がりやラブホテル・温泉シーン向け。"
-        },
-        {
-          "name": "男性：浴衣・甚平（温泉・夏祭り）",
-          "value": "male wearing yukata, japanese clothes, ",
-          "desc": "旅館や夏祭りシチュエーション向けの和装。"
-        },
-        {
-          "name": "男性：普段着（Tシャツ・ジーンズ）",
-          "value": "male casual clothes, t-shirt, jeans, ",
-          "desc": "シンプルな日常の私服。"
-        },
-        {
-          "name": "男性：パーカー・部屋着（スウェット）",
-          "value": "male in hoodie, sweatpants, casual loungewear, ",
-          "desc": "自室やお泊まりシーン向けのリラックス部屋着。"
-        }
-      ]
     }
   },
-  "10. 下着": {
+  "15. 下着・装飾品": {
     "下着": {
       "ブラ": [
         {
@@ -8396,9 +8388,7 @@
           "value": "metallic silver lingerie, "
         }
       ]
-    }
-  },
-  "11. 装飾品": {
+    },
     "頭・ヘアアクセサリー": {
       "シュシュ・ヘアゴム・リボン": [
         {
@@ -8579,7 +8569,7 @@
         }
       ]
     },
-    "装飾品": {
+    "装飾品（眼鏡・ネイル・アクセ）": {
       "メガネ・アイウェア": [
         {
           "name": "メガネ",
@@ -8690,7 +8680,7 @@
       ]
     }
   },
-  "12. 環境と演出": {
+  "16. 環境・場所・ライティング": {
     "時間帯・ライティング": {
       "時間帯": [
         {
@@ -9251,10 +9241,6 @@
         }
       ],
       "温泉アイテム・服装": [
-        {
-          "name": "浴衣",
-          "value": "yukata, "
-        },
         {
           "name": "体にタオルを巻く",
           "value": "towel wrap, "
