@@ -1389,6 +1389,86 @@
           "name": "脱いだ服を胸の前に抱える",
           "value": "holding removed clothes, covering chest with clothes, ",
           "desc": "脱いだ服で軽く体を隠す恥じらいポーズ。"
+        },
+        {
+          "name": "ワイシャツ・ブラウスのボタンを胸元から外す",
+          "value": "unbuttoning shirt, fingers on buttons, opening shirt, ",
+          "desc": "前のボタンを一つずつゆっくり外していく動作。"
+        },
+        {
+          "name": "シャツの前を大きく広げて脱ぎかける",
+          "value": "opening shirt, pulling shirt open, bra visible, ",
+          "desc": "ボタンを外したシャツを左右に開いて中を見せる動作。"
+        },
+        {
+          "name": "カーディガン・ブレザーを肩から滑り落とす",
+          "value": "taking off cardigan, taking off blazer, sliding off shoulders, ",
+          "desc": "上着を両肩から後ろへするりと脱ぎ落とす色っぽい仕草。"
+        },
+        {
+          "name": "ネクタイ・スクールリボンを緩めて外す",
+          "value": "loosening necktie, untying ribbon, taking off necktie, ",
+          "desc": "首元のネクタイやリボンに手を掛けて外す動作。"
+        },
+        {
+          "name": "ニット・セーターの裾を掴んで引き上げる（頭から脱ぐ）",
+          "value": "lifting sweater, taking off sweater, arms crossed lifting shirt, ",
+          "desc": "裾を交差して掴み、上に引き上げて脱ごうとする定番仕草。"
+        },
+        {
+          "name": "ブラのホックを背中に手を回して外す",
+          "value": "unhooking bra, reaching behind back, taking off bra, ",
+          "desc": "後ろ手でブラのホックを外す瞬間の無防備な動作。"
+        },
+        {
+          "name": "ブラの肩紐を腕から外して脱ぐ",
+          "value": "taking off bra, slipping bra strap off arm, ",
+          "desc": "ホックを外した後、肩紐を腕から抜いてブラを外す動作。"
+        },
+        {
+          "name": "スカートのサイドファスナーを下ろして脱ぐ",
+          "value": "unzipping skirt, taking off skirt, sliding skirt down, ",
+          "desc": "腰横のチャックを下ろしてスカートを下に落とす動作。"
+        },
+        {
+          "name": "ズボン・デニムを腰からずり下ろす",
+          "value": "pulling down pants, taking off jeans, unbuttoning pants, ",
+          "desc": "ボタンを外してズボンを太ももまで下ろしていく動作。"
+        },
+        {
+          "name": "パンティを両手で掴んで下にずり下ろす",
+          "value": "pulling down own panties, taking off panties, bending over, ",
+          "desc": "両手で下着の縁を掴み、ゆっくり下に降ろしていく動作。"
+        },
+        {
+          "name": "片足を上げてパンティ・ズボンを完全に抜き取る",
+          "value": "stepping out of panties, lifting leg to undress, ",
+          "desc": "片脚を持ち上げて足首から下着やボトムスを抜き取る仕草。"
+        },
+        {
+          "name": "タイツ・パンストを腰から両手で引き下ろす",
+          "value": "pulling down pantyhose, taking off tights, ",
+          "desc": "ストッキングやタイツを太もも〜膝へと脱ぎ下ろす動作。"
+        },
+        {
+          "name": "靴下・ニーソの履き口を掴んで脱ぎ下ろす",
+          "value": "pulling down thighhighs, taking off socks, ",
+          "desc": "座って靴下やニーハイを足先に向かって脱ぐ動作。"
+        },
+        {
+          "name": "水着・ビキニの紐を解く（首・腰）",
+          "value": "untying bikini, pulling bikini string, taking off swimsuit, ",
+          "desc": "ビキニの首元やサイドの紐を引っ張って解く挑発的動作。"
+        },
+        {
+          "name": "浴衣・着物の帯を解いてはだけさせる",
+          "value": "untying obi, opening kimono, taking off yukata, ",
+          "desc": "帯を解いて襟元を大きくはだけさせる和装の脱衣動作。"
+        },
+        {
+          "name": "ストッキング・靴を脱ぎ捨てる（足元）",
+          "value": "taking off shoes, kicking off heels, undressing, ",
+          "desc": "ヒールやローファーを脱いでリラックス・行為直前の仕草。"
         }
       ]
     },
@@ -4854,6 +4934,145 @@
           "value": "cold stare, jitome, unimpressed, expressionless, ",
           "desc": "感情の温度が低いクール・冷徹な眼差し。"
         }
+      ],
+      "行為中・快楽・絶頂（エロ特化・拡充）": [
+        {
+          "name": "うっとり喘ぎ顔（基本・半開き口）",
+          "value": "panting, parted lips, half-closed eyes, heavy blush, flushed face, ",
+          "desc": "行為中の王道。息が荒くなり目が潤んでとろけ始めた表情。"
+        },
+        {
+          "name": "快楽に耐える・唇噛みしめ",
+          "value": "biting lower lip, enduring pleasure, furrowed eyebrows, heavy blush, sweat, ",
+          "desc": "声が出そうなのを必死に堪えて下唇を噛む色っぽい表情。"
+        },
+        {
+          "name": "目をギュッと瞑って感じる（没入）",
+          "value": "tightly closed eyes, furrowed brows, open mouth, panting, blush, ",
+          "desc": "快感に集中して目を強く閉じ、眉間にシワを寄せるリアルな反応。"
+        },
+        {
+          "name": "視線を合わせながら感じる（カメラ目線）",
+          "value": "looking at viewer, watery eyes, half-closed eyes, parted lips, heavy blush, ",
+          "desc": "相手の目を見つめながら快楽を受け入れている親密な表情。"
+        },
+        {
+          "name": "上目遣いで懇願・おねだり顔",
+          "value": "looking up at viewer, upturned eyes, watery eyes, pleading eyes, open mouth, blush, ",
+          "desc": "潤んだ瞳で「もっと」と訴えかけるような甘え・おねだり顔。"
+        },
+        {
+          "name": "快感で眉が下がる・切ないとろけ顔",
+          "value": "sad eyebrows, watery eyes, parted lips, flushed face, melting expression, ",
+          "desc": "気持ちよすぎて少し泣きそう・切なげにとろけた表情。"
+        },
+        {
+          "name": "頭が真っ白・焦点の合わない放心顔",
+          "value": "blank stare, unfocused eyes, open mouth, drooling, heavy blush, dazed, ",
+          "desc": "強い快感で思考が飛び、口元が緩んだ無防備な表情。"
+        },
+        {
+          "name": "絶頂・イク瞬間（のけぞり・痙攣）",
+          "value": "orgasm, climax, arching back, wide open mouth, tightly closed eyes, tears, trembling, ",
+          "desc": "頂点に達して息を呑み、涙が滲んで体が震える瞬間。"
+        },
+        {
+          "name": "白目・アヘ顔（強い絶頂・オーバー）",
+          "value": "ahegao, rolling eyes, long tongue out, drooling, heavy blush, sweat, ",
+          "desc": "理性が完全に飛んだ激しい絶頂の漫画的・強調表現。"
+        },
+        {
+          "name": "ハート目・快楽堕ちスマイル",
+          "value": "heart-shaped pupils, flushed face, drooling, ecstatic smile, melting expression, ",
+          "desc": "快楽に溺れて幸せそうに微笑む快楽堕ち表情。"
+        },
+        {
+          "name": "涙目・泣きながら感じる（強い刺激）",
+          "value": "crying, tears streaming, open mouth, heavy blush, pained but pleased, ",
+          "desc": "激しすぎる刺激や奥突きで涙を流しながら感じている表情。"
+        },
+        {
+          "name": "恥ずかしさで顔を背けながら感じる",
+          "value": "looking away, full-face blush, biting lip, watery eyes, embarrassed, ",
+          "desc": "見られる恥ずかしさと快感が混ざった、顔を背けた恥じらい反応。"
+        },
+        {
+          "name": "声我慢（口元を手で押さえる・必死）",
+          "value": "hand over own mouth, holding back voice, teary eyes, heavy blush, sweat, ",
+          "desc": "声を出せない状況で必死に口を押さえて耐えるスリル表情。"
+        },
+        {
+          "name": "余裕の誘惑・主導権スマイル（騎乗位・Sっ気）",
+          "value": "seductive smile, smirk, half-closed eyes, looking down at viewer, blush, ",
+          "desc": "自分が主導権を握って相手を責めながら楽しむ余裕の表情。"
+        },
+        {
+          "name": "事後の余韻・ぐったり脱力（ピロートーク）",
+          "value": "afterglow, exhausted smile, half-closed eyes, flushed face, messy hair, sweat, ",
+          "desc": "行為後の火照りと幸福感・脱力感が残る穏やかな表情。"
+        }
+      ],
+      "行為中・驚き・戸惑い・拒絶（ハプニング・強制系）": [
+        {
+          "name": "突然の挿入・刺激にびっくり（目を見開く）",
+          "value": "surprised, wide-eyed, gasping, open mouth, heavy blush, ",
+          "desc": "予想外のタイミングや深い刺激にハッと目を見開いて息を呑む瞬間。"
+        },
+        {
+          "name": "予想外の大きさ・深さに驚愕（ビクッ）",
+          "value": "shocked, wide-eyed, trembling, sweat, blush, parted lips, ",
+          "desc": "想像以上の刺激やサイズに驚いて体が強張る表情。"
+        },
+        {
+          "name": "「えっ…？」戸惑い・混乱（状況が追いつかない）",
+          "value": "confused, flustered, wide-eyed, furrowed brows, blush, ",
+          "desc": "何が起きているか分からず動揺している戸惑い顔。"
+        },
+        {
+          "name": "嫌がる・拒絶（眉を寄せて顔を背ける）",
+          "value": "reluctant, looking away, frowning, furrowed eyebrows, heavy blush, ",
+          "desc": "受け入れたくない気持ちを滲ませて視線を逸らす拒絶表現。"
+        },
+        {
+          "name": "明確な拒絶・睨みつけ（嫌悪＋怒り）",
+          "value": "glaring, disgust, angry, furrowed brows, clenching teeth, ",
+          "desc": "強い拒否感と怒り・嫌悪を込めて相手を睨みつける表情。"
+        },
+        {
+          "name": "涙目で睨む（悔しさ・屈辱・反発）",
+          "value": "glaring with tears, teary-eyed, angry blush, biting lip, ",
+          "desc": "涙を浮かべながらも必死に反発して睨み返すドラマティックな顔。"
+        },
+        {
+          "name": "「やめて…」怯え・恐怖（涙目・震え）",
+          "value": "scared, frightened, trembling, teary eyes, pale face, constricted pupils, ",
+          "desc": "強い恐怖や威圧感に怯えて震えている表情。"
+        },
+        {
+          "name": "必死に拒否・口元を固く結ぶ（抵抗）",
+          "value": "clenched teeth, tightly closed mouth, frowning, sweat, struggling, ",
+          "desc": "絶対に屈しないように歯を食いしばって耐える抵抗顔。"
+        },
+        {
+          "name": "拒絶しつつも快感に負ける（葛藤・くっ殺）",
+          "value": "reluctant, pained but pleased, heavy blush, watery eyes, biting lower lip, sweat, ",
+          "desc": "頭では拒絶しているのに体が反応してしまい葛藤している表情。"
+        },
+        {
+          "name": "軽蔑・冷めた目で見る（ジト目・蔑み）",
+          "value": "disdain, cold stare, jitome, unimpressed, disgusted expression, ",
+          "desc": "相手を冷たく見下しながら拒絶・軽蔑する表情。"
+        },
+        {
+          "name": "絶望・諦め（ハイライトなし・無気力）",
+          "value": "despair, empty eyes, no eye highlights, tears, lifeless expression, ",
+          "desc": "抵抗を諦めて瞳から光が消えた虚無・絶望顔。"
+        },
+        {
+          "name": "バレそう・見られて焦る（パニック・赤面）",
+          "value": "caught, panicking, wide-eyed, full-face blush, sweat, looking to the side, ",
+          "desc": "誰かに見られそう・見つかった瞬間の焦りとパニック顔。"
+        }
       ]
     },
     "輪郭・メイク・肌質感（トレンド）": {
@@ -5067,6 +5286,33 @@
         {
           "name": "ボトムレス",
           "value": "bottomless, "
+        }
+      ],
+      "半脱ぎ・着衣のまま（基本）": [
+        {
+          "name": "半脱ぎ（全般）",
+          "value": "partially undressed, ",
+          "desc": "服や下着を途中まで脱いだ・ずらした状態全般。"
+        },
+        {
+          "name": "着衣のまま（服を着たまま行為）",
+          "value": "clothed sex, clothes on, ",
+          "desc": "服を脱がずに着衣のままの状態。"
+        },
+        {
+          "name": "上着だけ着て下半身裸（ボトムレス＋上着）",
+          "value": "bottomless, wearing shirt, no panties, ",
+          "desc": "トップスだけ着て下半身が丸出しの状態。"
+        },
+        {
+          "name": "下着だけ残して半脱ぎ",
+          "value": "underwear only, partially undressed, ",
+          "desc": "外着だけ脱いで下着姿になった状態。"
+        },
+        {
+          "name": "靴下・ニーソだけ残して全裸",
+          "value": "naked socks, nude, thighhighs, ",
+          "desc": "服と下着は全部脱いで靴下・ニーハイだけ履いたまま。"
         }
       ]
     }
@@ -7373,16 +7619,172 @@
       ]
     },
     "着衣・下着の乱れ状態": {
-      "生地・服の状態（濡れ・破れ・はだけ）": [
+      "パンティ・タイツの静止状態（半脱ぎ・引っかかり・ずれ）": [
         {
-          "name": "濡れて肌にぴったり張り付く服",
-          "value": "wet clothes, clinging clothes, translucent fabric, ",
-          "desc": "雨や水で濡れて体のラインや下着がくっきり浮き出る状態。"
+          "name": "パンティが横にずれたまま（ずらし状態）",
+          "value": "panties aside, shifted panties, ",
+          "desc": "クロッチ部分が横にずらされたまま維持されている状態。"
         },
         {
-          "name": "部分的に破れた服（裂け目・スリット）",
-          "value": "torn clothes, ripped fabric, clothes damage, ",
-          "desc": "戦いの中や引っかかって服が破れ、肌が覗いている状態。"
+          "name": "パンティが太ももまで下がったまま",
+          "value": "panties around thighs, ",
+          "desc": "太もものあたりで止まっている半脱ぎ状態。"
+        },
+        {
+          "name": "パンティが膝まで下がったまま",
+          "value": "panties around knees, ",
+          "desc": "膝の高さまでずり下げたまま静止している状態。"
+        },
+        {
+          "name": "パンティが足首まで下がったまま",
+          "value": "panties around ankles, ",
+          "desc": "両足首のところまで完全に下げ切った状態。"
+        },
+        {
+          "name": "片足にだけパンティが引っかかっている",
+          "value": "panties on one leg, panties around one leg, ",
+          "desc": "片脚だけ抜いて、もう片方の脚にパンティが引っかかったままの状態。"
+        },
+        {
+          "name": "片足の足首にパンティが絡まっている",
+          "value": "panties around one ankle, ",
+          "desc": "片方の足首にだけパンティがぶら下がっている生々しい状態。"
+        },
+        {
+          "name": "パンティの前側だけ下がった半脱ぎ",
+          "value": "panties pulled down, half-removed panties, ",
+          "desc": "フロント部分だけ腰の下まで下がった状態。"
+        },
+        {
+          "name": "パンティのゴムが大きく上に見えている",
+          "value": "exposed panties waistband, high-waist panty peek, sagging pants, ",
+          "desc": "ボトムスが下がって下着のゴムベルトが大きく露出。"
+        },
+        {
+          "name": "パンティが股・お尻に食い込んだまま",
+          "value": "wedgie, panties riding up, tight panties, ",
+          "desc": "お尻や秘部に布地が食い込んで固定された状態。"
+        },
+        {
+          "name": "脱いだパンティが床・ベッドに落ちている",
+          "value": "removed panties, panties on floor, ",
+          "desc": "完全に脱ぎ捨てられて近くに落ちている状態。"
+        },
+        {
+          "name": "パンスト・タイツが太もも/膝まで下がったまま",
+          "value": "pantyhose around thighs, pulled down pantyhose, ",
+          "desc": "ストッキングやタイツが途中まで下ろされたままの状態。"
+        },
+        {
+          "name": "パンスト・タイツの股部分だけ破れている（クロッチ破れ）",
+          "value": "torn pantyhose, ripped crotch, crotchless pantyhose, ",
+          "desc": "履いたままのタイツの秘部周辺だけ破れて露出している状態。"
+        }
+      ],
+      "スカート・ズボンの静止状態（たくし上げ維持・半脱ぎ）": [
+        {
+          "name": "スカートが腰までたくし上がったまま",
+          "value": "lifted skirt, skirt hiked up, skirt lift, ",
+          "desc": "スカートがめくれ上がって腰に溜まったままの状態。"
+        },
+        {
+          "name": "スカートが後ろだけめくれ上がったまま",
+          "value": "lifted skirt from behind, ass visible, ",
+          "desc": "後ろ側だけ捲れてお尻や下着が丸見えの状態。"
+        },
+        {
+          "name": "スカートが太もも・膝までずり落ちたまま",
+          "value": "skirt around thighs, dropped skirt, ",
+          "desc": "ウエストから落ちて太もも〜膝に引っかかっている状態。"
+        },
+        {
+          "name": "スカートが足首まで落ちたまま",
+          "value": "skirt around ankles, ",
+          "desc": "足元まで完全にずり落ちた状態。"
+        },
+        {
+          "name": "ズボン・ショーパンが腰・太ももまで下がったまま",
+          "value": "pants around thighs, pants around hips, partially dropped trousers, ",
+          "desc": "ズボンやショートパンツが太ももあたりで止まった半脱ぎ。"
+        },
+        {
+          "name": "ズボン・ショーパンが膝まで下がったまま",
+          "value": "pants around knees, ",
+          "desc": "膝の高さまで下ろしたままの状態。"
+        },
+        {
+          "name": "ズボン・ショーパンが足首まで下がったまま",
+          "value": "pants around ankles, ",
+          "desc": "足首まで完全に下ろしたままの状態。"
+        },
+        {
+          "name": "片足だけズボン・ショーパンが引っかかっている",
+          "value": "pants on one leg, ",
+          "desc": "片脚だけ抜いてもう片方の脚に引っかかった状態。"
+        },
+        {
+          "name": "ズボンのチャック・ボタンが開いたまま",
+          "value": "unbuttoned pants, unzipped fly, open fly, ",
+          "desc": "フロントのファスナーやボタンが開けっ放しの状態。"
+        }
+      ],
+      "ブラ・上半身下着の静止状態（ずれ・外れ・露出）": [
+        {
+          "name": "ブラが胸の上にずり上がったまま（胸露出）",
+          "value": "lifted bra, bra above breasts, breasts out, ",
+          "desc": "ブラを上に捲り上げて胸の上に乗せたままの状態。"
+        },
+        {
+          "name": "ブラが胸の下にずり落ちたまま（カップ下ずらし）",
+          "value": "pulled down bra, bra under breasts, breasts out, ",
+          "desc": "カップを下にずらして胸の下に引っ掛けたままの状態。"
+        },
+        {
+          "name": "片方のカップだけずれて片乳露出",
+          "value": "one breast out, bra aside, ",
+          "desc": "片側のカップだけずれて片方の胸が露出した状態。"
+        },
+        {
+          "name": "ブラのホックが外れてゆるんだ状態",
+          "value": "unhooked bra, loose bra, ",
+          "desc": "後ろのホックが外れてブラが浮いている無防備な状態。"
+        },
+        {
+          "name": "ブラの片方の肩紐が落ちたまま",
+          "value": "bra strap slip, off-shoulder bra strap, ",
+          "desc": "片側の肩紐が腕にずり落ちたままの状態。"
+        },
+        {
+          "name": "ブラが完全に露出している状態",
+          "value": "exposed bra, visible underwear, unbuttoned with bra showing, ",
+          "desc": "上着が開いて下着が隠さず露出している状態。"
+        },
+        {
+          "name": "下着の紐・リボンがほどけかけ",
+          "value": "loose straps, untying ribbon lingerie, about to slip off, ",
+          "desc": "セクシーな紐やリボンがほどけかかっているスリリングな状態。"
+        }
+      ],
+      "トップス・シャツ・上着の静止状態（たくし上げ・はだけ・片袖）": [
+        {
+          "name": "トップス・シャツが胸の上までたくし上がったまま",
+          "value": "lifted shirt, shirt hiked up, clothes lift, breasts out, ",
+          "desc": "シャツやニットが胸の上まで捲れ上がったままの状態。"
+        },
+        {
+          "name": "シャツの裾がめくれてお腹・下着が見えている",
+          "value": "lifted shirt, midriff, stomach visible, ",
+          "desc": "裾が上がってお腹や下着のラインが覗いたままの状態。"
+        },
+        {
+          "name": "シャツのボタンが途中まで外れてはだけた状態",
+          "value": "partially unbuttoned shirt, open collar, cleavage peek, ",
+          "desc": "胸元のボタンが複数外れて谷間や下着が覗く状態。"
+        },
+        {
+          "name": "ボタンが全部外れて前が全開のシャツ",
+          "value": "fully unbuttoned shirt, open shirt, exposed chest, ",
+          "desc": "フロントのボタンがすべて外され、インナーや素肌が丸見え。"
         },
         {
           "name": "片方の肩がすっぽり落ちた服",
@@ -7390,14 +7792,19 @@
           "desc": "片側の肩と鎖骨が無防備に露出している状態。"
         },
         {
-          "name": "前後が逆・乱れた着こなし",
-          "value": "messy clothes, backward clothes, disheveled outfit, ",
-          "desc": "あわてて着たような、どこかアンバランスで乱れた姿。"
+          "name": "上着・シャツが片袖だけ抜けてずり落ちた状態",
+          "value": "one sleeve off, jacket off shoulders, partially undressed, ",
+          "desc": "片腕だけ袖を抜いてだらしなくはだけた半脱ぎ状態。"
         },
         {
-          "name": "ボタンが全部外れて前が全開のシャツ",
-          "value": "fully unbuttoned shirt, open shirt, exposed chest, ",
-          "desc": "フロントのボタンがすべて外され、インナーや素肌が丸見え。"
+          "name": "ジャケット・カーデが肘に引っかかった半脱ぎ",
+          "value": "jacket around elbows, partially removed jacket, ",
+          "desc": "両肩からずり落ちて肘のあたりに引っかかったままの状態。"
+        },
+        {
+          "name": "制服・スーツの着崩し（ネクタイ緩め・シャツ出し）",
+          "value": "untucked shirt, loosened necktie, messy uniform, ",
+          "desc": "シャツの裾が出てネクタイやリボンが緩んだままの状態。"
         },
         {
           "name": "襟元が大きく広がっただらしない着こなし",
@@ -7410,26 +7817,63 @@
           "desc": "サイズが合わず丈が上がりすぎてしまっている状態。"
         }
       ],
-      "下着・インナーの露出状態": [
+      "靴下・靴・小物の乱れ状態": [
         {
-          "name": "ブラが完全に露出している状態",
-          "value": "exposed bra, visible underwear, unbuttoned with bra showing, ",
-          "desc": "上着が開いて下着が隠さず露出している状態。"
+          "name": "片方だけ靴下・ニーソがずり落ちている",
+          "value": "sagging socks, one sock down, loose thighhighs, ",
+          "desc": "片脚の靴下だけずり下がった無防備・だらしなさ。"
         },
         {
-          "name": "パンティのゴムが大きく上に見えている",
-          "value": "exposed panties waistband, high-waist panty peek, sagging pants, ",
-          "desc": "ボトムスが下がって下着のゴムベルトが大きく露出。"
+          "name": "片方だけ靴下を脱いだ状態",
+          "value": "one sock, single sock, mismatched legwear, ",
+          "desc": "片足は素足、もう片足だけ靴下を履いたままの状態。"
         },
         {
-          "name": "下着の紐がちぎれそう・ほどけかけ",
-          "value": "loose straps, untying ribbon lingerie, about to slip off, ",
-          "desc": "セクシーな紐やリボンがほどけかかっているスリリングな状態。"
+          "name": "靴を脱いで足元に散らばっている",
+          "value": "shoes removed, shoes on floor, ",
+          "desc": "靴を脱ぎ捨てたままの状態。"
         },
         {
-          "name": "ずり下がったボトムス（半脱ぎ）",
-          "value": "pants around hips, partially dropped trousers, sagging bottoms, ",
-          "desc": "ズボンやスカートが腰や太ももまで落ちている状態。"
+          "name": "片方だけ靴が脱げている",
+          "value": "single shoe, one shoe off, ",
+          "desc": "片方の靴だけ脱げてしまったハプニング・事後感。"
+        },
+        {
+          "name": "メガネが鼻先までずり落ちている",
+          "value": "glasses slipping down, crooked glasses, ",
+          "desc": "眼鏡が傾いたりずり落ちたりしたままの状態。"
+        }
+      ],
+      "生地・服のダメージ・濡れ・汚れ状態": [
+        {
+          "name": "濡れて肌にぴったり張り付く服",
+          "value": "wet clothes, clinging clothes, translucent fabric, ",
+          "desc": "雨や水で濡れて体のラインや下着がくっきり浮き出る状態。"
+        },
+        {
+          "name": "部分的に破れた服（裂け目・スリット）",
+          "value": "torn clothes, ripped fabric, clothes damage, ",
+          "desc": "引っかかったり裂けたりして服が破れ、肌が覗いている状態。"
+        },
+        {
+          "name": "服が大きく破けてボロボロ",
+          "value": "shredded clothes, heavily torn clothes, ",
+          "desc": "広範囲に引き裂かれた過激なダメージ状態。"
+        },
+        {
+          "name": "汗でじっとり湿った服（張り付き）",
+          "value": "sweaty clothes, sweat stains, clinging fabric, ",
+          "desc": "汗が染み込んで肌に張り付いた生々しい状態。"
+        },
+        {
+          "name": "服に精液・愛液が付着した状態",
+          "value": "cum on clothes, stained clothes, messy clothes, ",
+          "desc": "衣類に体液が飛び散ったり染みたりした事後状態。"
+        },
+        {
+          "name": "前後が逆・乱れた着こなし",
+          "value": "messy clothes, backward clothes, disheveled outfit, ",
+          "desc": "あわてて着たような、どこかアンバランスで乱れた姿。"
         }
       ]
     },
@@ -7456,31 +7900,112 @@
       ]
     },
     "男性の服装（シンプル）": {
-      "男性の服装（基本）": [
+      "男性：全裸・半裸・下着のみ": [
         {
-          "name": "男性：全裸",
+          "name": "男性：全裸（何もない）",
           "value": "nude male, naked male, ",
-          "desc": "男性側が全裸の状態。"
+          "desc": "男性側が完全に全裸の状態。"
         },
         {
-          "name": "男性：スーツ（ビジネス）",
-          "value": "male in suit, business suit, necktie, ",
-          "desc": "スーツ姿の男性（オフィス・大人シチュエーション）。"
+          "name": "男性：上半身裸（ズボン・パンツあり）",
+          "value": "shirtless male, bare chest male, wearing pants, ",
+          "desc": "上だけ脱いで下半身はズボンやパンツを履いている状態。"
         },
         {
-          "name": "男性：学生服（学ラン・ブレザー）",
+          "name": "男性：上半身着衣・下半身裸（ボトムレス）",
+          "value": "male wearing shirt, bottomless male, ",
+          "desc": "シャツやスーツ上着は着たまま下半身だけ脱いでいる状態。"
+        },
+        {
+          "name": "男性：ズボン・パンツを下げた半脱ぎ（着衣セックス用）",
+          "value": "male pants around ankles, male pants pulled down, clothed male, ",
+          "desc": "服を着たままズボンと下着だけ膝〜足首まで下げた状態。"
+        },
+        {
+          "name": "男性：チャックだけ開けて露出（着衣）",
+          "value": "male unzipped pants, penis out of fly, clothed male, ",
+          "desc": "スーツやズボンの前チャックだけ開けて出した状態。"
+        },
+        {
+          "name": "男性：下着のみ（ボクサーパンツ・トランクス）",
+          "value": "male in underwear, boxer briefs, shirtless male, ",
+          "desc": "下着1枚だけの状態。"
+        }
+      ],
+      "男性：スーツ・ビジネス（オフィス・大人）": [
+        {
+          "name": "男性：黒・紺ビジネススーツ（フル着用）",
+          "value": "male in suit, black business suit, necktie, ",
+          "desc": "ジャケット・ネクタイまでしっかり着たスーツ姿。"
+        },
+        {
+          "name": "男性：スーツ（ネクタイ緩め・着崩し）",
+          "value": "male in suit, loosened necktie, unbuttoned collar, ",
+          "desc": "ネクタイを緩めて少し着崩した仕事終わり・残業風。"
+        },
+        {
+          "name": "男性：ワイシャツ＆スラックス（ジャケット脱ぎ）",
+          "value": "male in white dress shirt, necktie, dress pants, ",
+          "desc": "ジャケットを脱いでYシャツとスラックスになった姿。"
+        },
+        {
+          "name": "男性：白衣・ドクター（病院・保健室）",
+          "value": "male doctor, white lab coat, dress shirt, ",
+          "desc": "医者・保健医・研究者シチュエーション向け。"
+        }
+      ],
+      "男性：学生服（学園シチュエーション）": [
+        {
+          "name": "男性：学ラン（黒詰襟）",
           "value": "male school uniform, gakuran, ",
-          "desc": "学生服を着た男性（学園シチュエーション）。"
+          "desc": "王道の黒学ランを着た男子学生。"
         },
         {
-          "name": "男性：水着（トランクス・サーフパンツ）",
+          "name": "男性：ブレザー制服（ネクタイ）",
+          "value": "male school uniform, navy blazer, necktie, ",
+          "desc": "ブレザー制服を着た男子高校生。"
+        },
+        {
+          "name": "男性：夏制服（白ワイシャツ×学生ズボン）",
+          "value": "male school uniform, short sleeve white shirt, school pants, ",
+          "desc": "夏の半袖白シャツ＋学生ズボンの男子学生。"
+        },
+        {
+          "name": "男性：体操服・部活ジャージ",
+          "value": "male tracksuit, gym uniform, athletic wear, ",
+          "desc": "部活や体育館倉庫シーン向けのジャージ・体操服姿。"
+        }
+      ],
+      "男性：水着・お風呂・私服": [
+        {
+          "name": "男性：水着（サーフパンツ・海パン）",
           "value": "male swimsuit, swim trunks, shirtless male, ",
-          "desc": "トランクス・サーフパンツ型の男性水着（海・プール）。"
+          "desc": "海・プール向けのトランクス型水着。"
         },
         {
-          "name": "男性：普段着（Tシャツ・カジュアル）",
+          "name": "男性：競泳パンツ（ブーメラン・スパッツ）",
+          "value": "male speedo, tight swim briefs, shirtless male, ",
+          "desc": "屋内プール・水泳部向けのタイトな競泳水着。"
+        },
+        {
+          "name": "男性：バスローブ・腰タオル（お風呂・ホテル）",
+          "value": "male wearing bathrobe, towel around waist, shirtless male, ",
+          "desc": "お風呂上がりやラブホテル・温泉シーン向け。"
+        },
+        {
+          "name": "男性：浴衣・甚平（温泉・夏祭り）",
+          "value": "male wearing yukata, japanese clothes, ",
+          "desc": "旅館や夏祭りシチュエーション向けの和装。"
+        },
+        {
+          "name": "男性：普段着（Tシャツ・ジーンズ）",
           "value": "male casual clothes, t-shirt, jeans, ",
-          "desc": "シンプルな私服の男性。"
+          "desc": "シンプルな日常の私服。"
+        },
+        {
+          "name": "男性：パーカー・部屋着（スウェット）",
+          "value": "male in hoodie, sweatpants, casual loungewear, ",
+          "desc": "自室やお泊まりシーン向けのリラックス部屋着。"
         }
       ]
     }
